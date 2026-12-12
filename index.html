@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
+<title>엄마샘 놀이카드 · 놀이교육 카드 51종</title>
+<meta name="description" content="놀이강사 엄마샘이 만든 놀이교육 카드 51종. 6종은 미리보기로 바로 볼 수 있고, 실물 카드를 구입하면 입장 코드로 전체 카드를 열 수 있어요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="엄마샘 놀이카드 · 놀이교육 카드 51종">
+<meta property="og:description" content="교실·돌봄교실에서 바로 쓰는 놀이교육 카드. 미리보기 6종 공개, 실물 카드 구매자에게 전체 51종을 열어 드려요.">
+<meta property="og:image" content="https://jyem1979.github.io/play-cards-50/cards/3.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🃏</text></svg>">
+<style>
+  :root{
+    --paper:#FBF6EC; --paper-2:#F3EBDA; --ink:#20242C; --ink-soft:#5F6874;
+    --line:#E4D9C2; --white:#FFFDF8; --star:#E9A11B;
+    --shadow:0 6px 18px rgba(60,48,28,.10);
+    --blue:#2E9BCE; --orange:#E86C28; --green:#319634; --yellow:#E8A003;
+    --teal:#015A63; --pink:#E7287C; --purple:#8167AE;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#16181C; --paper-2:#22262D; --ink:#F1F3F7; --ink-soft:#A2ABB8;
+      --line:#333A44; --white:#1E232A; --star:#FBBF24;
+      --shadow:0 6px 20px rgba(0,0,0,.45);
+      --blue:#5AB8E6; --orange:#F2913F; --green:#4FB762; --yellow:#E8B23A;
+      --teal:#2AA3A2; --pink:#F0629E; --purple:#A08BC7;
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;line-height:1.45}
+  .wrap{max-width:1060px;margin:0 auto;padding:16px 14px calc(30px + env(safe-area-inset-bottom))}
+
+  header{margin-bottom:12px}
+  .title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  h1{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:23px;letter-spacing:-.01em}
+  .badge{font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;
+    background:var(--ink);color:var(--paper);white-space:nowrap}
+  .badge.open{background:var(--green);color:#fff}
+  .sub{margin:6px 0 0;font-size:12.5px;color:var(--ink-soft)}
+
+  .lockstate{display:flex;align-items:center;gap:8px;margin-top:10px;padding:8px 11px;
+    border-radius:12px;background:rgba(47,155,65,.12);border:1px solid rgba(47,155,65,.35);
+    font-size:12.5px;font-weight:700;color:var(--green);flex-wrap:wrap}
+  .lockstate button{margin-left:auto;border:1px solid rgba(47,155,65,.45);background:transparent;
+    color:var(--green);font-family:inherit;font-size:11.5px;font-weight:800;padding:4px 9px;
+    border-radius:999px;cursor:pointer}
+
+  .sticky{position:sticky;top:0;z-index:20;background:var(--paper);padding:8px 0 10px;margin-bottom:4px}
+  .search{width:100%;padding:11px 14px;border-radius:14px;border:1px solid var(--line);
+    background:var(--white);color:var(--ink);font-size:14px;font-family:inherit;outline:none}
+  .search:focus{border-color:var(--ink-soft)}
+  .chips{display:flex;gap:7px;overflow-x:auto;margin-top:9px;padding-bottom:2px;
+    scrollbar-width:none;min-width:0}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--white);color:var(--ink);
+    padding:7px 11px;border-radius:999px;font-size:12.5px;font-weight:700;font-family:inherit;
+    cursor:pointer;white-space:nowrap;transition:transform .12s}
+  .chip:active{transform:scale(.96)}
+  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .chip[data-filter="blue"].active{background:var(--blue);border-color:var(--blue);color:#fff}
+  .chip[data-filter="orange"].active{background:var(--orange);border-color:var(--orange);color:#fff}
+  .chip[data-filter="green"].active{background:var(--green);border-color:var(--green);color:#fff}
+  .chip[data-filter="yellow"].active{background:var(--yellow);border-color:var(--yellow);color:#fff}
+  .chip[data-filter="teal"].active{background:var(--teal);border-color:var(--teal);color:#fff}
+  .chip[data-filter="pink"].active{background:var(--pink);border-color:var(--pink);color:#fff}
+  .chip[data-filter="purple"].active{background:var(--purple);border-color:var(--purple);color:#fff}
+
+  .sect{display:flex;align-items:baseline;gap:8px;margin:2px 2px 10px}
+  .sect h2{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:16.5px}
+  .sect span{font-size:12px;color:var(--ink-soft)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  @media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+  @media(min-width:920px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+  .tile{position:relative;background:var(--white);border:1px solid var(--line);border-radius:16px;
+    padding:0;overflow:hidden;box-shadow:var(--shadow);min-width:0;cursor:pointer;
+    -webkit-user-select:none;user-select:none}
+  .tile .stage{position:relative;width:100%;aspect-ratio:3/4;perspective:900px;
+    border-radius:15px 15px 0 0;overflow:hidden}
+  .tile .inner{position:absolute;inset:0;transform-style:preserve-3d;
+    transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+  .tile.flipped .inner{transform:rotateY(180deg)}
+  .tile .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+    border-radius:0;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+  .tile .face.back{transform:rotateY(180deg)}
+  .tile .split{width:100%;height:100%;background-size:200% 100%;background-repeat:no-repeat;background-color:#fff}
+  .tile .split.front{background-position:0% 50%}
+  .tile .split.back{background-position:100% 50%}
+  .tile .tag{position:absolute;top:6px;left:6px;font-size:9.5px;font-weight:800;padding:2px 6px;
+    border-radius:999px;background:rgba(18,22,28,.72);color:#fff;letter-spacing:.02em}
+  .tile .qr-dot{position:absolute;bottom:6px;left:6px;font-size:9.5px;font-weight:800;
+    padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.92);color:#1F7A3A;
+    border:1px solid rgba(31,122,58,.35)}
+  .tile .fav{position:absolute;top:5px;right:5px;width:26px;height:26px;border-radius:9px;
+    border:none;background:rgba(255,255,255,.9);color:#8A93A0;font-size:14px;line-height:1;
+    display:grid;place-items:center;cursor:pointer;z-index:3}
+  .tile .fav.on{color:var(--star);background:rgba(242,175,40,.22)}
+  .tile h2{margin:8px 10px 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;
+    font-size:14.5px;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;
+    -webkit-box-orient:vertical}
+  .tile .domain{margin:4px 10px 0;font-size:10.5px;font-weight:800;letter-spacing:.01em}
+  .tile .mini{margin:3px 10px 0;font-size:10.5px;color:var(--ink-soft);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tile .actions{display:flex;gap:5px;margin:6px 10px 10px;flex-wrap:wrap}
+  .tile .vid,.tile .flip-sm{display:inline-block;padding:4px 8px;border-radius:9px;
+    font-size:11px;font-weight:800;text-decoration:none;background:var(--paper-2);
+    color:var(--ink);border:1px solid var(--line);cursor:pointer;font-family:inherit}
+
+  .empty{text-align:center;padding:30px 16px;color:var(--ink-soft);font-size:13.5px}
+
+  /* ---- 구매자 전용 잠금 ---- */
+  .lockpanel{margin-top:20px;border:1px solid var(--line);border-radius:20px;background:var(--white);
+    box-shadow:var(--shadow);padding:20px 16px;text-align:center}
+  .lockpanel .ic{font-size:30px;line-height:1}
+  .lockpanel h2{margin:8px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px}
+  .lockpanel p{margin:8px auto 0;max-width:460px;font-size:13px;color:var(--ink-soft)}
+  .codeform{display:flex;gap:8px;margin:14px auto 0;max-width:420px}
+  .codeform input{flex:1;min-width:0;padding:12px 14px;border-radius:13px;border:1px solid var(--line);
+    background:var(--paper);color:var(--ink);font-size:15px;font-family:inherit;letter-spacing:.06em;
+    text-transform:uppercase;outline:none}
+  .codeform input:focus{border-color:var(--ink-soft)}
+  .codeform button{flex:0 0 auto;padding:12px 18px;border-radius:13px;border:none;background:var(--ink);
+    color:var(--paper);font-size:14.5px;font-weight:800;font-family:inherit;cursor:pointer}
+  .codeform button:disabled{opacity:.55;cursor:default}
+  .lockmsg{min-height:20px;margin:9px 0 0;font-size:12.5px;font-weight:700;color:#C2410C}
+  .lockmsg.ok{color:var(--green)}
+  .progress{display:none;width:100%;max-width:420px;height:6px;margin:10px auto 0;border-radius:999px;
+    background:var(--paper-2);overflow:hidden}
+  .progress.on{display:block}
+  .progress i{display:block;height:100%;width:0;background:var(--star);transition:width .25s}
+  .buyrow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+  .buyrow a{display:inline-block;padding:11px 16px;border-radius:13px;text-decoration:none;
+    font-size:13px;font-weight:800}
+  .buybtn{background:var(--ink);color:var(--paper)}
+  .ghostbtn{background:var(--paper-2);color:var(--ink);border:1px solid var(--line)}
+  .hintline{margin-top:12px;font-size:11.5px;color:var(--ink-soft)}
+
+  .lockedgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:14px}
+  @media(min-width:620px){.lockedgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+  @media(min-width:920px){.lockedgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .ltile{border-radius:16px;border:1px dashed var(--line);background:var(--paper-2);padding:8px}
+  .ltile .box{aspect-ratio:3/4;border-radius:11px;display:grid;place-items:center;font-size:22px;
+    color:var(--ink-soft);
+    background:repeating-linear-gradient(45deg,rgba(120,130,145,.10) 0 10px,transparent 10px 20px)}
+  .ltile .cap{margin:8px 2px 2px;font-size:10.5px;font-weight:800;color:var(--ink-soft);text-align:center}
+  .ltile.more{grid-column:1/-1;border-style:solid;text-align:center;padding:16px 12px}
+  .ltile.more .cnt{font-family:'Jua','Pretendard',sans-serif;font-size:17px;color:var(--ink)}
+  .ltile.more .txt{font-size:12px;color:var(--ink-soft);margin-top:4px}
+
+  .foot{margin-top:22px;padding:13px 15px;border-radius:16px;background:var(--paper-2);
+    border:1px dashed var(--line);font-size:12.5px;color:var(--ink-soft);
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .foot a{display:inline-block;padding:8px 13px;border-radius:12px;background:var(--ink);
+    color:var(--paper);text-decoration:none;font-weight:800;font-size:12.5px}
+
+  .modal{position:fixed;inset:0;background:rgba(10,12,16,.96);display:none;flex-direction:column;
+    align-items:center;justify-content:center;padding:14px 12px calc(16px + env(safe-area-inset-bottom));z-index:100}
+  .modal.open{display:flex}
+  .bar{width:100%;max-width:560px;display:flex;justify-content:space-between;align-items:center;
+    gap:8px;margin-bottom:9px;color:#fff}
+  .bar .t{font-family:'Jua','Pretendard',sans-serif;font-size:16px;min-width:0;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar .btns{display:flex;gap:6px;flex:0 0 auto}
+  .mb{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.14);color:#fff;font-size:12.5px;font-weight:700;cursor:pointer;
+    text-decoration:none;font-family:inherit}
+  .mwrap{flex:1;min-height:0;width:100%;max-width:660px;overflow:auto;display:flex;
+    align-items:center;justify-content:center;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
+  .mwrap.zoomed{align-items:flex-start;justify-content:flex-start}
+  .mwrap img{width:100%;max-width:100%;height:auto;border-radius:14px;transition:width .18s ease}
+  .mstage{width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:#fff;flex:0 0 auto;transition:width .18s ease}
+  .mstage img{width:200%;max-width:none;height:100%;object-fit:fill;display:block;border-radius:0;transition:none}
+  .mstage.back img{transform:translateX(-50%)}
+  .mhint{margin-top:7px;font-size:11.5px;color:rgba(255,255,255,.72);text-align:center}
+  @media(max-width:560px){
+    .bar{flex-direction:column;align-items:stretch;gap:6px}
+    .bar .t{font-size:15px}
+    .bar .btns{justify-content:flex-end;flex-wrap:wrap}
+    .mb{padding:5px 9px;font-size:12px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="title-row">
+      <h1>🃏 엄마샘 놀이카드</h1>
+      <span class="badge" id="countBadge">미리보기 6종</span>
+    </div>
+    <p class="sub" id="subLine">놀이교육 카드 51종 중 6종을 먼저 보여드려요 · 카드를 누르면 크게 볼 수 있어요</p>
+    <div class="lockstate" id="lockState" style="display:none">
+      <span id="lockStateText">🔓 전체 51종이 열렸어요</span>
+      <button type="button" id="relock">잠그기</button>
+    </div>
+  </header>
+
+  <div class="sticky">
+    <input class="search" id="search" type="search" placeholder="놀이 이름, 영역, 준비물, 인원으로 찾기">
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="sect" id="sectHead"><h2>👀 미리보기 6종</h2><span>앞·뒷면과 놀이 영상까지 그대로</span></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">조건에 맞는 카드가 없어요.</div>
+
+  <section class="lockpanel" id="lockPanel">
+    <div class="ic">🔒</div>
+    <h2>나머지 45종은 구매자 전용이에요</h2>
+    <p>실물 놀이카드 51종을 구입하시면 카드 상자에 동봉된 안내 카드의 <b>입장 코드</b>로
+       나머지 카드까지 모두 열 수 있어요. 한 번 열면 이 기기에서는 계속 열려 있어요.</p>
+    <form class="codeform" id="codeForm" autocomplete="off">
+      <input id="codeInput" type="text" placeholder="입장 코드" inputmode="latin" autocapitalize="characters"
+             autocorrect="off" spellcheck="false" aria-label="입장 코드">
+      <button type="submit" id="codeBtn">열기</button>
+    </form>
+    <div class="progress" id="prog"><i id="progBar"></i></div>
+    <p class="lockmsg" id="lockMsg"></p>
+    <div class="buyrow">
+      <a class="buybtn" id="buyLink" href="#">실물 카드 구매·문의</a>
+      <a class="ghostbtn" id="brandLink" href="https://jyem1979.github.io/donggeul-brand/">동글샘 소개</a>
+    </div>
+    <p class="hintline">기관·어린이집·돌봄교실 단체 구매와 놀이강사 양성과정 교구 문의도 환영해요.</p>
+  </section>
+
+  <div class="lockedgrid" id="lockedGrid"></div>
+
+  <div class="foot">
+    <span id="footText">미리보기 6종 공개 · 나머지 45종은 실물 카드 구매자 전용</span>
+    <a href="https://jyem1979.github.io/donggeul-brand/">동글샘 보기</a>
+  </div>
+</div>
+
+<div class="modal" id="modal">
+  <div class="bar">
+    <div class="t" id="mTitle"></div>
+    <div class="btns">
+      <a class="mb" id="mVid" href="#" target="_blank" rel="noopener" style="display:none">▶ 영상</a>
+      <button class="mb" id="zOut">−</button>
+      <button class="mb" id="zReset">100%</button>
+      <button class="mb" id="zIn">+</button>
+      <button class="mb" id="mFlip">뒷면 ↻</button>
+      <button class="mb" id="mClose">닫기 ✕</button>
+    </div>
+  </div>
+  <div class="mwrap" id="mWrap"><div class="mstage" id="mStage"><img id="mImg" src="" alt="카드 크게 보기"></div></div>
+  <div class="mhint">한 번 톡: 앞·뒷면 뒤집기 · 두 번 톡 / 두 손가락: 확대·축소</div>
+</div>
+
+<script>
+/* ============================================================
+   엄마샘 놀이카드 — 미리보기 공개 + 입장 코드 잠금 (2중 코드)
+   · 미리보기 카드: PREVIEW (평문)
+   · 나머지 카드: data/lock.json (카드 정보) + locked/{id}.jpg.enc (카드 이미지)
+     둘 다 마스터 키로 암호화돼 있고, 마스터 키는 입장 코드마다 따로 감싸
+     lock.json 의 wraps[] 에 들어 있다. 코드에서 PBKDF2 로 키를 만들어
+     감싼 값을 풀면 마스터 키가 나온다.
+   · ?key=코드 / ?code=코드 로 들어오면 입력 없이 자동으로 열린다.
+   · 카드를 더 만들면 build_site.py 로 다시 빌드해 올리면 된다.
+   ============================================================ */
+const PREVIEW = [{"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "level": "★★", "items": "그림 종이 1장, 펜 6자루, 쪽지 6장", "qr": true, "link": "https://m.site.naver.com/2mGYM", "src": "cards/3.jpg"}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "level": "★★", "items": "전지, 네임펜, 말(바둑알·지우개·돌멩이 등)", "qr": true, "link": "https://youtu.be/ZTP9ArTGY5w", "src": "cards/14.jpg"}, {"id": "18", "title": "삐약삐약가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "level": "★★", "items": "없음", "qr": false, "link": null, "src": "cards/18.jpg"}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "level": "★", "items": "바닥 표시용 테이프 2줄", "qr": true, "link": "https://www.youtube.com/watch?v=QS8cZXclVwU", "src": "cards/19.jpg"}, {"id": "33", "title": "오똥코", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "level": "★", "items": "참여 인원보다 1개 적은 의자", "qr": true, "link": "https://m.site.naver.com/2mGXv", "src": "cards/33.jpg"}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "level": "★★", "items": "색깔과 숫자가 있는 주사위, 색깔·숫자판, 파리채", "qr": false, "link": null, "src": "cards/38.jpg"}];
+const TOTAL = 51;
+const LOCKED_N = 45;
+
+/* 구매·문의 링크: 스마트스토어·구글폼 주소가 생기면 아래 한 줄만 바꾸면 된다. */
+const SITE = {
+  purchaseUrl: '',                       /* 예: 'https://smartstore.naver.com/...' */
+  fallbackUrl: 'https://www.instagram.com/1979eunmi_edu/',
+  storeLabel: '실물 카드 구매·문의'
+};
+
+const SALT = new Uint8Array([112,108,97,121,99,97,114,100,115,45,108,111,99,107,45,118,49]); /* 'playcards-lock-v1' */
+const ITERS = 200000;
+const STORE_KEY = 'playcard_access_v2';
+
+const FAMILY = {blue:'#2E9BCE',orange:'#E86C28',green:'#319634',yellow:'#E8A003',
+    teal:'#015A63',pink:'#E7287C',purple:'#8167AE'};
+
+let LOCKED = [];            /* 열린 뒤 채워짐 */
+let unlocked = false;
+let ROLE = '';              /* '엄마샘 전용 열람 중' / '구매자 전체 열람 중' */
+let busy = false;
+let filter='all', q='';
+const flipped={};
+const blobUrls = [];
+
+const $ = id => document.getElementById(id);
+const byId = (a,b)=> (+a.id) - (+b.id);
+function visibleCards(){ return (unlocked ? PREVIEW.concat(LOCKED) : PREVIEW).slice().sort(byId); }
+
+/* ---------- 찜 ---------- */
+const favKey=id=>'playcard50_fav_'+id;
+const isFav=id=>localStorage.getItem(favKey(id))==='1';
+function toggleFav(id){
+  localStorage.setItem(favKey(id), isFav(id)?'0':'1');
+  paintChips(); render();
+}
+const CHIP_DEFS=[['all','전체'],['blue','\ud83e\udd1d \ud611\ub825\u00b7\uc2e0\ub8b0'],['orange','\ud83d\udcac \uc18c\ud1b5\u00b7\ud45c\ud604'],['green','\ud83c\udfc3 \uc2e0\uccb4\u00b7\ubbfc\ucca9'],['yellow','\ud83c\udfaf \uc9d1\uc911\u00b7\uc21c\ubc1c'],['teal','\ud83c\udfee \uc804\ub798\u00b7\ubb38\ud654'],['pink','\ud83d\udc97 \uad00\uacc4\u00b7\ubc30\ub824'],['purple','\ud83d\ude80 \ub3c4\uc804\u00b7\uc790\uc2e0\uac10'],['fav','\u2605 \ucc1c']];
+function paintChips(){
+  const cards=visibleCards();
+  $('chips').innerHTML=CHIP_DEFS.map(function(d){
+    const k=d[0];
+    const n = k==='all' ? cards.length
+            : k==='fav' ? cards.filter(c=>isFav(c.id)).length
+            : cards.filter(c=>c.color===k).length;
+    return '<button class="chip'+(filter===k?' active':'')+'" data-filter="'+k+'">'+d[1]+' ('+n+')</button>';
+  }).join('');
+}
+
+/* ---------- 입장 코드 / 복호화 ---------- */
+function b64ToBuf(b64){
+  const s=atob(b64), u=new Uint8Array(s.length);
+  for(let i=0;i<s.length;i++) u[i]=s.charCodeAt(i);
+  return u;
+}
+function normCode(code){ return String(code||'').trim().toLowerCase(); }
+async function deriveKey(code){
+  const raw=new TextEncoder().encode(normCode(code));
+  const base=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt:SALT,iterations:ITERS,hash:'SHA-256'},
+    base,{name:'AES-GCM',length:256},false,['decrypt']);
+}
+let LOCKMETA=null;
+async function loadLockMeta(){
+  if(LOCKMETA) return LOCKMETA;
+  const r=await fetch('data/lock.json',{cache:'no-cache'});
+  if(!r.ok) throw new Error('net');
+  LOCKMETA=await r.json();
+  return LOCKMETA;
+}
+/* 입장 코드 → 마스터 키. 코드마다 따로 감싼 값을 차례로 시도한다. */
+async function unwrapMaster(meta, code){
+  const key=await deriveKey(code);
+  const wraps=(meta&&meta.wraps)||[];
+  for(let i=0;i<wraps.length;i++){
+    try{
+      const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBuf(wraps[i].iv)},key,b64ToBuf(wraps[i].ct));
+      const mk=await crypto.subtle.importKey('raw',new Uint8Array(raw),{name:'AES-GCM'},false,['decrypt']);
+      return {key:mk, role:wraps[i].name||'전체 열람 중'};
+    }catch(e){ /* 이 코드로 감싼 키가 아님 */ }
+  }
+  return null;
+}
+async function readLockCards(masterKey){
+  const meta=await loadLockMeta();
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBuf(meta.iv)},masterKey,b64ToBuf(meta.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+async function decryptCardImage(key,id){
+  const r=await fetch('locked/'+id+'.jpg.enc',{cache:'no-cache'});
+  if(!r.ok) throw new Error('net');
+  const buf=new Uint8Array(await r.arrayBuffer());
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12));
+  const url=URL.createObjectURL(new Blob([pt],{type:'image/jpeg'}));
+  blobUrls.push(url);
+  return url;
+}
+
+function setMsg(text,ok){
+  const el=$('lockMsg'); el.textContent=text||''; el.classList.toggle('ok',!!ok);
+}
+function setProgress(done,total){
+  const p=$('prog');
+  if(!total){ p.classList.remove('on'); return; }
+  p.classList.add('on');
+  $('progBar').style.width=Math.round(done/total*100)+'%';
+}
+
+async function unlockWithCode(code,opts){
+  opts=opts||{};
+  const silent=!!opts.silent;
+  if(busy) return false;
+  busy=true;
+  const btn=$('codeBtn'); btn.disabled=true;
+  if(!silent) setMsg('');
+  else setMsg('저장된 입장 코드로 확인하는 중…',true);
+  try{
+    let meta;
+    try{ meta=await loadLockMeta(); }
+    catch(e){
+      setMsg('목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.');
+      return false;
+    }
+    const opened=await unwrapMaster(meta,code);
+    if(!opened){
+      setMsg('입장 코드가 맞지 않아요. 카드 상자의 안내 카드를 다시 확인해 주세요.');
+      if(silent) localStorage.removeItem(STORE_KEY);
+      return false;
+    }
+    const key=opened.key, role=opened.role;
+    let list;
+    try{ list=(await readLockCards(key)).cards||[]; }
+    catch(e){
+      setMsg('카드 목록을 여는 데 실패했어요. 페이지를 새로 고침해 주세요.');
+      return false;
+    }
+    setMsg('카드 '+list.length+'장을 여는 중…',true);
+    setProgress(0,list.length);
+    let done=0;
+    const queue=list.slice();
+    const worker=async()=>{
+      while(queue.length){
+        const c=queue.shift();
+        try{ c.src=await decryptCardImage(key,c.id); }
+        catch(e){ c.src=''; }
+        done++; setProgress(done,list.length);
+      }
+    };
+    await Promise.all([worker(),worker(),worker(),worker(),worker(),worker()]);
+    LOCKED=list;
+    unlocked=true;
+    ROLE=role;
+    localStorage.setItem(STORE_KEY,JSON.stringify({code:normCode(code),role:role}));
+    setProgress(0,0);
+    paintChips(); paintChrome(); paintLocked(); render();
+    setMsg('',false);
+    return true;
+  } finally {
+    busy=false; btn.disabled=false;
+  }
+}
+
+function relock(){
+  blobUrls.forEach(u=>{ try{ URL.revokeObjectURL(u); }catch(e){} });
+  blobUrls.length=0;
+  LOCKED.forEach(c=>{ delete c.src; });
+  LOCKED=[];
+  unlocked=false;
+  ROLE='';
+  localStorage.removeItem(STORE_KEY);
+  $('lockMsg').textContent='';
+  $('codeInput').value='';
+  setProgress(0,0);
+  paintChips(); paintChrome(); paintLocked(); render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ---------- 그리기 ---------- */
+function paintChrome(){
+  $('countBadge').textContent = unlocked ? '전체 '+TOTAL+'종' : '미리보기 '+PREVIEW.length+'종';
+  $('countBadge').classList.toggle('open',unlocked);
+  $('lockState').style.display = unlocked ? 'flex' : 'none';
+  $('lockStateText').textContent = unlocked
+    ? '🔓 '+(ROLE||'전체 열람 중')+' · 전체 '+TOTAL+'종이 열렸어요'
+    : '';
+  $('lockPanel').style.display = unlocked ? 'none' : 'block';
+  $('sectHead').style.display = unlocked ? 'none' : 'flex';
+  $('subLine').textContent = unlocked
+    ? '놀이교육 카드 '+TOTAL+'종 전체가 열려 있어요 · 카드를 누르면 크게 볼 수 있어요'
+    : '놀이교육 카드 '+TOTAL+'종 중 '+PREVIEW.length+'종을 먼저 보여드려요 · 카드를 누르면 크게 볼 수 있어요';
+  $('footText').textContent = unlocked
+    ? '전체 '+TOTAL+'종 열림 · '+(ROLE||'전체 열람 중')+' · 입장 코드는 이 기기에 저장돼 있어요'
+    : '미리보기 '+PREVIEW.length+'종 공개 · 나머지 '+LOCKED_N+'종은 실물 카드 구매자 전용';
+}
+
+function paintLocked(){
+  const g=$('lockedGrid');
+  if(unlocked){ g.innerHTML=''; g.style.display='none'; return; }
+  g.style.display='grid';
+  let html='';
+  for(let i=0;i<6;i++) html+='<div class="ltile"><div class="box">🔒</div><div class="cap">구매자 전용</div></div>';
+  html+='<div class="ltile more"><div class="cnt">🔒 '+LOCKED_N+'종 더 있어요</div>'
+      + '<div class="txt">입장 코드를 넣으면 앞·뒷면과 놀이 영상까지 모두 열려요</div></div>';
+  g.innerHTML=html;
+}
+
+
+function render(){
+  const grid=$('grid');
+  const empty=$('empty');
+  const needle=q.trim().toLowerCase();
+  const list=visibleCards().filter(c=>{
+    if(filter==='fav'){ if(!isFav(c.id)) return false; }
+    else if(filter!=='all' && c.color!==filter) return false;
+    if(needle){
+      const hay=[c.title,c.domain,c.items||'',c.people||'',c.place||''].join(' ').toLowerCase();
+      if(!hay.includes(needle)) return false;
+    }
+    return true;
+  });
+  grid.innerHTML='';
+  if(list.length){ empty.style.display='none'; }
+  else{
+    empty.style.display='block';
+    empty.textContent = (!unlocked && (filter!=='all' || needle))
+      ? '이 영역은 모두 구매자 전용 카드예요. 아래에서 입장 코드를 넣으면 볼 수 있어요.'
+      : '조건에 맞는 카드가 없어요.';
+  }
+  $('countBadge').textContent = unlocked
+    ? '전체 '+TOTAL+'종'
+    : (filter==='all'&&!needle ? '미리보기 '+PREVIEW.length+'종' : list.length+'종 보기');
+
+  const frag=document.createDocumentFragment();
+  list.forEach(c=>{
+    const el=document.createElement('article');
+    el.className='tile'+(flipped[c.id]?' flipped':'');
+    const col=FAMILY[c.color]||'#5F6874';
+    const img=c.src||('cards/'+c.id+'.jpg');
+    el.innerHTML=`
+      <button class="fav ${isFav(c.id)?'on':''}" aria-label="오늘 수업 찜">${isFav(c.id)?'★':'☆'}</button>
+      <div class="stage">
+        <div class="inner">
+          <div class="face front"><div class="split front" style="background-image:url('${img}')"></div><span class="tag">앞면</span>${c.qr?'<span class="qr-dot">영상 QR</span>':''}</div>
+          <div class="face back"><div class="split back" style="background-image:url('${img}')"></div><span class="tag">뒷면 · 놀이 방법</span></div>
+        </div>
+      </div>
+      <h2>${c.title}</h2>
+      <div class="domain" style="color:${col}">${c.domain}</div>
+      <div class="mini">${c.people?c.people+' · ':''}${c.time?c.time+' · ':''}${c.place||''}</div>
+      <div class="actions">
+        <button class="flip-sm" type="button">↻ 뒤집기</button>
+        ${c.link?`<a class="vid" href="${c.link}" target="_blank" rel="noopener">▶ 놀이 영상</a>`:''}
+      </div>`;
+    el.querySelector('.fav').addEventListener('click',e=>{
+      e.stopPropagation(); toggleFav(c.id);
+    });
+    el.querySelector('.flip-sm').addEventListener('click',e=>{
+      e.stopPropagation();
+      flipped[c.id]=!flipped[c.id];
+      el.classList.toggle('flipped',!!flipped[c.id]);
+    });
+    el.querySelector('.stage').addEventListener('click',()=>openModal(c));
+    el.querySelector('h2').addEventListener('click',()=>openModal(c));
+    frag.appendChild(el);
+  });
+  grid.appendChild(frag);
+}
+
+/* ---------- 필터·검색 ---------- */
+$('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); filter=b.dataset.filter; render();
+});
+$('search').addEventListener('input',e=>{ q=e.target.value; render(); });
+
+/* ---------- 입장 코드 폼 ---------- */
+$('codeForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const code=$('codeInput').value.trim();
+  if(!code){ setMsg('입장 코드를 입력해 주세요.'); return; }
+  const ok=await unlockWithCode(code);
+  if(ok){
+    setMsg('');
+    setTimeout(()=>{ window.scrollTo({top:0,behavior:'smooth'}); },120);
+  }
+});
+$('relock').addEventListener('click',relock);
+
+/* ---------- 모달 ---------- */
+let mCard=null, mSide='front', mZoom=1;
+function applyZoom(){
+  const wrap=$('mWrap'), stage=$('mStage');
+  const pct=Math.round(mZoom*100);
+  $('zReset').textContent=pct+'%';
+  if(mZoom>1){ wrap.classList.add('zoomed'); stage.style.width=pct+'%'; }
+  else{ wrap.classList.remove('zoomed'); stage.style.width='100%'; }
+}
+function paintModal(){
+  if(!mCard) return;
+  const stage=$('mStage');
+  $('mTitle').textContent=mCard.title+(mSide==='front'?' (앞면)':' (뒷면)');
+  $('mImg').src=mCard.src||('cards/'+mCard.id+'.jpg');
+  stage.classList.toggle('back', mSide==='back');
+  $('mFlip').textContent=mSide==='front'?'뒷면 ↻':'앞면 ↺';
+  const v=$('mVid');
+  if(mCard.link){ v.href=mCard.link; v.style.display='inline-block'; }
+  else{ v.removeAttribute('href'); v.style.display='none'; }
+}
+function openModal(c){
+  mCard=c; mSide='front'; mZoom=1;
+  paintModal(); applyZoom();
+  $('modal').classList.add('open');
+}
+$('zIn').addEventListener('click',()=>{mZoom=Math.min(3.5,+(mZoom+.5).toFixed(1));applyZoom();});
+$('zOut').addEventListener('click',()=>{mZoom=Math.max(1,+(mZoom-.5).toFixed(1));applyZoom();});
+$('zReset').addEventListener('click',()=>{mZoom=1;applyZoom();});
+$('mFlip').addEventListener('click',()=>{mSide=mSide==='front'?'back':'front';paintModal();});
+$('mClose').addEventListener('click',()=>$('modal').classList.remove('open'));
+$('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').classList.remove('open');});
+
+/* Single tap = flip, Double tap = zoom, Two-finger pinch = smooth zoom */
+let tapTimer=null, lastTap=0, pinchStartDist=0, pinchStartZoom=1, didPinch=false;
+const mWrap=$('mWrap');
+function touchDist(t){
+  const dx=t[0].clientX-t[1].clientX, dy=t[0].clientY-t[1].clientY;
+  return Math.hypot(dx,dy);
+}
+mWrap.addEventListener('touchstart',e=>{
+  if(e.touches.length===2){
+    didPinch=true;
+    if(tapTimer){clearTimeout(tapTimer);tapTimer=null;}
+    pinchStartDist=touchDist(e.touches);
+    pinchStartZoom=mZoom;
+  }
+},{passive:true});
+mWrap.addEventListener('touchmove',e=>{
+  if(e.touches.length===2 && pinchStartDist>0){
+    e.preventDefault();
+    const scale=touchDist(e.touches)/pinchStartDist;
+    mZoom=Math.max(1,Math.min(3.5,+(pinchStartZoom*scale).toFixed(2)));
+    applyZoom();
+  }
+},{passive:false});
+mWrap.addEventListener('touchend',e=>{ if(e.touches.length<2){ pinchStartDist=0; } },{passive:true});
+
+$('mImg').addEventListener('click',()=>{
+  if(didPinch){ didPinch=false; return; }
+  const now=Date.now();
+  if(now-lastTap<280){
+    if(tapTimer){clearTimeout(tapTimer);tapTimer=null;}
+    mZoom=mZoom>1?1:2;
+    applyZoom();
+    lastTap=0;
+  } else {
+    lastTap=now;
+    tapTimer=setTimeout(()=>{
+      mSide=mSide==='front'?'back':'front';
+      paintModal();
+      tapTimer=null;
+    },280);
+  }
+});
+
+/* ---------- 시작 ---------- */
+$('buyLink').href = SITE.purchaseUrl || SITE.fallbackUrl;
+$('buyLink').textContent = SITE.storeLabel;
+$('buyLink').target='_blank'; $('buyLink').rel='noopener';
+paintChips(); paintChrome(); paintLocked(); render();
+
+function savedAccess(){
+  const raw=localStorage.getItem(STORE_KEY);
+  if(!raw) return null;
+  try{
+    const o=JSON.parse(raw);
+    if(o && o.code) return {code:o.code, role:o.role||''};
+  }catch(e){}
+  return {code:raw, role:''};
+}
+
+(function boot(){
+  /* 전용 링크: ?key=코드 (또는 ?code=코드) → 입력 없이 자동 해제, 주소창에서는 코드를 지운다 */
+  const params=new URLSearchParams(location.search);
+  const rawLink=params.has('key') ? params.get('key') : params.get('code');
+  const linkCode=(rawLink||'').trim();
+  if(linkCode){
+    params.delete('key'); params.delete('code');
+    const qs=params.toString();
+    try{ history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash); }catch(e){}
+  }
+  const saved=savedAccess();
+  const code=linkCode || (saved && saved.code);
+  if(!code) return;
+  if(!(window.crypto && crypto.subtle)){
+    setMsg('이 브라우저에서는 잠금 해제를 지원하지 않아요. 사파리·크롬 최신 버전으로 열어 주세요.');
+    return;
+  }
+  unlockWithCode(code,{silent:!linkCode}).then(ok=>{
+    if(ok) return;
+    setMsg(linkCode
+      ? '링크에 담긴 입장 코드가 맞지 않아요. 카드 상자의 코드를 직접 넣어 주세요.'
+      : '저장된 입장 코드가 만료되었어요. 카드 상자의 코드를 다시 넣어 주세요.');
+  });
+})();
+</script>
+</body>
+</html>
