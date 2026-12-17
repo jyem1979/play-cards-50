@@ -1,663 +1,1601 @@
 <!doctype html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
-<title>오늘 뭐하고 놀까?</title>
-<meta name="description" content="놀이강사 엄마샘이 만든 놀이교육 카드 51종. 6종은 미리보기로 바로 볼 수 있고, 실물 카드를 구입하면 입장 코드로 전체 카드를 열 수 있어요.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+<title>오늘 뭐 하고 놀까? · 엄마샘 놀이카드 51</title>
+<meta name="description" content="교실·돌봄교실에서 바로 쓰는 엄마샘 놀이카드 51종. 6종은 무료로 바로 보고, 실물 카드를 구입하면 입장 코드로 51종 전체를 열 수 있어요.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="오늘 뭐하고 놀까?">
-<meta property="og:description" content="교실·돌봄교실에서 바로 쓰는 놀이교육 카드. 미리보기 6종 공개, 실물 카드 구매자에게 전체 51종을 열어 드려요.">
-<meta property="og:image" content="https://jyem1979.github.io/play-cards-50/cards/3.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🃏</text></svg>">
+<meta property="og:title" content="오늘 뭐 하고 놀까? · 엄마샘 놀이카드 51">
+<meta property="og:description" content="준비물 없이 바로 시작하는 놀이부터 마음을 모으는 협동놀이까지, 카드 한 장으로 만나는 51가지 놀이.">
+<meta property="og:image" content="img/box-front.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232E9BCE'/><rect x='24' y='34' width='40' height='46' rx='7' fill='%23fff' opacity='.95'/><rect x='36' y='22' width='40' height='46' rx='7' fill='%23fff' opacity='.6'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#FBF6EC; --paper-2:#F3EBDA; --ink:#20242C; --ink-soft:#5F6874;
-    --line:#E4D9C2; --white:#FFFDF8; --star:#E9A11B;
-    --shadow:0 6px 18px rgba(60,48,28,.10);
-    --blue:#2E9BCE; --orange:#E86C28; --green:#319634; --yellow:#E8A003;
-    --teal:#015A63; --pink:#E7287C; --purple:#8167AE;
+    --ivory:#FDFBF6; --paper:#FFFFFF; --ink:#1E2A33; --ink-2:#3B4A55; --muted:#63707C;
+    --line:#ECE4D6; --line-soft:#F2EDE3;
+    --sky:#2E9BCE; --sky-deep:#1D7CA6; --sky-soft:#EDF8FD; --sky-soft-2:#F4FBFE;
+    --orange:#E86C28; --orange-soft:#FDF0E7;
+    --green:#319634; --green-soft:#ECF6E9;
+    --yellow:#E8A003; --yellow-soft:#FDF4DE;
+    --pink:#E7287C; --pink-soft:#FDECF3;
+    --teal:#015A63; --teal-soft:#E8F3F3;
+    --purple:#8167AE; --purple-soft:#F1EDF7;
+    --r-lg:28px; --r-md:20px; --r-sm:14px; --r-pill:999px;
+    --shadow:0 14px 40px rgba(36,78,102,.10);
+    --shadow-sm:0 6px 18px rgba(36,78,102,.08);
+    --maxw:1120px;
+    --font:'Noto Sans KR','Noto Sans CJK KR',-apple-system,BlinkMacSystemFont,system-ui,'Malgun Gothic',sans-serif;
+    --font-title:'Jua','Noto Sans KR','Noto Sans CJK KR',sans-serif;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#16181C; --paper-2:#22262D; --ink:#F1F3F7; --ink-soft:#A2ABB8;
-      --line:#333A44; --white:#1E232A; --star:#FBBF24;
-      --shadow:0 6px 20px rgba(0,0,0,.45);
-      --blue:#5AB8E6; --orange:#F2913F; --green:#4FB762; --yellow:#E8B23A;
-      --teal:#2AA3A2; --pink:#F0629E; --purple:#A08BC7;
-    }
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;line-height:1.45}
-  .wrap{max-width:1060px;margin:0 auto;padding:16px 14px calc(30px + env(safe-area-inset-bottom))}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0;overflow-x:hidden}
+  body{background:var(--ivory); color:var(--ink); font-family:var(--font);
+    font-size:16px; line-height:1.68; letter-spacing:-.01em;
+    word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  svg{display:block}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  img{max-width:100%;display:block}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--sky-deep)}
+  h1,h2,h3{font-family:var(--font-title);font-weight:400;margin:0;line-height:1.22;letter-spacing:-.01em}
+  p{margin:0}
 
-  header{margin-bottom:12px}
-  .title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-  h1{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:23px;letter-spacing:-.01em}
-  .badge{font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;
-    background:var(--ink);color:var(--paper);white-space:nowrap}
-  .badge.open{background:var(--green);color:#fff}
-  .sub{margin:6px 0 0;font-size:12.5px;color:var(--ink-soft)}
-
-  .lockstate{display:flex;align-items:center;gap:8px;margin-top:10px;padding:8px 11px;
-    border-radius:12px;background:rgba(47,155,65,.12);border:1px solid rgba(47,155,65,.35);
-    font-size:12.5px;font-weight:700;color:var(--green);flex-wrap:wrap}
-  .lockstate button{margin-left:auto;border:1px solid rgba(47,155,65,.45);background:transparent;
-    color:var(--green);font-family:inherit;font-size:11.5px;font-weight:800;padding:4px 9px;
-    border-radius:999px;cursor:pointer}
-
-  .sticky{position:sticky;top:0;z-index:20;background:var(--paper);padding:8px 0 10px;margin-bottom:4px}
-  .search{width:100%;padding:11px 14px;border-radius:14px;border:1px solid var(--line);
-    background:var(--white);color:var(--ink);font-size:14px;font-family:inherit;outline:none}
-  .search:focus{border-color:var(--ink-soft)}
-  .chips{display:flex;gap:7px;overflow-x:auto;margin-top:9px;padding-bottom:2px;
-    scrollbar-width:none;min-width:0}
-  .chips::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--white);color:var(--ink);
-    padding:7px 11px;border-radius:999px;font-size:12.5px;font-weight:700;font-family:inherit;
-    cursor:pointer;white-space:nowrap;transition:transform .12s}
-  .chip:active{transform:scale(.96)}
-  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-  .chip[data-filter="blue"].active{background:var(--blue);border-color:var(--blue);color:#fff}
-  .chip[data-filter="orange"].active{background:var(--orange);border-color:var(--orange);color:#fff}
-  .chip[data-filter="green"].active{background:var(--green);border-color:var(--green);color:#fff}
-  .chip[data-filter="yellow"].active{background:var(--yellow);border-color:var(--yellow);color:#fff}
-  .chip[data-filter="teal"].active{background:var(--teal);border-color:var(--teal);color:#fff}
-  .chip[data-filter="pink"].active{background:var(--pink);border-color:var(--pink);color:#fff}
-  .chip[data-filter="purple"].active{background:var(--purple);border-color:var(--purple);color:#fff}
-
-  .sect{display:flex;align-items:baseline;gap:8px;margin:2px 2px 10px}
-  .sect h2{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:16.5px}
-  .sect span{font-size:12px;color:var(--ink-soft)}
-
-  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-  @media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
-  @media(min-width:920px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-
-  .tile{position:relative;background:var(--white);border:1px solid var(--line);border-radius:16px;
-    padding:0;overflow:hidden;box-shadow:var(--shadow);min-width:0;cursor:pointer;
-    -webkit-user-select:none;user-select:none}
-  .tile .stage{position:relative;width:100%;aspect-ratio:3/4;perspective:900px;
-    border-radius:15px 15px 0 0;overflow:hidden}
-  .tile .inner{position:absolute;inset:0;transform-style:preserve-3d;
-    transition:transform .5s cubic-bezier(.22,.61,.36,1)}
-  .tile.flipped .inner{transform:rotateY(180deg)}
-  .tile .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
-    border-radius:0;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
-  .tile .face.back{transform:rotateY(180deg)}
-  .tile .split{width:100%;height:100%;background-size:200% 100%;background-repeat:no-repeat;background-color:#fff}
-  .tile .split.front{background-position:0% 50%}
-  .tile .split.back{background-position:100% 50%}
-  .tile .tag{position:absolute;top:6px;left:6px;font-size:9.5px;font-weight:800;padding:2px 6px;
-    border-radius:999px;background:rgba(18,22,28,.72);color:#fff;letter-spacing:.02em}
-  .tile .qr-dot{position:absolute;bottom:6px;left:6px;font-size:9.5px;font-weight:800;
-    padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.92);color:#1F7A3A;
-    border:1px solid rgba(31,122,58,.35)}
-  .tile .fav{position:absolute;top:5px;right:5px;width:26px;height:26px;border-radius:9px;
-    border:none;background:rgba(255,255,255,.9);color:#8A93A0;font-size:14px;line-height:1;
-    display:grid;place-items:center;cursor:pointer;z-index:3}
-  .tile .fav.on{color:var(--star);background:rgba(242,175,40,.22)}
-  .tile h2{margin:8px 10px 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;
-    font-size:14.5px;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;
-    -webkit-box-orient:vertical}
-  .tile .domain{margin:4px 10px 0;font-size:10.5px;font-weight:800;letter-spacing:.01em}
-  .tile .mini{margin:3px 10px 0;font-size:10.5px;color:var(--ink-soft);
+  .site-head{position:sticky;top:0;z-index:40;background:rgba(253,251,246,.94);
+    backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line-soft)}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:10px;
+    max-width:var(--maxw);margin:0 auto;padding:10px 20px;min-height:60px}
+  .brand{display:flex;align-items:center;gap:9px;min-width:0}
+  .brand-mark{flex:0 0 auto;width:34px;height:34px;border-radius:11px;background:var(--sky);
+    display:grid;place-items:center;box-shadow:0 4px 12px rgba(46,155,206,.28)}
+  .brand-mark svg{width:20px;height:20px}
+  .brand-text{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+  .brand-text strong{font-family:var(--font-title);font-weight:400;font-size:clamp(15px,4.3vw,17px);
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .tile .actions{display:flex;gap:5px;margin:6px 10px 10px;flex-wrap:wrap}
-  .tile .vid,.tile .flip-sm{display:inline-block;padding:4px 8px;border-radius:9px;
-    font-size:11px;font-weight:800;text-decoration:none;background:var(--paper-2);
-    color:var(--ink);border:1px solid var(--line);cursor:pointer;font-family:inherit}
+  .brand-text small{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.02em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  .link-quiet{display:none;font-size:14px;font-weight:700;color:var(--ink-2);padding:8px 10px;border-radius:var(--r-pill)}
+  .link-quiet:hover{background:var(--sky-soft)}
+  .btn-buyer{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:var(--r-pill);
+    background:var(--paper);border:1.5px solid var(--sky);color:var(--sky-deep);
+    font-size:13.5px;font-weight:800;white-space:nowrap}
+  .btn-buyer:hover{background:var(--sky);color:#fff}
+  .btn-buyer svg{width:15px;height:15px}
+  @media(min-width:720px){.link-quiet{display:inline-block}}
 
-  .empty{text-align:center;padding:30px 16px;color:var(--ink-soft);font-size:13.5px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:54px;padding:0 22px;border-radius:var(--r-pill);
+    font-size:16px;font-weight:800;letter-spacing:-.01em;text-align:center;
+    transition:transform .14s ease, background .18s ease, color .18s ease;max-width:100%}
+  .btn:active{transform:scale(.985)}
+  .btn-primary{background:var(--sky);color:#fff;box-shadow:0 10px 24px rgba(46,155,206,.30)}
+  .btn-primary:hover{background:var(--sky-deep)}
+  .btn-outline{background:var(--paper);color:var(--sky-deep);border:1.5px solid #BFE3F2}
+  .btn-outline:hover{border-color:var(--sky);background:var(--sky-soft)}
+  .btn-ghost{background:#fff;color:var(--ink-2);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:#D8CDB9}
+  .btn-sm{min-height:42px;padding:0 15px;font-size:13.5px;font-weight:700}
 
-  /* ---- 구매자 전용 잠금 ---- */
-  .lockpanel{margin-top:20px;border:1px solid var(--line);border-radius:20px;background:var(--white);
-    box-shadow:var(--shadow);padding:20px 16px;text-align:center}
-  .lockpanel .ic{font-size:30px;line-height:1}
-  .lockpanel h2{margin:8px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px}
-  .lockpanel p{margin:8px auto 0;max-width:460px;font-size:13px;color:var(--ink-soft)}
-  .codeform{display:flex;gap:8px;margin:14px auto 0;max-width:420px}
-  .codeform input{flex:1;min-width:0;padding:12px 14px;border-radius:13px;border:1px solid var(--line);
-    background:var(--paper);color:var(--ink);font-size:15px;font-family:inherit;letter-spacing:.06em;
-    text-transform:uppercase;outline:none}
-  .codeform input:focus{border-color:var(--ink-soft)}
-  .codeform button{flex:0 0 auto;padding:12px 18px;border-radius:13px;border:none;background:var(--ink);
-    color:var(--paper);font-size:14.5px;font-weight:800;font-family:inherit;cursor:pointer}
-  .codeform button:disabled{opacity:.55;cursor:default}
-  .lockmsg{min-height:20px;margin:9px 0 0;font-size:12.5px;font-weight:700;color:#C2410C}
-  .lockmsg.ok{color:var(--green)}
-  .progress{display:none;width:100%;max-width:420px;height:6px;margin:10px auto 0;border-radius:999px;
-    background:var(--paper-2);overflow:hidden}
-  .progress.on{display:block}
-  .progress i{display:block;height:100%;width:0;background:var(--star);transition:width .25s}
-  .buyrow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-  .buyrow a{display:inline-block;padding:11px 16px;border-radius:13px;text-decoration:none;
-    font-size:13px;font-weight:800}
-  .buybtn{background:var(--ink);color:var(--paper)}
-  .ghostbtn{background:var(--paper-2);color:var(--ink);border:1px solid var(--line)}
-  .hintline{margin-top:12px;font-size:11.5px;color:var(--ink-soft)}
+  /* ---------- 히어로 ---------- */
+  .hero{position:relative;padding:22px 0 0}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:26px;align-items:center;padding-bottom:34px}
+  @media(min-width:940px){
+    .hero-grid{grid-template-columns:1.02fr .98fr;gap:48px;padding:18px 0 46px}
+    .hero-copy{max-width:560px}
+    .cta-row .btn{flex:0 1 auto;min-width:220px}
+  }
+  .hero-copy{min-width:0}
+  .hero-kicker{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:var(--r-pill);
+    background:var(--sky-soft);color:var(--sky-deep);font-size:12.5px;font-weight:800;letter-spacing:.02em}
+  .hero-kicker i{width:6px;height:6px;border-radius:50%;background:var(--sky);display:block}
+  .hero h1{font-size:clamp(34px,8.6vw,56px);margin:14px 0 0;color:var(--ink)}
+  .hero h1 .accent{position:relative;display:inline-block;z-index:1}
+  .hero h1 .accent::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:12px;
+    background:rgba(232,160,3,.28);border-radius:6px;z-index:-1}
+  .lead{margin-top:18px;font-size:clamp(16px,4.2vw,19px);font-weight:700;color:var(--ink-2);line-height:1.62}
+  .lead b{color:var(--sky-deep);font-weight:800}
+  .lead-2{margin-top:12px;font-size:clamp(15px,3.9vw,17.5px);font-weight:500;color:var(--ink-2);line-height:1.7}
+  .lead-2 b{color:var(--ink);font-weight:800}
+  .lead-3{margin-top:14px;font-size:clamp(14.5px,3.7vw,16.5px);color:var(--muted);line-height:1.72}
+  .lead-3 b{color:var(--sky-deep);font-weight:800}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .cta-row .btn{flex:1 1 210px}
+  .micro-note{margin-top:12px;font-size:12.5px;color:var(--muted);font-weight:700;display:flex;align-items:flex-start;gap:6px}
+  .micro-note svg{width:14px;height:14px;flex:0 0 auto;color:var(--green);margin-top:4px}
+  .micro-note span{min-width:0}
+  @media(max-width:359px){
+    .head-in{padding:8px 14px}
+    .brand-text small{display:none}
+    .btn-buyer{padding:8px 11px;font-size:12.5px}
+  }
+  .hero-media{min-width:0;position:relative}
+  .box-shot{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);
+    background:linear-gradient(180deg,#F3FBFE,#EAF6FC);border:1px solid #E1EFF7}
+  .box-shot img{width:100%;height:auto;display:block}
+  .box-shot .cap{position:absolute;left:12px;bottom:12px;font-size:11.5px;font-weight:800;
+    padding:5px 10px;border-radius:var(--r-pill);background:rgba(255,255,255,.92);color:var(--ink-2);
+    border:1px solid var(--line)}
 
-  .lockedgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:14px}
-  @media(min-width:620px){.lockedgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
-  @media(min-width:920px){.lockedgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-  .ltile{border-radius:16px;border:1px dashed var(--line);background:var(--paper-2);padding:8px}
-  .ltile .box{aspect-ratio:3/4;border-radius:11px;display:grid;place-items:center;font-size:22px;
-    color:var(--ink-soft);
-    background:repeating-linear-gradient(45deg,rgba(120,130,145,.10) 0 10px,transparent 10px 20px)}
-  .ltile .cap{margin:8px 2px 2px;font-size:10.5px;font-weight:800;color:var(--ink-soft);text-align:center}
-  .ltile.more{grid-column:1/-1;border-style:solid;text-align:center;padding:16px 12px}
-  .ltile.more .cnt{font-family:'Jua','Pretendard',sans-serif;font-size:17px;color:var(--ink)}
-  .ltile.more .txt{font-size:12px;color:var(--ink-soft);margin-top:4px}
+  .wave{display:block;width:100%;height:52px;line-height:0}
+  .wave svg{width:100%;height:100%;display:block}
 
-  .foot{margin-top:22px;padding:13px 15px;border-radius:16px;background:var(--paper-2);
-    border:1px dashed var(--line);font-size:12.5px;color:var(--ink-soft);
-    display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-  .foot a{display:inline-block;padding:8px 13px;border-radius:12px;background:var(--ink);
-    color:var(--paper);text-decoration:none;font-weight:800;font-size:12.5px}
+  section{position:relative}
+  .sect-head{text-align:center;max-width:660px;margin:0 auto}
+  .sect-head h2{font-size:clamp(22px,5.6vw,32px);color:var(--ink)}
+  .sect-head .sub{margin-top:9px;font-size:clamp(14.5px,3.8vw,16.5px);color:var(--muted);font-weight:600}
+  .sect-kicker{display:inline-block;margin-bottom:10px;font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--sky-deep)}
 
-  .modal{position:fixed;inset:0;background:rgba(10,12,16,.96);display:none;flex-direction:column;
-    align-items:center;justify-content:center;padding:14px 12px calc(16px + env(safe-area-inset-bottom));z-index:100}
+  /* ---------- 2. 오늘의 놀이 뽑기 ---------- */
+  .draw-sect{background:var(--sky-soft-2);padding:34px 0 46px}
+  .draw-inner{max-width:820px;margin:0 auto;padding:0 20px}
+  .draw-cta{display:flex;justify-content:center;margin-top:22px}
+  .draw-cta .btn{min-width:min(300px,100%);gap:9px}
+  .draw-cta svg{width:19px;height:19px}
+  .draw-card{position:relative;margin-top:24px;background:var(--paper);border-radius:var(--r-lg);
+    box-shadow:var(--shadow);border:1px solid #E6F2F8;overflow:hidden;min-width:0;opacity:1;
+    transition:transform .17s ease-in, opacity .17s ease-in}
+  .draw-card.flip-out{transform:perspective(1000px) rotateY(78deg) scale(.97);opacity:.35}
+  .draw-card.flip-in{animation:flipIn .34s cubic-bezier(.2,.7,.3,1)}
+  @keyframes flipIn{from{transform:perspective(1000px) rotateY(-70deg) scale(.97);opacity:.3}
+    to{transform:perspective(1000px) rotateY(0deg) scale(1);opacity:1}}
+  .dc-grid{display:grid;grid-template-columns:1fr;gap:0}
+  .dc-media{position:relative;background:#F7FBFD;padding:14px}
+  .dc-img{width:100%;aspect-ratio:3/2;background-color:#fff;background-repeat:no-repeat;
+    background-position:center;background-size:cover;border-radius:12px}
+  .dc-body{padding:20px 20px 22px;min-width:0}
+  .dc-label{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--sky-deep)}
+  .dc-badge{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:var(--r-pill);
+    font-size:11px;font-weight:800;color:var(--sky-deep);background:var(--sky-soft);border:1px solid #CFE9F5}
+  .dc-title{font-size:clamp(21px,5.4vw,27px);margin-top:6px;color:var(--ink)}
+  .dc-domain{display:inline-block;margin-top:8px;padding:4px 11px;border-radius:var(--r-pill);font-size:12px;font-weight:800}
+  .dc-line{margin-top:14px;padding:13px 15px;border-radius:var(--r-sm);background:var(--sky-soft);
+    font-size:15px;font-weight:700;color:var(--ink-2);line-height:1.6;border-left:3px solid var(--sky)}
+  .dc-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+  .meta-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:var(--r-pill);
+    background:#F7F4EC;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink-2);white-space:nowrap}
+  .meta-chip svg{width:14px;height:14px;color:var(--muted);flex:0 0 auto}
+  .dc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .dc-actions .btn{flex:1 1 130px;min-height:46px;font-size:14px;padding:0 12px}
+  .btn-fav-on{background:var(--yellow-soft);border-color:#F0C86A;color:#8A5E00}
+  .draw-foot{margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted)}
+  @media(min-width:760px){
+    .dc-grid{grid-template-columns:320px 1fr}
+    .dc-media{padding:18px}
+    .dc-body{padding:28px 26px}
+    .dc-actions .btn{flex:0 1 auto}
+  }
+
+  /* ---------- 3. 상황별 추천 ---------- */
+  .situ-sect{padding:44px 0 52px;background:#fff}
+  .situ-grid{display:grid;grid-template-columns:1fr;gap:11px;margin-top:26px}
+  .situ{display:flex;align-items:center;gap:12px;min-height:66px;padding:13px 16px;border-radius:var(--r-md);
+    border:1.5px solid var(--line);background:var(--paper);text-align:left;
+    box-shadow:0 3px 10px rgba(36,78,102,.04);transition:transform .14s,border-color .16s,box-shadow .16s}
+  .situ:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+  .situ .ic{flex:0 0 auto;width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
+  .situ .ic svg{width:21px;height:21px}
+  .situ .tx{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.45;min-width:0}
+  .situ .arrow{flex:0 0 auto;margin-left:auto;color:#C3CBD2}
+  .situ .arrow svg{width:16px;height:16px}
+  .situ[data-tone="sky"]{border-color:#D6EDF8} .situ[data-tone="sky"] .ic{background:var(--sky-soft);color:var(--sky-deep)}
+  .situ[data-tone="orange"]{border-color:#F8E0CE} .situ[data-tone="orange"] .ic{background:var(--orange-soft);color:var(--orange)}
+  .situ[data-tone="green"]{border-color:#D8EBD3} .situ[data-tone="green"] .ic{background:var(--green-soft);color:var(--green)}
+  .situ[data-tone="yellow"]{border-color:#F6E7C0} .situ[data-tone="yellow"] .ic{background:var(--yellow-soft);color:#B77B00}
+  .situ[data-tone="pink"]{border-color:#F8D8E6} .situ[data-tone="pink"] .ic{background:var(--pink-soft);color:var(--pink)}
+  .situ[data-tone="teal"]{border-color:#CFE4E5} .situ[data-tone="teal"] .ic{background:var(--teal-soft);color:var(--teal)}
+  .situ.active{border-color:var(--sky);background:var(--sky-soft)}
+  .situ-tip{margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted)}
+  @media(min-width:640px){.situ-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+  @media(min-width:1000px){.situ-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+  .situ-result{margin-top:26px;border-top:1px dashed var(--line);padding-top:22px}
+  .situ-result[hidden]{display:none}
+  .situ-result .sr-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+  .situ-result .sr-head h3{font-size:clamp(17px,4.4vw,21px);color:var(--ink)}
+  .sr-count{font-size:12.5px;font-weight:800;color:var(--sky-deep);background:var(--sky-soft);
+    border:1px solid #CFE9F5;border-radius:var(--r-pill);padding:5px 11px}
+  .sr-close{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--muted);
+    border:1px solid var(--line);border-radius:var(--r-pill);padding:6px 12px;background:#fff}
+  /* 상황별 목록 바로 위 안내 한 줄 (지금은 '비 오는 날 교실놀이'에만 나온다) */
+  .sr-guide{display:flex;align-items:flex-start;gap:9px;margin:0 0 16px;padding:12px 15px;
+    background:#FFF7E6;border:1px solid #F6E3BC;border-radius:var(--r-md);
+    font-size:13px;font-weight:700;line-height:1.6;color:#7A5310;word-break:keep-all}
+  .sr-guide[hidden]{display:none}
+  .sr-guide .gi{flex:0 0 auto;font-size:14px;line-height:1.5}
+
+  /* ---------- 섹션 4·5 카드 타일 ---------- */
+  .free-sect{padding:46px 0 54px;background:var(--ivory)}
+  .all-sect{padding:46px 0 56px;background:#fff}
+  .free-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+  @media(min-width:620px){.free-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+  @media(min-width:960px){.free-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .tile{background:var(--white,#fff);border:1px solid var(--line);border-radius:var(--r-md);
+    overflow:hidden;box-shadow:var(--shadow-sm);min-width:0;display:flex;flex-direction:column;position:relative}
+  .tile .thumb{position:relative;width:100%;aspect-ratio:3/2;background-color:#fff;background-repeat:no-repeat;
+    background-position:center;background-size:cover;cursor:pointer}
+  .tile .thumb .tag{position:absolute;left:8px;top:8px;font-size:10.5px;font-weight:800;padding:3px 8px;
+    border-radius:var(--r-pill);background:rgba(18,22,28,.72);color:#fff}
+  .tile .thumb .tag.free{background:rgba(49,150,52,.92)}
+  .tile .thumb .lockbadge{position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:9px;
+    background:rgba(255,255,255,.94);display:grid;place-items:center;color:var(--ink-2);border:1px solid var(--line)}
+  .tile .thumb .lockbadge svg{width:14px;height:14px}
+  .tile-body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+  .tile h3{font-size:15px;line-height:1.3;color:var(--ink);font-family:var(--font-title);font-weight:400}
+  .tile .domain{font-size:11px;font-weight:800}
+  .tile .mini{font-size:11.5px;color:var(--muted);overflow-wrap:anywhere}
+  .tile .curio{font-size:12.5px;color:var(--ink-2);line-height:1.55;margin-top:2px}
+  .tile .actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+  .tile .vid,.tile .more-btn{display:inline-block;padding:5px 9px;border-radius:9px;font-size:11.5px;
+    font-weight:800;background:var(--paper-2,#F7F4EC);color:var(--ink);border:1px solid var(--line)}
+  .tile .fav{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:9px;border:none;
+    background:rgba(255,255,255,.92);color:#8A93A0;font-size:15px;display:grid;place-items:center;z-index:3;cursor:pointer}
+  .tile .fav.on{color:#E9A11B;background:rgba(242,175,40,.22)}
+  .tile.is-locked .thumb{cursor:pointer}
+  .tile.is-locked .curio{color:var(--ink-2)}
+
+  .count-badges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+  .count-badges .cb{font-size:12px;font-weight:800;padding:5px 11px;border-radius:var(--r-pill);
+    background:#F7F4EC;border:1px solid var(--line);color:var(--ink-2)}
+  .count-badges .cb.free{background:var(--green-soft);border-color:#CFE4CB;color:#1F6B22}
+  .count-badges .cb.locked{background:var(--sky-soft);border-color:#CFE9F5;color:var(--sky-deep)}
+  .filter-bar{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+  .searchbox{position:relative}
+  .searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted)}
+  .searchbox input{width:100%;padding:13px 14px 13px 40px;border-radius:var(--r-pill);border:1.5px solid var(--line);
+    background:#fff;color:var(--ink);font-size:14.5px;font-family:inherit;outline:none}
+  .searchbox input:focus{border-color:var(--sky)}
+  .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:3px;scrollbar-width:none;min-width:0}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--ink);
+    padding:8px 12px;border-radius:var(--r-pill);font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer}
+  .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip[data-f="blue"].active{background:var(--sky);border-color:var(--sky)}
+  .chip[data-f="orange"].active{background:var(--orange);border-color:var(--orange)}
+  .chip[data-f="green"].active{background:var(--green);border-color:var(--green)}
+  .chip[data-f="yellow"].active{background:var(--yellow);border-color:var(--yellow)}
+  .chip[data-f="teal"].active{background:var(--teal);border-color:var(--teal)}
+  .chip[data-f="pink"].active{background:var(--pink);border-color:var(--pink)}
+  .chip[data-f="purple"].active{background:var(--purple);border-color:var(--purple)}
+  .chip[data-f="fav"].active{background:#B77B00;border-color:#B77B00}
+  .chip .n{font-weight:700;opacity:.75;margin-left:2px}
+
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:18px}
+  @media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+  @media(min-width:930px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .grid-headline{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-top:26px}
+  .grid-headline h3{font-size:clamp(17px,4.2vw,20px)}
+  .grid-headline .num{font-size:12.5px;font-weight:800;color:var(--muted)}
+  .grid-note{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .empty{margin-top:18px;text-align:center;padding:26px 18px;border:1px dashed var(--line);
+    border-radius:var(--r-md);background:#FBF7EE;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+  .empty b{color:var(--sky-deep)}
+
+  /* 잠금 안내 패널 */
+  .lock-note{background:linear-gradient(180deg,#FFFDF8,#FFF8EA);border:1px solid #EFE2C8;
+    border-radius:var(--r-md);padding:18px 16px;margin-top:22px}
+  .lock-note p{font-size:14px;font-weight:700;color:var(--ink-2);line-height:1.7;text-align:center}
+  .lock-note .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .lock-note .row .btn{min-height:46px;font-size:14px;padding:0 16px}
+
+  /* ---------- 6. 영상 ---------- */
+  .video-sect{padding:46px 0 54px;background:var(--sky-soft-2)}
+  .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+  @media(min-width:760px){.video-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+  .vcard{background:#fff;border:1px solid #DCEFF8;border-radius:var(--r-md);overflow:hidden;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+  .vcard a{display:block}
+  .vwrap{position:relative;aspect-ratio:3/2;background-size:cover;background-position:center}
+  .vwrap .play{position:absolute;inset:0;display:grid;place-items:center}
+  .vwrap .play span{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.94);
+    display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+  .vwrap .play svg{width:18px;height:18px;color:var(--sky-deep);margin-left:2px}
+  .vcap{padding:10px 12px 12px;font-size:12.5px;font-weight:700;color:var(--ink-2);line-height:1.5}
+  .vcap small{isplay:none;display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+  .video-fact{margin-top:18px;text-align:center;font-size:13px;color:var(--ink-2);font-weight:700}
+  .video-fact b{color:var(--sky-deep)}
+
+  /* ---------- 7. 개발 이야기 ---------- */
+  .story-sect{padding:48px 0 56px;background:var(--ivory)}
+  .story-body{max-width:660px;margin:24px auto 0;font-size:clamp(14.5px,3.8vw,16.5px);
+    color:var(--ink-2);line-height:1.9}
+  .story-body p+p{margin-top:14px}
+  .story-body .first{font-family:var(--font-title);font-size:clamp(17px,4.4vw,20px);color:var(--ink)}
+  .photo-slots{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+  @media(min-width:700px){.photo-slots{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+  .photo-slot{aspect-ratio:3/2;border-radius:var(--r-md);border:2px dashed #D8E7EF;
+    background:linear-gradient(180deg,#FBFDFE,#F5FAFD);display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:8px;text-align:center;padding:16px}
+  .photo-slot .ic{width:44px;height:44px;border-radius:13px;background:#fff;display:grid;place-items:center;
+    color:var(--sky);box-shadow:var(--shadow-sm)}
+  .photo-slot .ic svg{width:22px;height:22px}
+  .photo-slot span{font-size:12px;font-weight:700;color:var(--muted);line-height:1.5}
+  .photo-slots[hidden]{display:none}
+  .photo-slot.filled{border:0;background:none;padding:0;aspect-ratio:auto;display:block}
+  .photo-slot.filled img{width:100%;height:auto;display:block;border-radius:var(--r-md)}
+  .photo-slot.filled figcaption{margin:8px 2px 0;font-size:12px;font-weight:700;color:var(--muted);text-align:center}
+
+  /* ---------- 8. 상품 소개 ---------- */
+  .product-sect{padding:48px 0 56px;background:#fff}
+  .product-grid{display:grid;grid-template-columns:1fr;gap:26px;margin-top:26px;align-items:start}
+  @media(min-width:900px){
+    .product-grid{gap:30px}
+    .product-media{max-width:780px;margin:0 auto;gap:18px}
+    .product-info{max-width:780px;margin:0 auto}
+  }
+  .product-media{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .product-media.single{grid-template-columns:1fr;max-width:440px;margin:0 auto}
+  .product-media figure{margin:0;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);
+    background:#F7FBFD;box-shadow:var(--shadow-sm)}
+  .product-media figure img{width:100%;height:auto}
+  .product-media figcaption{font-size:11.5px;font-weight:700;color:var(--muted);padding:7px 10px 9px;text-align:center}
+  .product-info{min-width:0}
+  .product-info .pname{font-family:var(--font-title);font-size:clamp(20px,5vw,26px);color:var(--ink)}
+  .product-info .pbrand{font-size:12.5px;font-weight:800;color:var(--sky-deep);margin-top:4px}
+  .spec-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:13.5px}
+  .spec-table th,.spec-table td{text-align:left;padding:9px 0;border-bottom:1px solid var(--line-soft);vertical-align:top}
+  .spec-table th{width:88px;font-weight:800;color:var(--ink);white-space:nowrap}
+  .spec-table td{color:var(--ink-2)}
+  .feature-list,.target-list{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:7px}
+  .feature-list li{display:flex;gap:8px;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+  .feature-list li svg{width:16px;height:16px;flex:0 0 auto;color:var(--green);margin-top:3px}
+  .target-list{display:flex;flex-wrap:wrap;gap:7px}
+  .target-list li{font-size:12.5px;font-weight:700;color:var(--ink-2);background:#F7F4EC;
+    border:1px solid var(--line);border-radius:var(--r-pill);padding:6px 11px}
+  .p-block{margin-top:20px}
+  .p-block h4{margin:0;font-size:13px;font-weight:900;letter-spacing:.04em;color:var(--sky-deep)}
+  .buy-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+  .buy-actions .btn{flex:1 1 200px}
+  .price-note{margin-top:10px;font-size:12px;color:var(--muted)}
+
+  /* ---------- 9. 만든 사람들 ---------- */
+  .makers-sect{padding:44px 0 56px;background:var(--ivory)}
+  .maker-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+  @media(min-width:760px){.maker-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+  .maker{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:18px 16px;
+    box-shadow:var(--shadow-sm)}
+  .maker .role{font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--sky-deep)}
+  .maker .name{font-family:var(--font-title);font-size:18px;color:var(--ink);margin-top:6px}
+  .maker p{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.6}
+  .maker-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .maker-links a{font-size:12.5px;font-weight:800;color:var(--ink-2);border:1px solid var(--line);
+    background:#fff;border-radius:var(--r-pill);padding:8px 14px}
+
+  .site-foot{background:#F4EFE4;padding:26px 0 34px;border-top:1px solid #E9E0D0}
+  .foot-in{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;
+    font-size:12.5px;color:#6C6255}
+  .foot-in a{font-weight:800;color:var(--ink-2);border-bottom:1px solid #CFC4B1;padding-bottom:1px}
+  .foot-links{display:flex;gap:14px;flex-wrap:wrap}
+  .mock-note{margin-top:12px;font-size:11.5px;color:#8B8172}
+
+  /* ---------- 모달 ---------- */
+  .modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
+    padding:16px;background:rgba(20,32,40,.78);backdrop-filter:blur(3px)}
   .modal.open{display:flex}
-  .bar{width:100%;max-width:560px;display:flex;justify-content:space-between;align-items:center;
-    gap:8px;margin-bottom:9px;color:#fff}
-  .bar .t{font-family:'Jua','Pretendard',sans-serif;font-size:16px;min-width:0;
-    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .bar .btns{display:flex;gap:6px;flex:0 0 auto}
-  .mb{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
-    background:rgba(255,255,255,.14);color:#fff;font-size:12.5px;font-weight:700;cursor:pointer;
-    text-decoration:none;font-family:inherit}
-  .mwrap{flex:1;min-height:0;width:100%;max-width:660px;overflow:auto;display:flex;
-    align-items:center;justify-content:center;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
-  .mwrap.zoomed{align-items:flex-start;justify-content:flex-start}
-  .mwrap img{width:100%;max-width:100%;height:auto;border-radius:14px;transition:width .18s ease}
-  .mstage{width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:#fff;flex:0 0 auto;transition:width .18s ease}
-  .mstage img{width:200%;max-width:none;height:100%;object-fit:fill;display:block;border-radius:0;transition:none}
-  .mstage.back img{transform:translateX(-50%)}
-  .mhint{margin-top:7px;font-size:11.5px;color:rgba(255,255,255,.72);text-align:center}
-  @media(max-width:560px){
-    .bar{flex-direction:column;align-items:stretch;gap:6px}
-    .bar .t{font-size:15px}
-    .bar .btns{justify-content:flex-end;flex-wrap:wrap}
-    .mb{padding:5px 9px;font-size:12px}
+  .modal-box{width:100%;max-width:560px;background:#fff;border-radius:var(--r-md);overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;max-height:92vh}
+  .modal-top{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line-soft)}
+  .modal-top .t{font-size:14px;font-weight:800;color:var(--ink);min-width:0;overflow:hidden;
+    text-overflow:ellipsis;white-space:nowrap}
+  .modal-top .sp{margin-left:auto;display:flex;gap:6px;flex:0 0 auto}
+  .mbtn{font-size:12.5px;font-weight:800;padding:7px 11px;border-radius:var(--r-pill);
+    background:#F5F2EA;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
+  .mbtn.on{background:var(--yellow-soft);border-color:#F0C86A;color:#8A5E00}
+  .modal-stage{background:#F7FBFD;display:grid;place-items:center;padding:10px;overflow:auto;min-height:0}
+  .modal-face{width:100%;max-width:430px;aspect-ratio:3/4;border-radius:12px;background-color:#fff;
+    background-repeat:no-repeat;background-position:0% 50%;background-size:200% 100%;
+    box-shadow:0 8px 20px rgba(36,78,102,.12)}
+  .modal-face.back{background-position:100% 50%}
+  .modal-face.single{aspect-ratio:3/2;background-size:cover;background-position:center;max-width:480px}
+  .modal-foot{padding:11px 14px;font-size:11.5px;color:var(--muted);text-align:center;border-top:1px solid var(--line-soft)}
+  .modal-foot .vlink{font-weight:800;color:var(--sky-deep);text-decoration:underline}
+
+  .lockpanel-box{max-width:440px;text-align:center;padding:26px 22px}
+  .lockpanel-box .ic{width:52px;height:52px;border-radius:16px;background:var(--sky-soft);
+    display:grid;place-items:center;margin:0 auto;color:var(--sky-deep)}
+  .lockpanel-box .ic svg{width:26px;height:26px}
+  .lockpanel-box h3{font-size:19px;margin-top:14px;line-height:1.45}
+  .lockpanel-box p{font-size:13.5px;color:var(--ink-2);margin-top:10px;line-height:1.7}
+  .lockpanel-box .btns{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+
+  .code-sheet{max-width:430px}
+  .code-body{padding:22px 20px 20px}
+  .code-body h3{font-size:19px;text-align:center}
+  .code-body p.leadline{font-size:13px;color:var(--ink-2);text-align:center;margin-top:8px;line-height:1.7}
+  .codeform{display:flex;gap:8px;margin-top:16px}
+  .codeform input{flex:1;min-width:0;padding:13px 14px;border-radius:13px;border:1.5px solid var(--line);
+    background:var(--ivory);color:var(--ink);font-size:15px;font-family:inherit;letter-spacing:.05em;outline:none}
+  .codeform input:focus{border-color:var(--sky)}
+  .codeform button{flex:0 0 auto;padding:13px 18px;border-radius:13px;border:none;background:var(--sky);
+    color:#fff;font-size:14.5px;font-weight:800}
+  .codeform button:disabled{opacity:.55}
+  .progress{display:none;width:100%;height:6px;margin-top:12px;border-radius:999px;background:#EFEADF;overflow:hidden}
+  .progress.on{display:block}
+  .progress i{display:block;height:100%;width:0;background:var(--sky);transition:width .2s}
+  .lockmsg{min-height:20px;margin-top:10px;font-size:12.5px;font-weight:700;color:#C2410C;text-align:center}
+  .lockmsg.ok{color:var(--green)}
+  .code-hint{margin-top:12px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.6}
+
+  /* ---------- 구매자 화면 ---------- */
+  #useView{display:none}
+  body.using #promoView{display:none}
+  body.using #useView{display:block;background:var(--ivory)}
+  .use-bar{position:sticky;top:60px;z-index:30;background:rgba(237,248,253,.96);
+    backdrop-filter:blur(8px);border-bottom:1px solid #D5EBF6}
+  .use-bar-in{max-width:var(--maxw);margin:0 auto;padding:8px 20px;display:flex;align-items:center;
+    gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:800;color:var(--sky-deep)}
+  .use-bar-in .dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .use-bar-in .relock{margin-left:auto;border:1px solid #A9D8EC;background:#fff;color:var(--sky-deep);
+    border-radius:var(--r-pill);padding:5px 11px;font-size:11.5px;font-weight:800}
+  .use-bar-in .tosee{color:var(--muted);font-weight:700;font-size:11.5px;text-decoration:underline}
+  .use-head{padding:16px 0 4px}
+  .use-head h1{font-size:clamp(21px,5.4vw,27px)}
+  .use-head p{margin-top:6px;font-size:13px;color:var(--muted);font-weight:600}
+  .use-tools{position:sticky;top:calc(60px + 40px);z-index:25;background:var(--ivory);
+    padding:10px 0 10px;border-bottom:1px solid var(--line-soft)}
+  .use-sections{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+  .use-sections a{font-size:12px;font-weight:800;color:var(--ink-2);background:#fff;border:1px solid var(--line);
+    border-radius:var(--r-pill);padding:6px 12px}
+  .use-block{padding:26px 0 6px}
+  .use-block h2{font-size:clamp(18px,4.6vw,22px)}
+  .use-draw{border:1px solid #E6F2F8;border-radius:var(--r-lg);background:#fff;box-shadow:var(--shadow);
+    padding:18px 16px;margin-top:14px}
+  .use-draw .dc-grid{grid-template-columns:1fr}
+  @media(min-width:760px){.use-draw .dc-grid{grid-template-columns:260px 1fr}}
+  .use-draw .dc-media{padding:12px}
+  .draw-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
+  .situ-row{display:flex;gap:7px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+  .situ-row::-webkit-scrollbar{display:none}
+  .situ-pill{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:var(--r-pill);
+    padding:8px 13px;font-size:12.5px;font-weight:800;color:var(--ink-2);white-space:nowrap}
+  .situ-pill.active{background:var(--sky);border-color:var(--sky);color:#fff}
+  .flip-tile{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;
+    box-shadow:var(--shadow-sm);min-width:0;position:relative;display:flex;flex-direction:column}
+  .flip-tile .stage{position:relative;width:100%;aspect-ratio:3/4;perspective:900px;overflow:hidden;cursor:pointer}
+  .flip-tile .inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+  .flip-tile.flipped .inner{transform:rotateY(180deg)}
+  .flip-tile .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+    overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+  .flip-tile .face.back{transform:rotateY(180deg)}
+  .flip-tile .split{width:100%;height:100%;background-size:200% 100%;background-repeat:no-repeat;background-color:#fff}
+  .flip-tile .split.front{background-position:0% 50%}
+  .flip-tile .split.back{background-position:100% 50%}
+  .flip-tile .tag{position:absolute;top:6px;left:6px;font-size:9.5px;font-weight:800;padding:2px 6px;
+    border-radius:var(--r-pill);background:rgba(18,22,28,.72);color:#fff}
+  .flip-tile .qr-dot{position:absolute;bottom:6px;left:6px;font-size:9.5px;font-weight:800;padding:2px 6px;
+    border-radius:var(--r-pill);background:rgba(255,255,255,.92);color:#1F7A3A;border:1px solid rgba(31,122,58,.35)}
+  .flip-tile .fav{padding:4px 8px;border-radius:9px;font-size:11px;font-weight:800;background:#F7F4EC;
+    color:var(--ink);border:1px solid var(--line);cursor:pointer}
+  .flip-tile .fav.on{color:#8A5E00;background:var(--yellow-soft);border-color:#F0C86A}
+  .flip-tile h3{margin:8px 10px 0;font-family:var(--font-title);font-weight:400;font-size:14.5px;line-height:1.25}
+  .flip-tile .domain{margin:4px 10px 0;font-size:10.5px;font-weight:800}
+  .flip-tile .mini{margin:3px 10px 0;font-size:10.5px;color:var(--muted)}
+  .flip-tile .actions{display:flex;gap:5px;margin:7px 10px 10px;flex-wrap:wrap}
+  .flip-tile .vid,.flip-tile .flip-sm{display:inline-block;padding:4px 8px;border-radius:9px;font-size:11px;
+    font-weight:800;background:#F7F4EC;color:var(--ink);border:1px solid var(--line)}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important}
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="title-row">
-      <h1>🃏 오늘 뭐하고 놀까?</h1>
-      <span class="badge" id="countBadge">미리보기 6종</span>
-    </div>
-    <p class="sub" id="subLine">놀이교육 카드 51종 중 6종을 먼저 보여드려요 · 카드를 누르면 크게 볼 수 있어요</p>
-    <div class="lockstate" id="lockState" style="display:none">
-      <span id="lockStateText">🔓 전체 51종이 열렸어요</span>
-      <button type="button" id="relock">잠그기</button>
-    </div>
-  </header>
 
-  <div class="sticky">
-    <input class="search" id="search" type="search" placeholder="놀이 이름, 영역, 준비물, 인원으로 찾기">
-    <div class="chips" id="chips"></div>
+<!-- ============ 헤더 ============ -->
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="6" width="12" height="14" rx="2.4"/><path d="M9 6V4h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-1"/>
+          <path d="M6.5 11.5h5M6.5 15h3.5"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>오늘 뭐 하고 놀까?</strong>
+        <small>엄마샘 놀이카드 51</small>
+      </span>
+    </a>
+    <nav class="head-actions" aria-label="주요 메뉴">
+      <a class="link-quiet" href="#draw">무료 놀이 체험</a>
+      <a class="link-quiet" href="#all">51종 보기</a>
+      <a class="link-quiet" href="#product">실물 카드</a>
+      <button class="btn-buyer" id="enterBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.4"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg>
+        구매자 입장
+      </button>
+    </nav>
   </div>
+</header>
 
-  <div class="sect" id="sectHead"><h2>👀 미리보기 6종</h2><span>앞·뒷면과 놀이 영상까지 그대로</span></div>
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" style="display:none">조건에 맞는 카드가 없어요.</div>
+<!-- ============================================================
+     홍보 화면 (무료 방문자)
+     ============================================================ -->
+<main id="promoView">
+  <div id="top"></div>
 
-  <section class="lockpanel" id="lockPanel">
-    <div class="ic">🔒</div>
-    <h2>나머지 45종은 구매자 전용이에요</h2>
-    <p>실물 놀이카드 51종을 구입하시면 카드 상자에 동봉된 안내 카드의 <b>입장 코드</b>로
-       나머지 카드까지 모두 열 수 있어요. 한 번 열면 이 기기에서는 계속 열려 있어요.</p>
-    <form class="codeform" id="codeForm" autocomplete="off">
-      <input id="codeInput" type="text" placeholder="입장 코드" inputmode="latin" autocapitalize="characters"
-             autocorrect="off" spellcheck="false" aria-label="입장 코드">
-      <button type="submit" id="codeBtn">열기</button>
-    </form>
-    <div class="progress" id="prog"><i id="progBar"></i></div>
-    <p class="lockmsg" id="lockMsg"></p>
-    <div class="buyrow">
-      <a class="buybtn" id="buyLink" href="#">실물 카드 구매·문의</a>
-      <a class="ghostbtn" id="brandLink" href="https://jyem1979.github.io/donggeul-brand/">동글샘 소개</a>
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker"><i></i>엄마샘 놀이카드 51</span>
+          <h1>오늘 <span class="accent">뭐 하고</span><br>놀까?</h1>
+          <p class="lead">수업 시작까지 5분,<br>아직도 무슨 놀이를 할지 고민하시나요?</p>
+          <p class="lead-2">준비물 없이 바로 시작하는 놀이부터<br>친구들과 마음을 모으는 협동놀이까지!</p>
+          <p class="lead-3">엄마샘들이 직접 해보고 영상으로 담은 <b><span style="white-space:nowrap">51가지 놀이</span>를</b><br>카드 한 장으로 만나보세요.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#draw">
+              무료 놀이 체험하기
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#product">실물 놀이카드 알아보기</a>
+          </div>
+          <p class="micro-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg>
+            <span>미리보기 6종은 무료 · 나머지 45종은 실물 카드 구매자 전용</span>
+          </p>
+        </div>
+        <div class="hero-media">
+          <div class="box-shot">
+            <img src="img/box-front.jpg" alt="엄마샘 놀이카드 상자 앞면 — 오늘 뭐 하고 놀까?, 놀이카드 51장 + 사용 안내 1장" width="1110" height="1465">
+          </div>
+        </div>
+      </div>
     </div>
-    <p class="hintline">기관·어린이집·돌봄교실 단체 구매와 놀이강사 양성과정 교구 문의도 환영해요.</p>
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,34 C180,58 330,10 520,26 C700,41 830,8 1010,20 C1180,31 1300,12 1440,28 L1440,60 L0,60 Z" fill="#F4FBFE"/></svg>
+    </div>
   </section>
 
-  <div class="lockedgrid" id="lockedGrid"></div>
+  <!-- 2. 오늘의 놀이 뽑기 -->
+  <section class="draw-sect" id="draw">
+    <div class="draw-inner">
+      <div class="sect-head">
+        <span class="sect-kicker">오늘의 놀이 뽑기</span>
+        <h2>오늘은 어떤 놀이가 나올까요?</h2>
+        <p class="sub">카드 한 장을 뽑아보세요!</p>
+      </div>
+      <div class="draw-cta">
+        <button class="btn btn-primary" id="drawBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4"/><circle cx="8.4" cy="8.4" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.6" cy="15.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>
+          오늘의 놀이 뽑기
+        </button>
+      </div>
+      <div class="draw-card" id="drawCard" aria-live="polite">
+        <div class="dc-grid">
+          <div class="dc-media">
+            <div class="dc-img" id="dcImg" role="img" aria-label="뽑힌 놀이 대표 그림"></div>
+          </div>
+          <div class="dc-body">
+            <p class="dc-label">오늘 뽑힌 놀이<span class="dc-badge" id="dcBadge">무료 체험 카드</span></p>
+            <h3 class="dc-title" id="dcTitle">—</h3>
+            <span class="dc-domain" id="dcDomain"></span>
+            <p class="dc-line" id="dcLine"></p>
+            <div class="dc-meta" id="dcMeta"></div>
+            <div class="dc-actions">
+              <button class="btn btn-primary btn-sm" id="dcView" type="button">놀이 방법 보기</button>
+              <button class="btn btn-ghost btn-sm" id="dcAgain" type="button">한 장 더 뽑기</button>
+              <button class="btn btn-ghost btn-sm" id="dcFav" type="button">오늘 수업에 찜하기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="draw-foot" id="drawFoot">무료 공개 6종 가운데 한 장을 뽑아 보여 드려요. 입장 코드를 넣으면 51종 전체에서 뽑을 수 있어요.</p>
+    </div>
+    <div class="wave" aria-hidden="true" style="margin-top:34px">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,26 C170,8 320,52 500,38 C690,23 810,52 1000,40 C1180,29 1310,48 1440,32 L1440,60 L0,60 Z" fill="#FFFFFF"/></svg>
+    </div>
+  </section>
 
-  <div class="foot">
-    <span id="footText">미리보기 6종 공개 · 나머지 45종은 실물 카드 구매자 전용</span>
-    <a href="https://jyem1979.github.io/donggeul-brand/">동글샘 보기</a>
+  <!-- 3. 상황별 놀이 추천 -->
+  <section class="situ-sect" id="situ">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">상황별 놀이 추천</span>
+        <h2>이런 날, 이런 놀이 어때요?</h2>
+        <p class="sub">오늘 수업 상황에 맞는 버튼을 골라 보세요.</p>
+      </div>
+      <div class="situ-grid" id="situGrid"></div>
+      <div class="situ-result" id="situResult" hidden>
+        <div class="sr-head">
+          <h3 id="srTitle"></h3>
+          <span class="sr-count" id="srCount"></span>
+          <button class="sr-close" id="srClose" type="button">접기</button>
+        </div>
+        <p class="sr-guide" id="srGuide" hidden><span class="gi" aria-hidden="true">💡</span><span id="srGuideTx"></span></p>
+        <div class="grid" id="srGrid" style="margin-top:0"></div>
+        <p class="grid-note" id="srNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 무료 미리보기 6종 -->
+  <section class="free-sect" id="free">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">무료로 먼저 만나는 6종</span>
+        <h2>이 6종은 지금 바로 볼 수 있어요</h2>
+        <p class="sub">앞면 그림부터 뒷면 놀이 방법까지 그대로 열려 있어요.</p>
+      </div>
+      <div class="free-grid" id="freeGrid"></div>
+    </div>
+  </section>
+
+  <!-- 5. 51종 한눈에 보기 -->
+  <section class="all-sect" id="all">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">51종 한눈에 보기</span>
+        <h2>어떤 놀이가 들어 있나요?</h2>
+        <p class="sub">제목과 그림, 인원·시간·장소를 먼저 살펴보세요. 자세한 놀이 방법은 구매자 전용이에요.</p>
+        <p class="count-badges"><span class="cb">전체 51종</span><span class="cb free">무료 체험 6종</span><span class="cb locked">구매자 전용 45종</span></p>
+      </div>
+      <div class="filter-bar">
+        <div class="searchbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <input id="allSearch" type="search" placeholder="놀이 이름·영역·인원·장소로 찾기" aria-label="놀이 찾기">
+        </div>
+        <div class="chips" id="allChips"></div>
+      </div>
+      <div class="grid" id="allGrid"></div>
+      <p class="grid-note" id="allNote"></p>
+      <p class="grid-note" style="margin-top:4px">영역 칩의 숫자는 <b>전체 보유 수량</b>이에요. 무료로 바로 볼 수 있는 카드는 초록색 <b>무료 공개</b> 배지로 구분했어요.</p>
+      <div class="lock-note" id="lockNote">
+        <p>남은 45종은 실물 놀이카드 구매자 전용이에요.<br>카드 상자에 동봉된 안내 카드의 <b>입장 코드</b>를 넣으면 원본 앞·뒷면과 놀이 방법, 영상까지 모두 열려요.</p>
+        <div class="row">
+          <button class="btn btn-primary btn-sm" id="enterBtn2" type="button">구매자 입장</button>
+          <a class="btn btn-ghost btn-sm" href="#product">실물 카드 알아보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 놀이 시연 영상 -->
+  <section class="video-sect" id="video">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">놀이 시연 영상</span>
+        <h2>그림으로 보고, 영상으로 익혀요.</h2>
+        <p class="sub">놀이 방법이 어렵게 느껴질 때는 엄마샘들이 직접 시연한 영상을 살펴보세요.<br>동작과 진행 방법을 더욱 쉽게 이해할 수 있어요.</p>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+      <p class="video-fact" id="videoFact"></p>
+    </div>
+  </section>
+
+  <!-- 7. 개발 이야기 -->
+  <section class="story-sect" id="story">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">개발 이야기</span>
+        <h2>우리가 놀이카드를 만든 이유</h2>
+      </div>
+      <div class="story-body">
+        <p class="first">“선생님, 오늘은 뭐 하고 놀아요?”</p>
+        <p>아이들을 만나러 갈 때마다 듣게 되는 질문입니다.<br>매번 새로운 놀이를 준비하는 선생님의 고민을 조금이나마 덜어드리고 싶었습니다.</p>
+        <p>아이들과 함께 웃고, 뛰고, 때로는 규칙을 바꾸며 즐겼던 놀이들을 한 장씩 담았습니다.</p>
+        <p>글과 그림만으로 이해하기 어려운 놀이는 엄마샘들이 직접 시연하고 영상으로 기록했습니다.</p>
+        <p>이 카드 한 장이 선생님에게는 작은 여유가, 아이들에게는 기다려지는 놀이 시간이 되기를 바랍니다.</p>
+      </div>
+      <!-- 활동 사진: SITE.storyPhotos 가 비어 있으면 배포 기본 화면에서는 아예 그리지 않는다. ?preview=1 로만 빈 자리 확인 -->
+      <div class="photo-slots" id="storyPhotos" hidden>
+        <div class="photo-slot"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg></span><span>놀이 시연 사진이 들어갈 자리</span></div>
+        <div class="photo-slot"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg></span><span>영상 촬영 현장 사진이 들어갈 자리</span></div>
+        <div class="photo-slot"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3"/></svg></span><span>수업에서 활용한 모습이 들어갈 자리</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. 실물 상품 소개 -->
+  <section class="product-sect" id="product">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">실물 상품</span>
+        <h2>한 장씩 꺼내 쓰는 엄마샘 놀이카드</h2>
+        <p class="sub">상품명 · 오늘 뭐 하고 놀까?</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-media">
+          <figure>
+            <img src="img/box-front.jpg" alt="상자 앞면 — 오늘 뭐 하고 놀까?, 놀이카드 51장 + 사용 안내 1장" width="1110" height="1465" loading="lazy">
+            <figcaption>상자 앞면</figcaption>
+          </figure>
+          <figure>
+            <img src="img/box-back.jpg" alt="상자 뒷면 — 함께 놀며 만들어 온 시간, 기획·콘텐츠 개발 박은미(동글샘), 놀이 시연·영상 제작 엄마샘 아뜰리에 품앗이, 제작 지원 그룬" width="1110" height="1465" loading="lazy">
+            <figcaption>상자 뒷면</figcaption>
+          </figure>
+        </div>
+        <div class="product-info">
+          <p class="pname">오늘 뭐 하고 놀까?</p>
+          <p class="pbrand">엄마샘 놀이카드</p>
+
+          <table class="spec-table">
+            <tbody>
+              <tr><th>상품 구성</th><td>놀이카드 51장 + 사용 안내 카드 1장 (총 52장)<br>전용 보관 상자</td></tr>
+              <tr><th>카드 크기</th><td>가로 9cm × 세로 12cm</td></tr>
+              <tr><th>영역</th><td>협력·신뢰 / 소통·표현 / 신체·민첩 / 집중·순발 / 전래·문화 / 관계·배려 / 도전·자신감 — 7가지 색으로 구분</td></tr>
+            </tbody>
+          </table>
+
+          <div class="p-block">
+            <h4>상품 특징</h4>
+            <ul class="feature-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>한눈에 확인하는 놀이 정보</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>그림으로 이해하는 3단계 놀이 방법</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>준비물과 놀이 약속 안내</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>상황에 따라 바꿔 놀 수 있는 응용 방법</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>QR을 통한 놀이 시연 영상 제공(해당 카드)</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5 11-11"/></svg><span>구매자 전용 온라인 놀이 자료실 이용</span></li>
+            </ul>
+          </div>
+
+          <div class="p-block">
+            <h4>추천 대상</h4>
+            <ul class="target-list">
+              <li>초등학교 교사</li><li>돌봄교실 교사</li><li>놀이 및 방과후 강사</li><li>학부모</li><li>교육기관 및 공동체 활동가</li>
+            </ul>
+          </div>
+
+          <div class="buy-actions">
+            <a class="btn btn-primary" id="askBuy" href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">놀이카드 구매 문의</a>
+            <a class="btn btn-outline" id="askOrg" href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">기관·단체 구매 문의</a>
+          </div>
+          <p class="price-note">판매 가격은 아직 확정되지 않아 표시하지 않았어요. 구성과 문의는 위 버튼으로 연락 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. 만든 사람들 -->
+  <section class="makers-sect" id="makers">
+    <div class="wrap">
+      <div class="sect-head">
+        <span class="sect-kicker">만든 사람들</span>
+        <h2>함께 만든 사람들</h2>
+      </div>
+      <div class="maker-grid">
+        <div class="maker">
+          <p class="role">기획·콘텐츠 개발</p>
+          <p class="name">박은미(동글샘)</p>
+        </div>
+        <div class="maker">
+          <p class="role">놀이 시연·영상 제작</p>
+          <p class="name">엄마샘 아뜰리에 품앗이</p>
+        </div>
+        <div class="maker">
+          <p class="role">제작 지원</p>
+          <p class="name">그룬</p>
+        </div>
+      </div>
+      <div class="maker-links">
+        <a href="https://jyem1979.github.io/donggeul-brand/" target="_blank" rel="noopener">동글샘 소개 보기</a>
+        <a href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">인스타그램 @1979eunmi_edu</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     구매자 화면 (입장 코드 인증 후)
+     ============================================================ -->
+<div id="useView">
+  <div class="use-bar">
+    <div class="use-bar-in">
+      <span class="dot"></span>
+      <span id="roleText">구매자 전체 열람 중</span>
+      <span id="cntText">· 51종</span>
+      <a class="tosee" href="#promo" id="toPromo">소개 보기</a>
+      <button class="relock" id="relockBtn" type="button">잠그기</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="use-head">
+      <h1>놀이 찾기</h1>
+      <p>검색 · 상황별 · 뽑기 · 전체 · 찜한 놀이 · 최근 본 놀이를 바로 쓸 수 있어요.</p>
+    </div>
+
+    <div class="use-tools">
+      <div class="searchbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <input id="useSearch" type="search" placeholder="놀이 이름·영역·준비물·인원으로 찾기" aria-label="놀이 검색">
+      </div>
+      <div class="use-sections">
+        <a href="#uSitu">상황별</a><a href="#uDraw">오늘의 뽑기</a><a href="#uAll">전체 51종</a><a href="#uFav">찜한 놀이</a><a href="#uRecent">최근 본 놀이</a>
+      </div>
+    </div>
+
+    <section class="use-block" id="uSitu">
+      <h2>상황별 놀이 찾기</h2>
+      <div class="situ-row" id="useSituRow" style="margin-top:12px"></div>
+    </section>
+
+    <section class="use-block" id="uDraw">
+      <h2>오늘의 놀이 뽑기</h2>
+      <div class="draw-line">
+        <button class="btn btn-primary btn-sm" id="useDrawBtn" type="button">한 장 뽑기</button>
+        <span class="grid-note" id="useDrawNote">51종 전체에서 한 장을 뽑아 드려요.</span>
+      </div>
+      <div class="use-draw" id="useDrawCard" hidden>
+        <div class="dc-grid">
+          <div class="dc-media"><div class="dc-img" id="udImg" role="img" aria-label="뽑힌 놀이카드"></div></div>
+          <div class="dc-body">
+            <p class="dc-label">오늘 뽑힌 놀이</p>
+            <h3 class="dc-title" id="udTitle">—</h3>
+            <span class="dc-domain" id="udDomain"></span>
+            <p class="dc-line" id="udLine"></p>
+            <div class="dc-meta" id="udMeta"></div>
+            <div class="dc-actions">
+              <button class="btn btn-primary btn-sm" id="udView" type="button">놀이 방법 보기</button>
+              <button class="btn btn-ghost btn-sm" id="udFav" type="button">오늘 수업에 찜하기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-block" id="uAll">
+      <h2>전체 놀이카드 <span class="grid-note" id="uAllCount" style="display:inline"></span></h2>
+      <div class="chips" id="useChips" style="margin-top:12px"></div>
+      <div class="grid" id="useGrid"></div>
+      <p class="grid-note" id="useNote"></p>
+    </section>
+
+    <section class="use-block" id="uFav">
+      <h2>내가 찜한 놀이</h2>
+      <div class="grid" id="favGrid"></div>
+      <p class="grid-note" id="favNote">카드의 ☆를 누르면 오늘 수업에 쓸 놀이를 모아 둘 수 있어요.</p>
+    </section>
+
+    <section class="use-block" id="uRecent" style="padding-bottom:40px">
+      <h2>최근 본 놀이</h2>
+      <div class="grid" id="recentGrid"></div>
+      <p class="grid-note" id="recentNote">카드를 열어 보면 최근 본 놀이 12개까지 이어서 볼 수 있어요.</p>
+    </section>
   </div>
 </div>
 
-<div class="modal" id="modal">
-  <div class="bar">
-    <div class="t" id="mTitle"></div>
+<!-- ============ 푸터 ============ -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <span>오늘 뭐 하고 놀까? · 엄마샘 놀이카드 51</span>
+      <span class="foot-links">
+        <a href="https://jyem1979.github.io/donggeul-brand/" target="_blank" rel="noopener">동글샘 소개</a>
+        <a href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">구매·기관 문의</a>
+      </span>
+    </div>
+    <!-- 미리보기 표시: 운영 사이트에 배포할 때 이 줄과 아래 mock-note 를 삭제합니다 -->
+    <p class="mock-note">기획·콘텐츠 개발 박은미(동글샘) · 놀이 시연·영상 제작 엄마샘 아뜰리에 품앗이 · 제작 지원 그룬</p>
+  </div>
+</footer>
+
+<!-- ============ 카드 크게 보기 ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="카드 크게 보기">
+  <div class="modal-box">
+    <div class="modal-top">
+      <span class="t" id="mTitle">카드</span>
+      <span class="sp">
+        <button class="mbtn" id="mFav" type="button" aria-label="찜하기">☆</button>
+        <button class="mbtn" id="mFlip" type="button">뒷면 보기</button>
+        <button class="mbtn" id="mClose" type="button">닫기</button>
+      </span>
+    </div>
+    <div class="modal-stage"><div class="modal-face" id="mFace"></div></div>
+    <div class="modal-foot" id="mFoot"></div>
+  </div>
+</div>
+
+<!-- ============ 잠금 안내 ============ -->
+<div class="modal" id="lockModal" role="dialog" aria-modal="true" aria-label="구매자 전용 안내">
+  <div class="modal-box lockpanel-box">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.4"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg></span>
+    <h3 id="lockTitle">이 놀이가 궁금하신가요?</h3>
+    <p>엄마샘 놀이카드에서 자세한 놀이 방법과 다양한 활용법을 만나보세요.</p>
     <div class="btns">
-      <a class="mb" id="mVid" href="#" target="_blank" rel="noopener" style="display:none">▶ 영상</a>
-      <button class="mb" id="zOut">−</button>
-      <button class="mb" id="zReset">100%</button>
-      <button class="mb" id="zIn">+</button>
-      <button class="mb" id="mFlip">뒷면 ↻</button>
-      <button class="mb" id="mClose">닫기 ✕</button>
+      <a class="btn btn-primary btn-sm" href="#product" id="lockToProduct">실물 카드 알아보기</a>
+      <button class="btn btn-ghost btn-sm" id="lockToEnter" type="button">구매자 입장</button>
     </div>
   </div>
-  <div class="mwrap" id="mWrap"><div class="mstage" id="mStage"><img id="mImg" src="" alt="카드 크게 보기"></div></div>
-  <div class="mhint">한 번 톡: 앞·뒷면 뒤집기 · 두 번 톡 / 두 손가락: 확대·축소</div>
+</div>
+
+<!-- ============ 입장 코드 ============ -->
+<div class="modal" id="codeModal" role="dialog" aria-modal="true" aria-label="구매자 입장">
+  <div class="modal-box code-sheet">
+    <div class="modal-top">
+      <span class="t">구매자 입장</span>
+      <span class="sp"><button class="mbtn" id="codeClose" type="button">닫기</button></span>
+    </div>
+    <div class="code-body">
+      <h3>입장 코드를 넣어 주세요</h3>
+      <p class="leadline">실물 놀이카드 상자의 안내 카드에 있는 코드를 넣으면<br>51종 전체가 열려요. 한 번 열면 이 기기에서는 계속 열려 있어요.</p>
+      <form class="codeform" id="codeForm" autocomplete="off">
+        <input id="codeInput" type="text" placeholder="입장 코드" inputmode="latin" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-label="입장 코드">
+        <button type="submit" id="codeBtn">열기</button>
+      </form>
+      <div class="progress" id="prog"><i id="progBar"></i></div>
+      <p class="lockmsg" id="lockMsg"></p>
+      <p class="code-hint">코드를 잊으셨다면 상자의 안내 카드를 다시 확인해 주세요.</p>
+    </div>
+  </div>
 </div>
 
 <script>
 /* ============================================================
-   엄마샘 놀이카드 — 미리보기 공개 + 입장 코드 잠금 (2중 코드)
-   · 미리보기 카드: PREVIEW (평문)
-   · 나머지 카드: data/lock.json (카드 정보) + locked/{id}.jpg.enc (카드 이미지)
-     둘 다 마스터 키로 암호화돼 있고, 마스터 키는 입장 코드마다 따로 감싸
-     lock.json 의 wraps[] 에 들어 있다. 코드에서 PBKDF2 로 키를 만들어
-     감싼 값을 풀면 마스터 키가 나온다.
-   · ?key=코드 / ?code=코드 로 들어오면 입력 없이 자동으로 열린다.
-   · 카드를 더 만들면 build_site.py 로 다시 빌드해 올리면 된다.
+   엄마샘 놀이카드 2단계 — 홍보 화면 + 구매자 화면
+   · 공개 정보: PUBLIC (51종 제목·영역·인원·시간·장소·호기심 문구·상황·QR 없는 대표 그림)
+   · 무료 공개 6종: FREE (cards/{id}.jpg — 앞·뒷면 원본 공개, 기존과 동일)
+   · 구매자 전용 45종: data/lock.json (AES-256-GCM 암호문) + locked/{id}.jpg.enc
+     마스터 키는 입장 코드마다 PBKDF2 로 감싸 wraps[] 에 들어 있음(기존 구조 그대로)
+   · 기존 저장 키 유지: playcard_access_v2, playcard50_fav_{id} / 새 키: playcard_recent_v1
    ============================================================ */
-const PREVIEW = [{"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "level": "★★", "items": "그림 종이 1장, 펜 6자루, 쪽지 6장", "qr": true, "link": "https://m.site.naver.com/2mGYM", "src": "cards/3.jpg"}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "level": "★★", "items": "전지, 네임펜, 말(바둑알·지우개·돌멩이 등)", "qr": true, "link": "https://youtu.be/ZTP9ArTGY5w", "src": "cards/14.jpg"}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "level": "★★", "items": "없음", "qr": false, "link": null, "src": "cards/18.jpg"}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "level": "★", "items": "바닥 표시용 테이프 2줄", "qr": true, "link": "https://www.youtube.com/watch?v=QS8cZXclVwU", "src": "cards/19.jpg"}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "level": "★", "items": "참여 인원보다 1개 적은 의자", "qr": true, "link": "https://m.site.naver.com/2mGXv", "src": "cards/33.jpg"}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "level": "★★", "items": "색깔과 숫자가 있는 주사위, 색깔·숫자판, 파리채", "qr": false, "link": null, "src": "cards/38.jpg"}];
+const PUBLIC = [{"id": "1", "title": "2인 1조 길 찾기", "domain": "신뢰 · 협동", "color": "blue", "hex": "#2E9BCE", "people": "2명", "time": "10~15분", "place": "실내·실외", "curiosity": "눈을 가린 친구의 손을 잡지 않고, 말로만 장애물을 피해 갈 수 있을까?", "situations": ["rain", "move", "coop"], "preview": "preview/1.jpg"}, {"id": "2", "title": "발 맞추어 같이 가자", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "4~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "발이 묶인 두 사람, \"하나, 둘!\" 소리에 맞춰 도착선까지 간다!", "situations": ["move", "coop"], "preview": "preview/2.jpg"}, {"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "preview": "preview/3.jpg"}, {"id": "4", "title": "거꾸로 게임 (아하 게임)", "domain": "소통", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "지목당하면 단어가 거꾸로 흐른다. '아하'가 '하아'로 들리는 순간!", "situations": ["rain", "short", "noitem", "focus"], "preview": "preview/4.jpg"}, {"id": "5", "title": "종이컵 옮기기 놀이", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "끈 네 가닥을 나눠 잡고 당기면, 종이컵이 둥둥 떠오른다!", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/5.jpg"}, {"id": "6", "title": "고양이와 쥐", "domain": "전략 · 순발력", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "고양이가 들어오려 할 때 손을 내리면, 쥐는 어디로 피할까?", "situations": ["rain", "noitem", "move"], "preview": "preview/6.jpg"}, {"id": "7", "title": "탐정놀이", "domain": "소통 · 순발력", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "안대를 풀었을 때, 표정만 보고 물건 주인을 찾아낼 수 있다니!", "situations": ["rain", "friend"], "preview": "preview/7.jpg"}, {"id": "8", "title": "그림 보고 속담 맞히기", "domain": "협동 · 표현", "color": "blue", "hex": "#2E9BCE", "people": "4~6명", "time": "10~15분", "place": "실내", "curiosity": "그림이 뒤로 넘어갈수록 속담은 엉망진창! 마지막 친구의 표정이 백미!", "situations": ["rain", "focus", "sit"], "preview": "preview/8.jpg"}, {"id": "9", "title": "친구 목소리 찾기", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "5~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "\"○○야, 사랑해!\" 눈을 감고도 그 목소리 주인을 찾을 수 있을까?", "situations": ["rain", "friend", "focus"], "preview": "preview/9.jpg"}, {"id": "10", "title": "네 글자 이어말하기", "domain": "표현 · 집중", "color": "orange", "hex": "#E86C28", "people": "5명", "time": "5~10분", "place": "실내", "curiosity": "'할아' 하면 '버지'가 튀어나와야 한다니, 입이 먼저 놀랄지도!", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/10.jpg"}, {"id": "11", "title": "대왕 문어 놀이", "domain": "민첩성 · 협동", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "바닷길이 열리면 문어의 손이 늘어납니다. 잡히면 함께 문어가 된다!", "situations": ["move", "coop"], "preview": "preview/11.jpg"}, {"id": "12", "title": "도토리, 솔방울 찾기", "domain": "기억력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~12명", "time": "10~15분", "place": "실내", "curiosity": "컵이 요리조리 섞여도 도토리와 솔방울 자리, 기억하는 팀은 누구?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/12.jpg"}, {"id": "13", "title": "돈까스", "domain": "민첩성 · 순발력", "color": "green", "hex": "#319634", "people": "4~8명", "time": "5~10분", "place": "실내·실외", "curiosity": "'돈!' '까스!' 두 글자에 발이 먼저 튀어나가는 순간이 온다!", "situations": ["rain", "short", "move"], "preview": "preview/13.jpg"}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "preview": "preview/14.jpg"}, {"id": "15", "title": "몸으로 노래해요", "domain": "표현 · 신체", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내", "curiosity": "몸의 각 부위에 게임 이름을 붙여 두고, 노래에 맞춰 터치! 다 기억할까?", "situations": ["rain", "short", "noitem"], "preview": "preview/15.jpg"}, {"id": "16", "title": "몸으로 말해요", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "4~20명", "time": "10~20분", "place": "실내", "curiosity": "말 대신 몸짓! \"이게 뭐지?\" 하는 표정이 답을 알려 줄지도.", "situations": ["rain"], "preview": "preview/16.jpg"}, {"id": "17", "title": "박수 릴레이", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~20명", "time": "5~10분", "place": "실내", "curiosity": "박수 한 번이 옆으로 옆으로! 마지막 친구까지 닿는 순간, 소름 돋는다!", "situations": ["rain", "short", "focus", "coop", "sit"], "preview": "preview/17.jpg"}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["rain", "short", "noitem", "friend", "move"], "preview": "preview/18.jpg"}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["rain", "short", "move"], "preview": "preview/19.jpg"}, {"id": "20", "title": "사랑합니다! 왜요", "domain": "관계 · 배려", "color": "pink", "hex": "#E7287C", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "\"사랑합니다!\" \"왜요?\" 다음 말에 모두가 자리를 뜬다면?", "situations": ["rain", "short", "friend"], "preview": "preview/20.jpg"}, {"id": "21", "title": "사랑해 게임", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "'사랑해'가 옆으로 흐르다 '훔!' 하는 순간, 방향이 뒤집힌다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/21.jpg"}, {"id": "22", "title": "손매듭 풀기", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "10~15분", "place": "실내·실외", "curiosity": "손을 놓지 않고 뒤엉킨 팔을 풀다 보면, 어느새 다시 원!", "situations": ["rain", "noitem", "coop"], "preview": "preview/22.jpg"}, {"id": "23", "title": "손놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "2명 이상", "time": "5~10분", "place": "실내", "curiosity": "개발바닥, 소발바닥… 손등과 손바닥을 바꿔 부르다 보면 혀가 꼬인다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/23.jpg"}, {"id": "24", "title": "손뼉치기 챌린지", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "5~30명", "time": "10~15분", "place": "실내·실외", "curiosity": "손뼉이 파도처럼 이어질 때, 우리 반 최고 기록은 몇 초?", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/24.jpg"}, {"id": "25", "title": "솨솨솨", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'솨!' 하고 지목하는 순간, 나와 양옆 친구가 동시에 튀어나온다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/25.jpg"}, {"id": "26", "title": "숫자 스피드 터치", "domain": "민첩성 · 집중력", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "1부터 10까지, 손뼉 마주치고 돌아오는 가장 빠른 길은 어디?", "situations": ["rain", "short", "move", "focus", "coop"], "preview": "preview/26.jpg"}, {"id": "27", "title": "숫자 찾기", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "주사위를 굴렸을 뿐인데 내 색 동그라미가 가장 많아지려면?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/27.jpg"}, {"id": "28", "title": "쌀보리", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2명", "time": "5~10분", "place": "실내·실외", "curiosity": "'쌀'일 때 잡히면 끝, '보리'는 괜찮아요. 손을 빼는 타이밍이 관건!", "situations": ["rain", "short", "noitem", "sit"], "preview": "preview/28.jpg"}, {"id": "29", "title": "아~~ 쇼크!", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'쇼크!'를 받은 순간 양옆 친구까지 '아!' 하고 외친다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/29.jpg"}, {"id": "30", "title": "안녕! 반가워 릴레이", "domain": "소통 · 관계", "color": "orange", "hex": "#E86C28", "people": "6~12명", "time": "5~10분", "place": "실내", "curiosity": "이름을 부르며 인형을 던지고 '고마워'로 답해 보세요. 순서, 기억하시겠어요?", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/30.jpg"}, {"id": "31", "title": "애플바나나망고", "domain": "신체 · 건강", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "'애플'은 앞, '망고'는 반 바퀴! 몸이 먼저 헷갈리는 사람은 누구?", "situations": ["rain", "short", "noitem", "move"], "preview": "preview/31.jpg"}, {"id": "32", "title": "여우야 여우야 뭐하니?", "domain": "전래 · 순발력", "color": "teal", "hex": "#015A63", "people": "4~12명", "time": "5~10분", "place": "실외", "curiosity": "'죽었다!' 하면 멈추고 '살았다!' 하면 달려야 하는데, 여우가 더 빠르다면?", "situations": ["move"], "preview": "preview/32.jpg"}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/33.jpg"}, {"id": "34", "title": "원대형놀이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "손을 잡은 채 '앞으로, 뒤로, 왼쪽!' 모두 함께 움직인다!", "situations": ["rain", "short", "noitem", "coop"], "preview": "preview/34.jpg"}, {"id": "35", "title": "제로게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "0부터 외치는 순간 모두 엄지를 올리거나 내린다. 합이 딱 맞아떨어질까?", "situations": ["rain", "short", "noitem", "focus", "sit"], "preview": "preview/35.jpg"}, {"id": "36", "title": "종이 옮기기", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "2~10명", "time": "10~15분", "place": "실내", "curiosity": "숨을 살짝 들이마셔 종이를 빨대 끝에 붙였다. 힘을 풀면 떨어진다!", "situations": ["rain", "focus", "sit"], "preview": "preview/36.jpg"}, {"id": "37", "title": "종이컵 피라미드 쌓기", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "모둠당 4~6명", "time": "10~15분", "place": "실내", "curiosity": "끈을 하나씩 잡고 힘을 맞춰 보세요. 컵이 층층이 쌓이면 소름!", "situations": ["rain", "focus", "coop"], "preview": "preview/37.jpg"}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["rain", "short", "focus"], "preview": "preview/38.jpg"}, {"id": "39", "title": "공주 시리즈", "domain": "집중 신호", "color": "pink", "hex": "#E7287C", "people": "", "time": "", "place": "", "curiosity": "'하나 둘 셋, 잠자는 공주!' 하면 교실이 조용해진다는데, 정말?", "situations": ["rain", "noitem", "focus"], "preview": "preview/39.jpg"}, {"id": "40", "title": "천재게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "손은 5, 입은 3! 앞사람 숫자를 기억하며 이어 간다?", "situations": ["rain", "short", "noitem", "focus"], "preview": "preview/40.jpg"}, {"id": "41", "title": "친구 데려오기", "domain": "협동 · 순발력", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "노래가 끝날 때 빈자리 옆에 앉아 있다면, 친구를 데려올 수 있다!", "situations": ["rain", "short", "friend", "move"], "preview": "preview/41.jpg"}, {"id": "42", "title": "이가 보이지 않게 말해요", "domain": "협동 · 집중", "color": "orange", "hex": "#E86C28", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "이가 보이지 않게 말해야 하는데, 과일 이름이 자꾸 떠오른다면?", "situations": ["rain", "short", "noitem", "focus", "sit"], "preview": "preview/42.jpg"}, {"id": "43", "title": "컵을 지켜라", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "입바람만으로 상대의 종이컵을 떨어뜨린다면, 나는 균형의 달인?", "situations": ["rain", "short", "focus"], "preview": "preview/43.jpg"}, {"id": "44", "title": "컵카피놀이", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "예시 모양을 딱 15초만 보여 준다면, 우리 팀은 그대로 만들 수 있을까?", "situations": ["rain", "focus", "coop"], "preview": "preview/44.jpg"}, {"id": "45", "title": "탁구공 늘려 튀기기", "domain": "집중 · 협동", "color": "yellow", "hex": "#E8A003", "people": "3~8명", "time": "10~15분", "place": "실내", "curiosity": "한 번, 두 번, 세 번… 늘어나는 횟수만큼 공을 튀길 수 있다?", "situations": ["rain", "focus"], "preview": "preview/45.jpg"}, {"id": "46", "title": "파라슈트 놀이 3종", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "파라슈트가 파도처럼 출렁이면, 공 하나가 우리 손끝에서 춤을 춘다!", "situations": ["move", "coop"], "preview": "preview/46.jpg"}, {"id": "47", "title": "팔 모아 공 넘기기", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "10명", "time": "5~10분", "place": "실내", "curiosity": "머리 뒤로 공을 넘겨 맨 뒤 친구까지, 떨어뜨리지 않고 전달한다!", "situations": ["rain", "short", "coop", "sit"], "preview": "preview/47.jpg"}, {"id": "48", "title": "폭탄놀이", "domain": "자신감 · 순발력", "color": "purple", "hex": "#8167AE", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "'한 번 쉬는 것뿐인데' 술래가 구역을 가리키면 마음이 조마조마?", "situations": ["rain", "short", "move"], "preview": "preview/48.jpg"}, {"id": "49", "title": "한 발 풍선 게임", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~15명", "time": "10~15분", "place": "실내", "curiosity": "'한 발!' 술래가 움직이면 다 같이 한 걸음. 풍선을 피할 수 있다?", "situations": ["rain", "short", "move"], "preview": "preview/49.jpg"}, {"id": "50", "title": "한마음 공릴레이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~10명", "time": "5~10분", "place": "실내", "curiosity": "공을 떨어뜨린 순간, 팔꿈치로 공중에 내 이름을 쓴다니!", "situations": ["rain", "short", "coop", "sit"], "preview": "preview/50.jpg"}, {"id": "51", "title": "친구야 가자", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "가위바위보에서 이기면 '친구야 가자!' 손을 잡고 달려야 한다면?", "situations": ["friend", "move", "coop"], "preview": "preview/51.jpg"}];
+const FREE = [{"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "level": "★★", "items": "그림 종이 1장, 펜 6자루, 쪽지 6장", "qr": true, "link": "https://m.site.naver.com/2mGYM", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "src": "cards/3.jpg", "preview": "preview/3.jpg", "free": true}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "level": "★★", "items": "전지, 네임펜, 말(바둑알·지우개·돌멩이 등)", "qr": true, "link": "https://youtu.be/ZTP9ArTGY5w", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "src": "cards/14.jpg", "preview": "preview/14.jpg", "free": true}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "level": "★★", "items": "없음", "qr": false, "link": null, "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["rain", "short", "noitem", "friend", "move"], "src": "cards/18.jpg", "preview": "preview/18.jpg", "free": true}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "level": "★", "items": "바닥 표시용 테이프 2줄", "qr": true, "link": "https://www.youtube.com/watch?v=QS8cZXclVwU", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["rain", "short", "move"], "src": "cards/19.jpg", "preview": "preview/19.jpg", "free": true}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "level": "★", "items": "참여 인원보다 1개 적은 의자", "qr": true, "link": "https://m.site.naver.com/2mGXv", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["rain", "short", "friend", "sit"], "src": "cards/33.jpg", "preview": "preview/33.jpg", "free": true}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "level": "★★", "items": "색깔과 숫자가 있는 주사위, 색깔·숫자판, 파리채", "qr": false, "link": null, "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["rain", "short", "focus"], "src": "cards/38.jpg", "preview": "preview/38.jpg", "free": true}];
 const TOTAL = 51;
+const FREE_N = 6;
 const LOCKED_N = 45;
-
-/* 구매·문의 링크: 스마트스토어·구글폼 주소가 생기면 아래 한 줄만 바꾸면 된다. */
+const VIDEO_N = 37;
+const NOVIDEO_N = 14;
 const SITE = {
-  purchaseUrl: '',                       /* 예: 'https://smartstore.naver.com/...' */
+  purchaseUrl: '',
   fallbackUrl: 'https://www.instagram.com/1979eunmi_edu/',
-  storeLabel: '실물 카드 구매·문의'
+  brandUrl: 'https://jyem1979.github.io/donggeul-brand/',
+  /* 활동 사진 — [{src:'img/story-1.jpg', alt:'…', caption:'…'}]. 비어 있으면 사진 영역을 그리지 않는다. */
+  storyPhotos: [],
+  /* true 이거나 주소에 ?preview=1 이 붙었을 때만 빈 사진 자리(점선)를 보여 준다. 배포 기본값은 false. */
+  showPhotoPlaceholders: false
 };
-
-const SALT = new Uint8Array([112,108,97,121,99,97,114,100,115,45,108,111,99,107,45,118,49]); /* 'playcards-lock-v1' */
+const SALT = new Uint8Array([112,108,97,121,99,97,114,100,115,45,108,111,99,107,45,118,49]);
 const ITERS = 200000;
 const STORE_KEY = 'playcard_access_v2';
+const RECENT_KEY = 'playcard_recent_v1';
+const SITU = [
+  ['rain','비 오는 날 교실놀이','sky'],
+  ['short','딱 10분 놀이','orange'],
+  ['noitem','준비물 없이','green'],
+  ['friend','친구와 가까워지기','pink'],
+  ['move','신나게 몸풀기','orange'],
+  ['focus','집중력 깨우기','yellow'],
+  ['coop','함께 힘 모으기','sky'],
+  ['sit','앉아서 즐기기','teal']
+];
+/* 상황별 목록 맨 위에 띄우는 안내 한 줄 (없는 상황은 안 나온다) */
+const SITU_GUIDE = {
+  rain: '움직임이 큰 놀이는 책상과 의자를 옮겨 공간을 확보한 뒤 진행해 주세요.'
+};
+const AREA = [
+  ['blue','협력·신뢰'],['orange','소통·표현'],['green','신체·민첩'],['yellow','집중·순발'],
+  ['teal','전래·문화'],['pink','관계·배려'],['purple','도전·자신감']
+];
 
-const FAMILY = {blue:'#2E9BCE',orange:'#E86C28',green:'#319634',yellow:'#E8A003',
-    teal:'#015A63',pink:'#E7287C',purple:'#8167AE'};
-
-let LOCKED = [];            /* 열린 뒤 채워짐 */
+let LOCKED = [];        /* 복호화된 45종 상세 */
 let unlocked = false;
-let ROLE = '';              /* '엄마샘 전용 열람 중' / '구매자 전체 열람 중' */
+let role = '';
 let busy = false;
-let filter='all', q='';
-const flipped={};
 const blobUrls = [];
-
+const flipped = {};
 const $ = id => document.getElementById(id);
 const byId = (a,b)=> (+a.id) - (+b.id);
-function visibleCards(){ return (unlocked ? PREVIEW.concat(LOCKED) : PREVIEW).slice().sort(byId); }
+const state = {
+  promo:{filter:'all', q:'', situ:null},
+  use:{filter:'all', q:'', situ:null},
+  drawScope:'free'
+};
+let current = null;     /* 뽑기 결과 */
 
-/* ---------- 찜 ---------- */
-const favKey=id=>'playcard50_fav_'+id;
-const isFav=id=>localStorage.getItem(favKey(id))==='1';
-function toggleFav(id){
-  localStorage.setItem(favKey(id), isFav(id)?'0':'1');
-  paintChips(); render();
+/* ---------- 공통 ---------- */
+function allPublic(){ return PUBLIC.slice().sort(byId); }
+function fullById(id){
+  const p = PUBLIC.find(c=>c.id===id);
+  const d = LOCKED.find(c=>c.id===id);
+  if(d) return Object.assign({}, p, d, {src:d.src||p.preview});
+  const f = FREE.find(c=>c.id===id);
+  if(f) return Object.assign({}, p, f, {src:'cards/'+id+'.jpg'});
+  return p;
 }
-const CHIP_DEFS=[['all','전체'],['blue','\ud83e\udd1d \ud611\ub825\u00b7\uc2e0\ub8b0'],['orange','\ud83d\udcac \uc18c\ud1b5\u00b7\ud45c\ud604'],['green','\ud83c\udfc3 \uc2e0\uccb4\u00b7\ubbfc\ucca9'],['yellow','\ud83c\udfaf \uc9d1\uc911\u00b7\uc21c\ubc1c'],['teal','\ud83c\udfee \uc804\ub798\u00b7\ubb38\ud654'],['pink','\ud83d\udc97 \uad00\uacc4\u00b7\ubc30\ub824'],['purple','\ud83d\ude80 \ub3c4\uc804\u00b7\uc790\uc2e0\uac10'],['fav','\u2605 \ucc1c']];
-function paintChips(){
-  const cards=visibleCards();
-  $('chips').innerHTML=CHIP_DEFS.map(function(d){
-    const k=d[0];
-    const n = k==='all' ? cards.length
-            : k==='fav' ? cards.filter(c=>isFav(c.id)).length
-            : cards.filter(c=>c.color===k).length;
-    return '<button class="chip'+(filter===k?' active':'')+'" data-filter="'+k+'">'+d[1]+' ('+n+')</button>';
+function cardsFor(scope){ /* scope: 'free' | 'all' */
+  return scope==='all' ? allPublic().map(c=>fullById(c.id)) : FREE.slice();
+}
+function metaStr(c){
+  return [c.people, c.time, c.place].filter(Boolean).join(' · ');
+}
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m])); }
+function favKey(id){ return 'playcard50_fav_'+id; }
+function isFav(id){ try{ return localStorage.getItem(favKey(id))==='1'; }catch(e){ return false; } }
+function toggleFav(id){
+  const on = !isFav(id);
+  try{ localStorage.setItem(favKey(id), on?'1':'0'); }catch(e){}
+  syncFavUI(id);
+  return on;
+}
+function syncFavUI(id){
+  document.querySelectorAll('[data-favfor="'+id+'"]').forEach(b=>{
+    b.classList.toggle('on', isFav(id));
+    if(b.dataset.favstyle==='star') b.textContent = isFav(id)?'★':'☆';
+  });
+  const df=$('dcFav');
+  if(df && current && current.id===id){
+    df.textContent = isFav(id) ? '찜했어요' : '오늘 수업에 찜하기';
+    df.classList.toggle('btn-fav-on', isFav(id));
+  }
+  const uf=$('udFav');
+  if(uf && current && current.id===id){
+    uf.textContent = isFav(id) ? '찜했어요' : '오늘 수업에 찜하기';
+    uf.classList.toggle('btn-fav-on', isFav(id));
+  }
+  const mf=$('mFav');
+  if(mf && mModalCard && mModalCard.id===id){
+    mf.textContent = isFav(id)?'★ 찜함':'☆ 찜';
+    mf.classList.toggle('on', isFav(id));
+  }
+  if(unlocked){ paintFavGrid(); }
+}
+
+/* ---------- 최근 본 놀이 ---------- */
+function readRecent(){
+  try{
+    const a = JSON.parse(localStorage.getItem(RECENT_KEY)||'[]');
+    return Array.isArray(a) ? a.filter(x=>typeof x==='string') : [];
+  }catch(e){ return []; }
+}
+function pushRecent(id){
+  if(!unlocked) return;
+  const list = readRecent().filter(x=>x!==id);
+  list.unshift(id);
+  try{ localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0,12))); }catch(e){}
+  paintRecentGrid();
+}
+
+/* ---------- 타일 ---------- */
+function tileHTML(c, opts){
+  opts = opts||{};
+  const locked = !c.src;          /* 무료 공개가 아니면 대표 크롭만 */
+  const col = c.hex || '#5F6874';
+  const badge = locked
+    ? '<span class="tag">구매자 전용</span><span class="lockbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.4"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg></span>'
+    : '<span class="tag free">무료 공개</span>';
+  const img = c.preview || c.src || ('cards/'+c.id+'.jpg');
+  const meta = metaStr(c);
+  return `<article class="tile${locked?' is-locked':''}" data-id="${c.id}">
+    <div class="thumb" style="background-image:url('${img}')" data-open="${c.id}" role="button" tabindex="0" aria-label="${esc(c.title)} ${locked?'살펴보기':'크게 보기'}">
+      ${badge}
+    </div>
+    <div class="tile-body">
+      <h3>${esc(c.title)}</h3>
+      <div class="domain" style="color:${col}">${esc(c.domain||'')}</div>
+      ${meta?`<div class="mini">${esc(meta)}</div>`:''}
+      <p class="curio">${esc(c.curiosity||'')}</p>
+      <div class="actions">
+        ${(!locked && c.link) ? `<a class="vid" href="${c.link}" target="_blank" rel="noopener">▶ 놀이 영상</a>` : ''}
+        ${locked ? `<button class="more-btn" type="button" data-open="${c.id}">자세히</button>` : ''}
+      </div>
+    </div>
+  </article>`;
+}
+function flipTileHTML(c){
+  const img = c.src || c.preview;
+  const col = c.hex || '#5F6874';
+  const meta = metaStr(c);
+  return `<article class="flip-tile${flipped[c.id]?' flipped':''}" data-id="${c.id}">
+    <div class="stage" data-open="${c.id}" role="button" tabindex="0" aria-label="${esc(c.title)} 크게 보기">
+      <div class="inner">
+        <div class="face front"><div class="split front" style="background-image:url('${img}')"></div></div>
+        <div class="face back"><div class="split back" style="background-image:url('${img}')"></div></div>
+      </div>
+    </div>
+    <h3>${esc(c.title)}</h3>
+    <div class="domain" style="color:${col}">${esc(c.domain||'')}</div>
+    ${meta?`<div class="mini">${esc(meta)}</div>`:''}
+    <div class="actions">
+      <button class="fav ${isFav(c.id)?'on':''}" data-favfor="${c.id}" data-favstyle="star" type="button" aria-label="오늘 수업 찜">${isFav(c.id)?'★':'☆'} 찜</button>
+      <button class="flip-sm" type="button" data-flip="${c.id}">↻ 뒤집기</button>
+      ${c.link?`<a class="vid" href="${c.link}" target="_blank" rel="noopener">▶ 놀이 영상</a>`:''}
+    </div>
+  </article>`;
+}
+function bindGrid(el){
+  el.addEventListener('click', e=>{
+    const fav = e.target.closest('[data-favfor]');
+    if(fav){ e.stopPropagation(); toggleFav(fav.dataset.favfor); return; }
+    const fl = e.target.closest('[data-flip]');
+    if(fl){
+      e.stopPropagation();
+      const id = fl.dataset.flip;
+      flipped[id] = !flipped[id];
+      const tile = el.querySelector('.flip-tile[data-id="'+id+'"]');
+      if(tile) tile.classList.toggle('flipped', !!flipped[id]);
+      return;
+    }
+    const open = e.target.closest('[data-open]');
+    if(open){ openCard(open.dataset.open); }
+  });
+  el.addEventListener('keydown', e=>{
+    if((e.key==='Enter'||e.key===' ') && e.target.closest('[data-open]')){
+      e.preventDefault(); openCard(e.target.closest('[data-open]').dataset.open);
+    }
+  });
+}
+
+/* ---------- 홍보: 51종 목록 ---------- */
+function matchCard(c, st){
+  if(st.filter==='fav'){ if(!isFav(c.id)) return false; }
+  else if(st.filter!=='all' && c.color!==st.filter) return false;
+  if(st.situ){ if(!(c.situations||[]).includes(st.situ)) return false; }
+  const q = st.q.trim().toLowerCase();
+  if(q){
+    const hay = [c.title,c.domain,c.people||'',c.place||'',c.curiosity||''].join(' ').toLowerCase();
+    if(!hay.includes(q)) return false;
+  }
+  return true;
+}
+function paintChips(el, st, counts){
+  const defs = [['all','전체'], ...AREA, ['fav','★ 찜']];
+  el.innerHTML = defs.map(([k,label])=>{
+    let n;
+    if(k==='all') n = counts.total;
+    else if(k==='fav') n = counts.fav;
+    else n = counts.area[k] || 0;
+    return `<button class="chip${st.filter===k?' active':''}" data-f="${k}" type="button">${label} <span class="n">${n}</span></button>`;
   }).join('');
 }
+function countsFor(list, scope){
+  const total = scope==='all' ? TOTAL : list.length;
+  const area = {};
+  AREA.forEach(([k])=> area[k] = list.filter(c=>c.color===k).length);
+  const fav = list.filter(c=>isFav(c.id)).length;
+  return {total, area, fav};
+}
+function paintPromoAll(){
+  const list = cardsFor('free').concat(allPublic().filter(c=>!FREE.some(f=>f.id===c.id)));
+  const shown = list.filter(c=>matchCard(c, state.promo));
+  const counts = countsFor(list,'all');
+  counts.area = {}; AREA.forEach(([k])=> counts.area[k] = list.filter(c=>c.color===k).length);
+  paintChips($('allChips'), state.promo, counts);
+  const g = $('allGrid');
+  g.innerHTML = shown.map(c=>tileHTML(c)).join('');
+  $('allNote').innerHTML = shown.length
+    ? `화면에 <b>${shown.length}종</b>이 보여요. 이 가운데 무료 공개는 <b>${shown.filter(c=>FREE.some(f=>f.id===c.id)).length}종</b>, 나머지는 구매자 전용이에요.`
+    : '조건에 맞는 놀이가 없어요. 영역을 바꾸거나 검색어를 지워 보세요.';
+}
+function paintFreeGrid(){
+  $('freeGrid').innerHTML = FREE.slice().sort(byId).map(c=>tileHTML(Object.assign({}, c, {src:'cards/'+c.id+'.jpg'}))).join('');
+}
+function paintSituGrid(){
+  $('situGrid').innerHTML = SITU.map(([k,label,tone])=>{
+    const n = allPublic().filter(c=>(c.situations||[]).includes(k)).length;
+    const freeN = FREE.filter(c=>(c.situations||[]).includes(k)).length;
+    return `<button class="situ${state.promo.situ===k?' active':''}" type="button" data-situkey="${k}" data-tone="${tone}">
+      <span class="ic">${situIcon(k)}</span>
+      <span class="tx">${esc(label)}<br><span style="font-size:11.5px;font-weight:700;color:#63707C">무료 ${freeN}종 · 구매자 ${n-freeN}종</span></span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>
+    </button>`;
+  }).join('');
+}
+function situIcon(k){
+  const p = {
+    rain:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15.5a4.2 4.2 0 0 1 .4-8.4 5.4 5.4 0 0 1 10.2 1.4 3.6 3.6 0 0 1-.6 7"/><path d="M8.4 18.2l-.9 2.2M12.4 18.2l-.9 2.2M16.4 18.2l-.9 2.2"/></svg>',
+    short:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.6" r="8.2"/><path d="M12 8.2v4.4l3 1.8"/><path d="M9.4 2.8h5.2"/></svg>',
+    noitem:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.4 12 4l8.6 4.4L12 12.8 3.4 8.4Z"/><path d="M3.4 8.4v7.2L12 20l8.6-4.4V8.4"/><path d="M12 12.8V20"/></svg>',
+    friend:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.2"/><circle cx="15.6" cy="9.6" r="2.6"/><path d="M3.6 19.4a5.6 5.6 0 0 1 10.8 0"/><path d="M15.2 14.4a4.4 4.4 0 0 1 5 4.6"/></svg>',
+    move:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.4" cy="4.8" r="2"/><path d="M11.6 9.2 8.6 13l2.8 2.2-1.6 5"/><path d="M11.2 10.2h3.4l2.6 3.4"/><path d="M6.4 12.4l2-2.4"/></svg>',
+    focus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg>',
+    coop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 12.6 5 15.2a2.6 2.6 0 0 0 3.7 3.7l2.6-2.6"/><path d="M16.4 11.4 19 8.8a2.6 2.6 0 0 0-3.7-3.7l-2.6 2.6"/><path d="M9.6 14.4l4.8-4.8"/></svg>',
+    sit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.6v8.2h10V4.6"/><path d="M7 12.8h10l1.4 3.4H5.6L7 12.8Z"/><path d="M7.4 16.2V19M16.6 16.2V19"/></svg>'
+  };
+  return p[k]||'';
+}
+function paintSituResult(){
+  const box = $('situResult');
+  if(!state.promo.situ){ box.hidden = true; return; }
+  const [key,label] = SITU.find(s=>s[0]===state.promo.situ);
+  const list = cardsFor('free').concat(allPublic().filter(c=>!FREE.some(f=>f.id===c.id)))
+    .filter(c=>(c.situations||[]).includes(key)).sort(byId);
+  const freeN = list.filter(c=>FREE.some(f=>f.id===c.id)).length;
+  $('srTitle').textContent = label;
+  $('srCount').textContent = `무료 ${freeN}종 · 구매자 전용 ${list.length-freeN}종`;
+  $('srGuideTx').textContent = SITU_GUIDE[key] || '';
+  $('srGuide').hidden = !SITU_GUIDE[key];
+  $('srGrid').innerHTML = list.map(c=>tileHTML(c)).join('');
+  $('srNote').innerHTML = `이 상황에 맞는 놀이 <b>${list.length}종</b> 가운데 <b>${freeN}종</b>은 지금 바로 볼 수 있어요.`
+    + (list.length-freeN ? ' 나머지는 실물 카드 구매자 전용이에요.' : '');
+  box.hidden = false;
+}
+
+/* ---------- 홍보: 활동 사진 ---------- */
+function paintStoryPhotos(){
+  const box = $('storyPhotos'); if(!box) return;
+  const photos = (SITE.storyPhotos || []).filter(p => p && p.src);
+  let previewMode = SITE.showPhotoPlaceholders === true;
+  try{ previewMode = previewMode || new URLSearchParams(location.search).has('preview'); }catch(e){}
+  if(photos.length){
+    box.innerHTML = photos.map(p =>
+      `<figure class="photo-slot filled"><img src="${esc(p.src)}" alt="${esc(p.alt||'')}" loading="lazy">`
+      + (p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : '') + `</figure>`).join('');
+    box.hidden = false;
+    return;
+  }
+  box.hidden = !previewMode;   /* 사진도 없고 미리보기 모드도 아니면 빈 사진칸을 아예 숨긴다 */
+}
+
+/* ---------- 홍보: 영상 ---------- */
+function paintVideo(){
+  const withVideo = FREE.filter(c=>c.link);
+  $('videoGrid').innerHTML = withVideo.map(c=>`
+    <div class="vcard">
+      <a href="${c.link}" target="_blank" rel="noopener" aria-label="${esc(c.title)} 놀이 영상 새 창으로 보기">
+        <div class="vwrap" style="background-image:url('preview/${c.id}.jpg')">
+          <div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6L19 12z"/></svg></span></div>
+        </div>
+        <div class="vcap">${esc(c.title)}<small>엄마샘 놀이 시연 영상 · 새 창에서 열려요</small></div>
+      </a>
+    </div>`).join('');
+  $('videoFact').innerHTML = `51종 가운데 <b>${VIDEO_N}종</b>에 놀이 영상이 있어요. 나머지 <b>${NOVIDEO_N}종</b>은 영상 없이 카드의 그림과 글로만 익혀요.`;
+}
+
+/* ---------- 카드 열기 ---------- */
+let mModalCard = null, mSide = 'front';
+function openCard(id){
+  const c = fullById(id);
+  if(!c) return;
+  const isFree = FREE.some(f=>f.id===id);
+  if(!unlocked && !isFree){ $('lockTitle').textContent = c.title + ' — 구매자 전용'; $('lockModal').classList.add('open'); return; }
+  if(!c.src && !isFree){ $('lockModal').classList.add('open'); return; }
+  mModalCard = c; mSide = 'front';
+  $('mTitle').textContent = c.title;
+  $('mFlip').textContent = '뒷면 보기';
+  $('mFace').classList.remove('back');
+  $('mFace').classList.remove('single');
+  $('mFace').style.backgroundImage = `url("${c.src||('cards/'+id+'.jpg')}")`;
+  $('mFav').textContent = isFav(id)?'★ 찜함':'☆ 찜';
+  $('mFav').classList.toggle('on', isFav(id));
+  const extra = [c.domain, c.people, c.time, c.place, c.level].filter(Boolean).join(' · ');
+  $('mFoot').innerHTML = esc(extra)
+    + (c.link ? ` &nbsp;·&nbsp; <a class="vlink" href="${c.link}" target="_blank" rel="noopener">▶ 놀이 영상 보기</a>` : '');
+  $('modal').classList.add('open');
+  pushRecent(id);
+}
+$('mFlip').addEventListener('click', ()=>{
+  mSide = mSide==='front'?'back':'front';
+  $('mFace').classList.toggle('back', mSide==='back');
+  $('mFlip').textContent = mSide==='front'?'뒷면 보기':'앞면 보기';
+});
+$('mFav').addEventListener('click', ()=>{ if(mModalCard) toggleFav(mModalCard.id); });
+$('mClose').addEventListener('click', ()=>$('modal').classList.remove('open'));
+$('modal').addEventListener('click', e=>{ if(e.target.id==='modal') $('modal').classList.remove('open'); });
+$('lockModal').addEventListener('click', e=>{ if(e.target.id==='lockModal') $('lockModal').classList.remove('open'); });
+$('codeModal').addEventListener('click', e=>{ if(e.target.id==='codeModal') $('codeModal').classList.remove('open'); });
+document.addEventListener('keydown', e=>{
+  if(e.key!=='Escape') return;
+  ['modal','lockModal','codeModal'].forEach(id=>$(id).classList.remove('open'));
+});
+$('lockToProduct').addEventListener('click', ()=>$('lockModal').classList.remove('open'));
+$('lockToEnter').addEventListener('click', ()=>{ $('lockModal').classList.remove('open'); openCode(); });
+
+/* ---------- 뽑기 ---------- */
+function pickRandom(pool, excludeId){
+  if(!pool.length) return null;
+  let p = pool;
+  if(excludeId && pool.length>1) p = pool.filter(c=>c.id!==excludeId);
+  return p[Math.floor(Math.random()*p.length)];
+}
+function renderDraw(card, animate, target){
+  /* target: 'promo' | 'use' */
+  const apply = ()=>{
+    if(target==='promo'){
+      $('dcImg').style.backgroundImage = `url("${card.preview||card.src}")`;
+      $('dcTitle').textContent = card.title;
+      $('dcDomain').textContent = card.domain||'';
+      $('dcDomain').style.background = (card.hex||'#2E9BCE')+'14';
+      $('dcDomain').style.color = card.hex||'#2E9BCE';
+      $('dcLine').textContent = card.curiosity||'';
+      $('dcMeta').innerHTML = [card.people,card.time,card.place].filter(Boolean)
+        .map(v=>`<span class="meta-chip">${esc(v)}</span>`).join('');
+      $('dcBadge').textContent = FREE.some(f=>f.id===card.id) ? '무료 체험 카드' : '구매자 열람 카드';
+      $('drawFoot').innerHTML = `지금은 <b>${card.id}번 ${esc(card.title)}</b>을(를) 보여 드리고 있어요.`
+        + (card.link ? ' 영상이 있는 카드라 <b>놀이 영상</b> 버튼이 함께 나와요.' : ' 영상이 없는 카드라 영상 버튼이 나오지 않아요.');
+      $('dcFav').textContent = isFav(card.id)?'찜했어요':'오늘 수업에 찜하기';
+      $('dcFav').classList.toggle('btn-fav-on', isFav(card.id));
+    }else{
+      $('udImg').style.backgroundImage = `url("${card.preview||card.src}")`;
+      $('udTitle').textContent = card.title;
+      $('udDomain').textContent = card.domain||'';
+      $('udDomain').style.background = (card.hex||'#2E9BCE')+'14';
+      $('udDomain').style.color = card.hex||'#2E9BCE';
+      $('udLine').textContent = card.curiosity||'';
+      $('udMeta').innerHTML = [card.people,card.time,card.place].filter(Boolean)
+        .map(v=>`<span class="meta-chip">${esc(v)}</span>`).join('');
+      $('udFav').textContent = isFav(card.id)?'찜했어요':'오늘 수업에 찜하기';
+      $('udFav').classList.toggle('btn-fav-on', isFav(card.id));
+      $('useDrawCard').hidden = false;
+    }
+  };
+  if(!animate){ apply(); return; }
+  const el = target==='promo' ? $('drawCard') : $('useDrawCard');
+  if(el){ el.classList.add('flip-out'); }
+  setTimeout(()=>{
+    if(el){ el.classList.remove('flip-out'); }
+    apply();
+    if(el){ el.classList.add('flip-in'); setTimeout(()=>el.classList.remove('flip-in'), 380); }
+  }, 170);
+}
+function drawPromo(){
+  const scope = unlocked ? 'all' : 'free';
+  const pool = cardsFor(scope);
+  const next = pickRandom(pool, current && current.id);
+  current = next;
+  renderDraw(next, true, 'promo');
+}
+function drawUse(){
+  const pool = cardsFor('all');
+  const next = pickRandom(pool, current && current.id);
+  current = next;
+  renderDraw(next, true, 'use');
+}
+$('drawBtn').addEventListener('click', drawPromo);
+$('dcAgain').addEventListener('click', drawPromo);
+$('dcView').addEventListener('click', ()=>{ if(current) openCard(current.id); });
+$('dcFav').addEventListener('click', ()=>{ if(current) toggleFav(current.id); });
+$('useDrawBtn').addEventListener('click', drawUse);
+$('udView').addEventListener('click', ()=>{ if(current) openCard(current.id); });
+$('udFav').addEventListener('click', ()=>{ if(current) toggleFav(current.id); });
+
+/* ---------- 홍보: 필터·검색·상황 ---------- */
+$('allChips').addEventListener('click', e=>{
+  const b = e.target.closest('.chip'); if(!b) return;
+  state.promo.filter = b.dataset.f; paintPromoAll();
+});
+$('allSearch').addEventListener('input', e=>{ state.promo.q = e.target.value; paintPromoAll(); });
+$('situGrid').addEventListener('click', e=>{
+  const b = e.target.closest('[data-situkey]'); if(!b) return;
+  state.promo.situ = b.dataset.situkey;
+  paintSituGrid(); paintSituResult();
+  $('situResult').scrollIntoView({behavior:'smooth', block:'start'});
+});
+$('srClose').addEventListener('click', ()=>{
+  state.promo.situ = null; $('situResult').hidden = true; paintSituGrid();
+});
+['freeGrid','allGrid','srGrid','videoGrid'].forEach(id=>bindGrid($(id)));
 
 /* ---------- 입장 코드 / 복호화 ---------- */
 function b64ToBuf(b64){
-  const s=atob(b64), u=new Uint8Array(s.length);
-  for(let i=0;i<s.length;i++) u[i]=s.charCodeAt(i);
+  const s = atob(b64), u = new Uint8Array(s.length);
+  for(let i=0;i<s.length;i++) u[i] = s.charCodeAt(i);
   return u;
 }
-function normCode(code){ return String(code||'').trim().toLowerCase(); }
+function normCode(c){ return String(c||'').trim().toLowerCase(); }
 async function deriveKey(code){
-  const raw=new TextEncoder().encode(normCode(code));
-  const base=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
-  return crypto.subtle.deriveKey({name:'PBKDF2',salt:SALT,iterations:ITERS,hash:'SHA-256'},
-    base,{name:'AES-GCM',length:256},false,['decrypt']);
+  const raw = new TextEncoder().encode(normCode(code));
+  const base = await crypto.subtle.importKey('raw', raw, 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2', salt:SALT, iterations:ITERS, hash:'SHA-256'},
+    base, {name:'AES-GCM', length:256}, false, ['decrypt']);
 }
-let LOCKMETA=null;
+let LOCKMETA = null;
 async function loadLockMeta(){
   if(LOCKMETA) return LOCKMETA;
-  const r=await fetch('data/lock.json',{cache:'no-cache'});
+  const r = await fetch('data/lock.json', {cache:'no-cache'});
   if(!r.ok) throw new Error('net');
-  LOCKMETA=await r.json();
+  LOCKMETA = await r.json();
   return LOCKMETA;
 }
-/* 입장 코드 → 마스터 키. 코드마다 따로 감싼 값을 차례로 시도한다. */
 async function unwrapMaster(meta, code){
-  const key=await deriveKey(code);
-  const wraps=(meta&&meta.wraps)||[];
+  const key = await deriveKey(code);
+  const wraps = (meta && meta.wraps) || [];
   for(let i=0;i<wraps.length;i++){
     try{
-      const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBuf(wraps[i].iv)},key,b64ToBuf(wraps[i].ct));
-      const mk=await crypto.subtle.importKey('raw',new Uint8Array(raw),{name:'AES-GCM'},false,['decrypt']);
+      const raw = await crypto.subtle.decrypt({name:'AES-GCM', iv:b64ToBuf(wraps[i].iv)}, key, b64ToBuf(wraps[i].ct));
+      const mk = await crypto.subtle.importKey('raw', new Uint8Array(raw), {name:'AES-GCM'}, false, ['decrypt']);
       return {key:mk, role:wraps[i].name||'전체 열람 중'};
     }catch(e){ /* 이 코드로 감싼 키가 아님 */ }
   }
   return null;
 }
 async function readLockCards(masterKey){
-  const meta=await loadLockMeta();
-  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBuf(meta.iv)},masterKey,b64ToBuf(meta.ct));
+  const meta = await loadLockMeta();
+  const pt = await crypto.subtle.decrypt({name:'AES-GCM', iv:b64ToBuf(meta.iv)}, masterKey, b64ToBuf(meta.ct));
   return JSON.parse(new TextDecoder().decode(pt));
 }
-async function decryptCardImage(key,id){
-  const r=await fetch('locked/'+id+'.jpg.enc',{cache:'no-cache'});
+async function decryptCardImage(key, id){
+  const r = await fetch('locked/'+id+'.jpg.enc', {cache:'no-cache'});
   if(!r.ok) throw new Error('net');
-  const buf=new Uint8Array(await r.arrayBuffer());
-  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12));
-  const url=URL.createObjectURL(new Blob([pt],{type:'image/jpeg'}));
+  const buf = new Uint8Array(await r.arrayBuffer());
+  const pt = await crypto.subtle.decrypt({name:'AES-GCM', iv:buf.slice(0,12)}, key, buf.slice(12));
+  const url = URL.createObjectURL(new Blob([pt], {type:'image/jpeg'}));
   blobUrls.push(url);
   return url;
 }
-
-function setMsg(text,ok){
-  const el=$('lockMsg'); el.textContent=text||''; el.classList.toggle('ok',!!ok);
+function setMsg(t, ok){
+  const el = $('lockMsg'); el.textContent = t||''; el.classList.toggle('ok', !!ok);
 }
-function setProgress(done,total){
-  const p=$('prog');
-  if(!total){ p.classList.remove('on'); return; }
+function setProgress(done, total){
+  const p = $('prog');
+  if(!total){ p.classList.remove('on'); $('progBar').style.width='0'; return; }
   p.classList.add('on');
-  $('progBar').style.width=Math.round(done/total*100)+'%';
+  $('progBar').style.width = Math.round(done/total*100)+'%';
 }
-
-async function unlockWithCode(code,opts){
-  opts=opts||{};
-  const silent=!!opts.silent;
+async function unlockWithCode(code, opts){
+  opts = opts||{};
+  const silent = !!opts.silent;
   if(busy) return false;
-  busy=true;
-  const btn=$('codeBtn'); btn.disabled=true;
+  busy = true;
+  const btn = $('codeBtn'); if(btn) btn.disabled = true;
   if(!silent) setMsg('');
-  else setMsg('저장된 입장 코드로 확인하는 중…',true);
   try{
     let meta;
-    try{ meta=await loadLockMeta(); }
-    catch(e){
-      setMsg('목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.');
-      return false;
-    }
-    const opened=await unwrapMaster(meta,code);
+    try{ meta = await loadLockMeta(); }
+    catch(e){ setMsg('목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.'); return false; }
+    const opened = await unwrapMaster(meta, code);
     if(!opened){
       setMsg('입장 코드가 맞지 않아요. 카드 상자의 안내 카드를 다시 확인해 주세요.');
       if(silent) localStorage.removeItem(STORE_KEY);
       return false;
     }
-    const key=opened.key, role=opened.role;
+    const key = opened.key;
     let list;
-    try{ list=(await readLockCards(key)).cards||[]; }
-    catch(e){
-      setMsg('카드 목록을 여는 데 실패했어요. 페이지를 새로 고침해 주세요.');
-      return false;
-    }
-    setMsg('카드 '+list.length+'장을 여는 중…',true);
-    setProgress(0,list.length);
-    let done=0;
-    const queue=list.slice();
-    const worker=async()=>{
+    try{ list = ((await readLockCards(key)).cards||[]); }
+    catch(e){ setMsg('카드 목록을 여는 데 실패했어요. 페이지를 새로 고침해 주세요.'); return false; }
+    setMsg('카드 '+list.length+'장을 여는 중…', true);
+    setProgress(0, list.length);
+    let done = 0;
+    const queue = list.slice();
+    const worker = async ()=>{
       while(queue.length){
-        const c=queue.shift();
-        try{ c.src=await decryptCardImage(key,c.id); }
-        catch(e){ c.src=''; }
-        done++; setProgress(done,list.length);
+        const c = queue.shift();
+        try{ c.src = await decryptCardImage(key, c.id); }catch(e){ c.src = ''; }
+        done++; setProgress(done, list.length);
       }
     };
     await Promise.all([worker(),worker(),worker(),worker(),worker(),worker()]);
-    LOCKED=list;
-    unlocked=true;
-    ROLE=role;
-    localStorage.setItem(STORE_KEY,JSON.stringify({code:normCode(code),role:role}));
-    setProgress(0,0);
-    paintChips(); paintChrome(); paintLocked(); render();
-    setMsg('',false);
+    LOCKED = list;
+    unlocked = true;
+    role = opened.role || '전체 열람 중';
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify({code:normCode(code), role:role})); }catch(e){}
+    setProgress(0,0); setMsg('', false);
+    showUseView();
     return true;
   } finally {
-    busy=false; btn.disabled=false;
+    busy = false; if(btn) btn.disabled = false;
   }
 }
-
+function showUseView(){
+  document.body.classList.add('using');
+  $('codeModal').classList.remove('open');
+  $('roleText').textContent = role || '전체 열람 중';
+  $('cntText').textContent = '· ' + TOTAL + '종';
+  paintUse();
+  if(location.hash !== '#use'){ try{ history.replaceState(null,'','#use'); }catch(e){} }
+  window.scrollTo({top:0, behavior:'auto'});
+}
+function showPromo(){
+  document.body.classList.remove('using');
+  paintPromoAll(); paintSituGrid(); paintSituResult();
+  if(location.hash === '#use'){ try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} }
+  window.scrollTo({top:0, behavior:'auto'});
+}
 function relock(){
   blobUrls.forEach(u=>{ try{ URL.revokeObjectURL(u); }catch(e){} });
-  blobUrls.length=0;
+  blobUrls.length = 0;
   LOCKED.forEach(c=>{ delete c.src; });
-  LOCKED=[];
-  unlocked=false;
-  ROLE='';
-  localStorage.removeItem(STORE_KEY);
-  $('lockMsg').textContent='';
-  $('codeInput').value='';
+  LOCKED = []; unlocked = false; role = '';
+  try{ localStorage.removeItem(STORE_KEY); }catch(e){}
+  setMsg('', false); $('codeInput').value = '';
   setProgress(0,0);
-  paintChips(); paintChrome(); paintLocked(); render();
-  window.scrollTo({top:0,behavior:'smooth'});
+  flipped && Object.keys(flipped).forEach(k=>delete flipped[k]);
+  showPromo();
 }
+$('relockBtn').addEventListener('click', relock);
+$('toPromo').addEventListener('click', e=>{ e.preventDefault(); showPromo(); window.scrollTo({top:0}); });
 
-/* ---------- 그리기 ---------- */
-function paintChrome(){
-  $('countBadge').textContent = unlocked ? '전체 '+TOTAL+'종' : '미리보기 '+PREVIEW.length+'종';
-  $('countBadge').classList.toggle('open',unlocked);
-  $('lockState').style.display = unlocked ? 'flex' : 'none';
-  $('lockStateText').textContent = unlocked
-    ? '🔓 '+(ROLE||'전체 열람 중')+' · 전체 '+TOTAL+'종이 열렸어요'
-    : '';
-  $('lockPanel').style.display = unlocked ? 'none' : 'block';
-  $('sectHead').style.display = unlocked ? 'none' : 'flex';
-  $('subLine').textContent = unlocked
-    ? '놀이교육 카드 '+TOTAL+'종 전체가 열려 있어요 · 카드를 누르면 크게 볼 수 있어요'
-    : '놀이교육 카드 '+TOTAL+'종 중 '+PREVIEW.length+'종을 먼저 보여드려요 · 카드를 누르면 크게 볼 수 있어요';
-  $('footText').textContent = unlocked
-    ? '전체 '+TOTAL+'종 열림 · '+(ROLE||'전체 열람 중')+' · 입장 코드는 이 기기에 저장돼 있어요'
-    : '미리보기 '+PREVIEW.length+'종 공개 · 나머지 '+LOCKED_N+'종은 실물 카드 구매자 전용';
+function openCode(){
+  $('codeModal').classList.add('open');
+  setTimeout(()=>{ try{ $('codeInput').focus(); }catch(e){} }, 60);
 }
-
-function paintLocked(){
-  const g=$('lockedGrid');
-  if(unlocked){ g.innerHTML=''; g.style.display='none'; return; }
-  g.style.display='grid';
-  let html='';
-  for(let i=0;i<6;i++) html+='<div class="ltile"><div class="box">🔒</div><div class="cap">구매자 전용</div></div>';
-  html+='<div class="ltile more"><div class="cnt">🔒 '+LOCKED_N+'종 더 있어요</div>'
-      + '<div class="txt">입장 코드를 넣으면 앞·뒷면과 놀이 영상까지 모두 열려요</div></div>';
-  g.innerHTML=html;
-}
-
-
-function render(){
-  const grid=$('grid');
-  const empty=$('empty');
-  const needle=q.trim().toLowerCase();
-  const list=visibleCards().filter(c=>{
-    if(filter==='fav'){ if(!isFav(c.id)) return false; }
-    else if(filter!=='all' && c.color!==filter) return false;
-    if(needle){
-      const hay=[c.title,c.domain,c.items||'',c.people||'',c.place||''].join(' ').toLowerCase();
-      if(!hay.includes(needle)) return false;
-    }
-    return true;
-  });
-  grid.innerHTML='';
-  if(list.length){ empty.style.display='none'; }
-  else{
-    empty.style.display='block';
-    empty.textContent = (!unlocked && (filter!=='all' || needle))
-      ? '이 영역은 모두 구매자 전용 카드예요. 아래에서 입장 코드를 넣으면 볼 수 있어요.'
-      : '조건에 맞는 카드가 없어요.';
-  }
-  $('countBadge').textContent = unlocked
-    ? '전체 '+TOTAL+'종'
-    : (filter==='all'&&!needle ? '미리보기 '+PREVIEW.length+'종' : list.length+'종 보기');
-
-  const frag=document.createDocumentFragment();
-  list.forEach(c=>{
-    const el=document.createElement('article');
-    el.className='tile'+(flipped[c.id]?' flipped':'');
-    const col=FAMILY[c.color]||'#5F6874';
-    const img=c.src||('cards/'+c.id+'.jpg');
-    el.innerHTML=`
-      <button class="fav ${isFav(c.id)?'on':''}" aria-label="오늘 수업 찜">${isFav(c.id)?'★':'☆'}</button>
-      <div class="stage">
-        <div class="inner">
-          <div class="face front"><div class="split front" style="background-image:url('${img}')"></div><span class="tag">앞면</span>${c.qr?'<span class="qr-dot">영상 QR</span>':''}</div>
-          <div class="face back"><div class="split back" style="background-image:url('${img}')"></div><span class="tag">뒷면 · 놀이 방법</span></div>
-        </div>
-      </div>
-      <h2>${c.title}</h2>
-      <div class="domain" style="color:${col}">${c.domain}</div>
-      <div class="mini">${c.people?c.people+' · ':''}${c.time?c.time+' · ':''}${c.place||''}</div>
-      <div class="actions">
-        <button class="flip-sm" type="button">↻ 뒤집기</button>
-        ${c.link?`<a class="vid" href="${c.link}" target="_blank" rel="noopener">▶ 놀이 영상</a>`:''}
-      </div>`;
-    el.querySelector('.fav').addEventListener('click',e=>{
-      e.stopPropagation(); toggleFav(c.id);
-    });
-    el.querySelector('.flip-sm').addEventListener('click',e=>{
-      e.stopPropagation();
-      flipped[c.id]=!flipped[c.id];
-      el.classList.toggle('flipped',!!flipped[c.id]);
-    });
-    el.querySelector('.stage').addEventListener('click',()=>openModal(c));
-    el.querySelector('h2').addEventListener('click',()=>openModal(c));
-    frag.appendChild(el);
-  });
-  grid.appendChild(frag);
-}
-
-/* ---------- 필터·검색 ---------- */
-$('chips').addEventListener('click',e=>{
-  const b=e.target.closest('.chip'); if(!b) return;
-  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
-  b.classList.add('active'); filter=b.dataset.filter; render();
-});
-$('search').addEventListener('input',e=>{ q=e.target.value; render(); });
-
-/* ---------- 입장 코드 폼 ---------- */
-$('codeForm').addEventListener('submit',async e=>{
+$('enterBtn').addEventListener('click', ()=>{ if(unlocked) showUseView(); else openCode(); });
+$('enterBtn2').addEventListener('click', openCode);
+$('codeClose').addEventListener('click', ()=>$('codeModal').classList.remove('open'));
+$('codeForm').addEventListener('submit', async e=>{
   e.preventDefault();
-  const code=$('codeInput').value.trim();
+  const code = $('codeInput').value.trim();
   if(!code){ setMsg('입장 코드를 입력해 주세요.'); return; }
-  const ok=await unlockWithCode(code);
-  if(ok){
-    setMsg('');
-    setTimeout(()=>{ window.scrollTo({top:0,behavior:'smooth'}); },120);
-  }
+  const ok = await unlockWithCode(code);
+  if(ok){ setMsg(''); }
 });
-$('relock').addEventListener('click',relock);
 
-/* ---------- 모달 ---------- */
-let mCard=null, mSide='front', mZoom=1;
-function applyZoom(){
-  const wrap=$('mWrap'), stage=$('mStage');
-  const pct=Math.round(mZoom*100);
-  $('zReset').textContent=pct+'%';
-  if(mZoom>1){ wrap.classList.add('zoomed'); stage.style.width=pct+'%'; }
-  else{ wrap.classList.remove('zoomed'); stage.style.width='100%'; }
+/* ---------- 구매자 화면 ---------- */
+function paintUse(){
+  paintUseChips();
+  paintUseSituRow();
+  paintUseGrid();
+  paintFavGrid();
+  paintRecentGrid();
 }
-function paintModal(){
-  if(!mCard) return;
-  const stage=$('mStage');
-  $('mTitle').textContent=mCard.title+(mSide==='front'?' (앞면)':' (뒷면)');
-  $('mImg').src=mCard.src||('cards/'+mCard.id+'.jpg');
-  stage.classList.toggle('back', mSide==='back');
-  $('mFlip').textContent=mSide==='front'?'뒷면 ↻':'앞면 ↺';
-  const v=$('mVid');
-  if(mCard.link){ v.href=mCard.link; v.style.display='inline-block'; }
-  else{ v.removeAttribute('href'); v.style.display='none'; }
+function paintUseChips(){
+  const list = cardsFor('all');
+  const counts = countsFor(list, 'all');
+  paintChips($('useChips'), state.use, counts);
 }
-function openModal(c){
-  mCard=c; mSide='front'; mZoom=1;
-  paintModal(); applyZoom();
-  $('modal').classList.add('open');
+function paintUseSituRow(){
+  $('useSituRow').innerHTML = SITU.map(([k,label])=>
+    `<button class="situ-pill${state.use.situ===k?' active':''}" type="button" data-usitukey="${k}">${esc(label)}</button>`
+  ).join('') + (state.use.situ ? '<button class="situ-pill" type="button" data-usitukey="">✕ 전체</button>' : '');
 }
-$('zIn').addEventListener('click',()=>{mZoom=Math.min(3.5,+(mZoom+.5).toFixed(1));applyZoom();});
-$('zOut').addEventListener('click',()=>{mZoom=Math.max(1,+(mZoom-.5).toFixed(1));applyZoom();});
-$('zReset').addEventListener('click',()=>{mZoom=1;applyZoom();});
-$('mFlip').addEventListener('click',()=>{mSide=mSide==='front'?'back':'front';paintModal();});
-$('mClose').addEventListener('click',()=>$('modal').classList.remove('open'));
-$('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').classList.remove('open');});
-
-/* Single tap = flip, Double tap = zoom, Two-finger pinch = smooth zoom */
-let tapTimer=null, lastTap=0, pinchStartDist=0, pinchStartZoom=1, didPinch=false;
-const mWrap=$('mWrap');
-function touchDist(t){
-  const dx=t[0].clientX-t[1].clientX, dy=t[0].clientY-t[1].clientY;
-  return Math.hypot(dx,dy);
+function paintUseGrid(){
+  const list = cardsFor('all').filter(c=>matchCard(c, state.use)).sort(byId);
+  $('useGrid').innerHTML = list.map(c=>flipTileHTML(c)).join('');
+  $('useGrid').dataset.bound = '1';
+  $('uAllCount').textContent = `· ${list.length}종 보기`;
+  $('useNote').innerHTML = list.length ? '' : '조건에 맞는 카드가 없어요. 상황이나 영역을 하나 풀어 보세요.';
 }
-mWrap.addEventListener('touchstart',e=>{
-  if(e.touches.length===2){
-    didPinch=true;
-    if(tapTimer){clearTimeout(tapTimer);tapTimer=null;}
-    pinchStartDist=touchDist(e.touches);
-    pinchStartZoom=mZoom;
-  }
-},{passive:true});
-mWrap.addEventListener('touchmove',e=>{
-  if(e.touches.length===2 && pinchStartDist>0){
-    e.preventDefault();
-    const scale=touchDist(e.touches)/pinchStartDist;
-    mZoom=Math.max(1,Math.min(3.5,+(pinchStartZoom*scale).toFixed(2)));
-    applyZoom();
-  }
-},{passive:false});
-mWrap.addEventListener('touchend',e=>{ if(e.touches.length<2){ pinchStartDist=0; } },{passive:true});
-
-$('mImg').addEventListener('click',()=>{
-  if(didPinch){ didPinch=false; return; }
-  const now=Date.now();
-  if(now-lastTap<280){
-    if(tapTimer){clearTimeout(tapTimer);tapTimer=null;}
-    mZoom=mZoom>1?1:2;
-    applyZoom();
-    lastTap=0;
-  } else {
-    lastTap=now;
-    tapTimer=setTimeout(()=>{
-      mSide=mSide==='front'?'back':'front';
-      paintModal();
-      tapTimer=null;
-    },280);
-  }
+function paintFavGrid(){
+  if(!unlocked) return;
+  const list = cardsFor('all').filter(c=>isFav(c.id)).sort(byId);
+  $('favGrid').innerHTML = list.map(c=>flipTileHTML(c)).join('');
+  $('favNote').textContent = list.length
+    ? `찜한 놀이 ${list.length}종이에요. 카드의 ★를 다시 누르면 빠져요.`
+    : '아직 찜한 놀이가 없어요. 카드의 ☆를 누르면 오늘 수업에 쓸 놀이를 모아 둘 수 있어요.';
+}
+function paintRecentGrid(){
+  if(!unlocked) return;
+  const ids = readRecent();
+  const list = ids.map(id=>cardsFor('all').find(c=>c.id===id)).filter(Boolean);
+  $('recentGrid').innerHTML = list.map(c=>flipTileHTML(c)).join('');
+  $('recentNote').textContent = list.length
+    ? `최근에 열어 본 놀이 ${list.length}종 (최대 12종)`
+    : '카드를 열어 보면 최근 본 놀이 12개까지 이어서 볼 수 있어요.';
+}
+['useGrid','favGrid','recentGrid'].forEach(id=>bindGrid($(id)));
+$('useChips').addEventListener('click', e=>{
+  const b = e.target.closest('.chip'); if(!b) return;
+  state.use.filter = b.dataset.f; paintUseChips(); paintUseGrid();
+});
+$('useSearch').addEventListener('input', e=>{ state.use.q = e.target.value; paintUseGrid(); });
+$('useSituRow').addEventListener('click', e=>{
+  const b = e.target.closest('[data-usitukey]'); if(!b) return;
+  state.use.situ = b.dataset.usitukey || null;
+  paintUseSituRow(); paintUseGrid();
+  $('uAll').scrollIntoView({behavior:'smooth', block:'start'});
 });
 
 /* ---------- 시작 ---------- */
-$('buyLink').href = SITE.purchaseUrl || SITE.fallbackUrl;
-$('buyLink').textContent = SITE.storeLabel;
-$('buyLink').target='_blank'; $('buyLink').rel='noopener';
-paintChips(); paintChrome(); paintLocked(); render();
+paintFreeGrid();
+paintPromoAll();
+paintSituGrid();
+paintVideo();
+paintStoryPhotos();
+current = cardsFor('free')[0];
+renderDraw(current, false, 'promo');
 
 function savedAccess(){
-  const raw=localStorage.getItem(STORE_KEY);
+  let raw = null;
+  try{ raw = localStorage.getItem(STORE_KEY); }catch(e){ return null; }
   if(!raw) return null;
   try{
-    const o=JSON.parse(raw);
+    const o = JSON.parse(raw);
     if(o && o.code) return {code:o.code, role:o.role||''};
   }catch(e){}
   return {code:raw, role:''};
 }
-
 (function boot(){
-  /* 전용 링크: ?key=코드 (또는 ?code=코드) → 입력 없이 자동 해제, 주소창에서는 코드를 지운다 */
-  const params=new URLSearchParams(location.search);
-  const rawLink=params.has('key') ? params.get('key') : params.get('code');
-  const linkCode=(rawLink||'').trim();
+  const params = new URLSearchParams(location.search);
+  const rawLink = params.has('key') ? params.get('key') : (params.has('code') ? params.get('code') : '');
+  const linkCode = (rawLink||'').trim();
   if(linkCode){
     params.delete('key'); params.delete('code');
-    const qs=params.toString();
+    const qs = params.toString();
     try{ history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash); }catch(e){}
   }
-  const saved=savedAccess();
-  const code=linkCode || (saved && saved.code);
+  const saved = savedAccess();
+  const code = linkCode || (saved && saved.code);
   if(!code) return;
   if(!(window.crypto && crypto.subtle)){
     setMsg('이 브라우저에서는 잠금 해제를 지원하지 않아요. 사파리·크롬 최신 버전으로 열어 주세요.');
     return;
   }
-  unlockWithCode(code,{silent:!linkCode}).then(ok=>{
+  unlockWithCode(code, {silent:!linkCode}).then(ok=>{
     if(ok) return;
     setMsg(linkCode
       ? '링크에 담긴 입장 코드가 맞지 않아요. 카드 상자의 코드를 직접 넣어 주세요.'
