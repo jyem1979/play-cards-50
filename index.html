@@ -276,13 +276,32 @@
   .count-badges .cb.free{background:var(--green-soft);border-color:#CFE4CB;color:#1F6B22}
   .count-badges .cb.locked{background:var(--sky-soft);border-color:#CFE9F5;color:var(--sky-deep)}
   .filter-bar{display:flex;flex-direction:column;gap:10px;margin-top:22px}
-  .searchbox{position:relative}
-  .searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted)}
-  .searchbox input{width:100%;padding:13px 14px 13px 40px;border-radius:var(--r-pill);border:1.5px solid var(--line);
-    background:#fff;color:var(--ink);font-size:14.5px;font-family:inherit;outline:none}
-  .searchbox input:focus{border-color:var(--sky)}
+  .searchbox{position:relative;cursor:text}
+  .searchbox > svg{position:absolute;z-index:2;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;
+    color:var(--muted);pointer-events:none}
+  /* 돋보기 아이콘이 탭을 먹지 않도록 입력칸을 위에 세운다 */
+  .searchbox input{position:relative;z-index:1;width:100%;padding:13px 44px 13px 40px;border-radius:var(--r-pill);
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);font-size:14.5px;font-family:inherit;
+    outline:none;cursor:text;pointer-events:auto;touch-action:manipulation}
+  .searchbox input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(46,155,206,.14)}
+  .searchbox input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+  .search-clear{position:absolute;z-index:3;right:7px;top:50%;transform:translateY(-50%);width:28px;height:28px;
+    border-radius:50%;background:#ECE6D9;color:#4D5560;font-size:14px;font-weight:800;line-height:1;display:none;place-items:center}
+  .searchbox.has-q .search-clear{display:grid}
+  /* 검색어를 넣으면 검색창 바로 아래에 결과 안내가 붙는다 */
+  .search-hint{display:none;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;
+    font-size:12.5px;font-weight:800;color:var(--sky-deep);line-height:1.4}
+  .search-hint.on{display:flex}
+  .search-hint .sh-tx{min-width:0}
+  .search-hint .sh-tx b{color:var(--ink)}
+  .search-hint .sh-go,.search-hint .sh-clear{flex:0 0 auto;border-radius:var(--r-pill);padding:6px 12px;
+    font-size:12px;font-weight:800;white-space:nowrap}
+  .search-hint .sh-go{background:var(--sky);color:#fff;border:1.5px solid var(--sky)}
+  .search-hint .sh-clear{background:#fff;color:var(--ink-2);border:1.5px solid var(--line)}
   .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:3px;scrollbar-width:none;min-width:0}
   .chips::-webkit-scrollbar{display:none}
+  /* 홍보 화면 검색 결과로 내려갈 때도 헤더에 가리지 않게 */
+  #allGrid{scroll-margin-top:calc(var(--head-h,0px) + 12px)}
   .chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--ink);
     padding:8px 12px;border-radius:var(--r-pill);font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer}
   .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -455,7 +474,9 @@
   #useView{display:none}
   body.using #promoView{display:none}
   body.using #useView{display:block;background:var(--ivory)}
-  .use-bar{position:sticky;top:60px;z-index:30;background:rgba(237,248,253,.96);
+  /* 헤더 높이는 JS 가 --head-h 로 넣는다(헤더가 실제로 붙는 브라우저에서만).
+     검색창은 위치와 상관없이 '헤더 아래'에 서고, 헤더 뒤로 들어가지 않는다. */
+  .use-bar{position:static;background:rgba(237,248,253,.96);
     backdrop-filter:blur(8px);border-bottom:1px solid #D5EBF6}
   .use-bar-in{max-width:var(--maxw);margin:0 auto;padding:8px 20px;display:flex;align-items:center;
     gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:800;color:var(--sky-deep)}
@@ -466,10 +487,11 @@
   .use-head{padding:16px 0 4px}
   .use-head h1{font-size:clamp(21px,5.4vw,27px)}
   .use-head p{margin-top:6px;font-size:13px;color:var(--muted);font-weight:600}
-  .use-tools{position:sticky;top:calc(60px + 40px);z-index:25;background:var(--ivory);
-    padding:10px 0 10px;border-bottom:1px solid var(--line-soft)}
-  /* 상단 메뉴에서 이동했을 때 제목이 화면 맨 위에 붙도록 */
-  .use-block{padding:26px 0 6px;scroll-margin-top:12px}
+  .use-tools{position:sticky;top:var(--head-h,0px);z-index:35;background:var(--ivory);
+    margin:0 -20px;padding:10px 20px;border-bottom:1px solid var(--line-soft);
+    scroll-margin-top:calc(var(--head-h,0px) + 2px)}
+  /* 상단 메뉴에서 이동했을 때 제목·검색창이 헤더에 가려지지 않게 */
+  .use-block{padding:26px 0 6px;scroll-margin-top:calc(var(--head-h,0px) + var(--tool-h,70px) + 10px)}
   .use-block h2{font-size:clamp(18px,4.6vw,22px)}
   .use-draw{border:1px solid #E6F2F8;border-radius:var(--r-lg);background:#fff;box-shadow:var(--shadow);
     padding:18px 16px;margin-top:14px}
@@ -692,9 +714,15 @@
         <p class="count-badges"><span class="cb">전체 51종</span><span class="cb free">무료 체험 6종</span><span class="cb locked">구매자 전용 45종</span></p>
       </div>
       <div class="filter-bar">
-        <div class="searchbox">
+        <div class="searchbox" id="allSearchBox">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
-          <input id="allSearch" type="search" placeholder="놀이 이름·영역·인원·장소로 찾기" aria-label="놀이 찾기">
+          <input id="allSearch" type="search" placeholder="놀이 이름·영역·인원·장소로 찾기" aria-label="놀이 찾기" autocomplete="off" enterkeyhint="search">
+          <button class="search-clear" id="allSearchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="search-hint" id="allSearchHint">
+          <span class="sh-tx" id="allSearchHintTx"></span>
+          <button class="sh-go" id="allSearchGo" type="button" data-search-go>아래 목록 보기 ↓</button>
+          <button class="sh-clear" type="button" data-search-clear>지우기</button>
         </div>
         <div class="chips" id="allChips"></div>
       </div>
@@ -854,9 +882,15 @@
     </div>
 
     <div class="use-tools">
-      <div class="searchbox">
+      <div class="searchbox" id="useSearchBox">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
-        <input id="useSearch" type="search" placeholder="놀이 이름·영역·준비물·인원으로 찾기" aria-label="놀이 검색">
+        <input id="useSearch" type="search" placeholder="놀이 이름·영역·준비물·인원으로 찾기" aria-label="놀이 검색" autocomplete="off" enterkeyhint="search">
+        <button class="search-clear" id="useSearchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+      </div>
+      <div class="search-hint" id="useSearchHint">
+        <span class="sh-tx" id="useSearchHintTx"></span>
+        <button class="sh-go" id="useSearchGo" type="button" data-search-go>아래 목록 보기 ↓</button>
+        <button class="sh-clear" type="button" data-search-clear>지우기</button>
       </div>
     </div>
 
@@ -1177,7 +1211,7 @@ function matchCard(c, st){
   if(st.situ){ if(!(c.situations||[]).includes(st.situ)) return false; }
   const q = st.q.trim().toLowerCase();
   if(q){
-    const hay = [c.title,c.domain,c.people||'',c.place||'',c.curiosity||''].join(' ').toLowerCase();
+    const hay = [c.title,c.domain,c.people||'',c.place||'',c.curiosity||'',c.items||''].join(' ').toLowerCase();
     if(!hay.includes(q)) return false;
   }
   return true;
@@ -1399,7 +1433,7 @@ $('allChips').addEventListener('click', e=>{
   const b = e.target.closest('.chip'); if(!b) return;
   state.promo.filter = b.dataset.f; paintPromoAll();
 });
-$('allSearch').addEventListener('input', e=>{ state.promo.q = e.target.value; paintPromoAll(); });
+/* 검색어 입력은 아래 검색 결과 안내(_bindSearchUI)에서 한 번에 처리한다 */
 $('situGrid').addEventListener('click', e=>{
   const b = e.target.closest('[data-situkey]'); if(!b) return;
   state.promo.situ = b.dataset.situkey;
@@ -1517,6 +1551,8 @@ function showUseView(){
   $('roleText').textContent = role || '전체 열람 중';
   $('cntText').textContent = '· ' + TOTAL + '종';
   paintUse();
+  syncHeadVars();
+  paintSearchUI('use');
   if(location.hash !== '#use'){ try{ history.replaceState(null,'','#use'); }catch(e){} }
   window.scrollTo({top:0, behavior:'auto'});
 }
@@ -1552,8 +1588,11 @@ function navGo(k){
   markNav(k);
   const go = el => { if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
   if(k==='search'){
+    /* 탭하자마자 검색창에 커서를 넣고(모바일은 키보드까지), 헤더에 가리지 않게 내려 준다 */
+    const s = $('useSearch');
+    if(s){ try{ s.focus({preventScroll:true}); }catch(e){ s.focus(); } }
+    syncHeadVars();
     go(document.querySelector('.use-tools'));
-    setTimeout(()=>{ const s=$('useSearch'); if(s){ try{ s.focus({preventScroll:true}); }catch(e){ s.focus(); } } }, 280);
     return;
   }
   if(k==='draw'){ drawUse(); go($('uDraw')); return; }
@@ -1606,6 +1645,116 @@ function paintUseGrid(){
   $('uAllCount').textContent = `· ${list.length}종 보기`;
   $('useNote').innerHTML = list.length ? '' : '조건에 맞는 카드가 없어요. 상황이나 영역을 하나 풀어 보세요.';
 }
+
+/* ---------- 검색 결과 안내 줄 · 헤더 높이 ---------- */
+/* 헤더가 실제로 붙는 브라우저에서만 --head-h 를 넣는다.
+   (html,body 의 overflow-x:hidden 때문에 sticky 가 죽는 브라우저에서는 0 → 검색창이 화면 맨 위에 붙는다.) */
+function syncHeadVars(){
+  const head = document.querySelector('.site-head');
+  const tools = document.querySelector('.use-tools');
+  const root = document.documentElement;
+  const using = document.body.classList.contains('using');
+  let headH = 0, toolH = 0;
+  if(head){
+    const y = window.scrollY;
+    let stuck = false;
+    try{
+      window.scrollTo(0, Math.max(0, Math.round(y) + 4));
+      stuck = Math.abs(head.getBoundingClientRect().top) <= 1.5;
+    }catch(e){ stuck = false; }
+    window.scrollTo(0, y);
+    if(stuck){
+      headH = head.offsetHeight;
+      toolH = (using && tools) ? tools.offsetHeight : 0;
+    }
+  }
+  /* 헤더가 붙지 않는 브라우저(overflow-x:hidden 으로 sticky 가 죽는 경우)에서는 0 →
+     검색창은 일반 흐름 그대로이고, 이동할 때 위쪽 여백도 생기지 않는다. */
+  root.style.setProperty('--head-h', Math.max(0, Math.round(headH)) + 'px');
+  root.style.setProperty('--tool-h', Math.max(0, Math.round(toolH)) + 'px');
+}
+function syncToolH(){
+  const tools = document.querySelector('.use-tools');
+  const root = document.documentElement;
+  const using = document.body.classList.contains('using');
+  const headH = parseInt(root.style.getPropertyValue('--head-h') || '0', 10) || 0;
+  root.style.setProperty('--tool-h', (using && headH > 0 && tools ? tools.offsetHeight : 0) + 'px');
+}
+function searchUI(k){
+  return k==='promo'
+    ? {box:$('allSearchBox'), input:$('allSearch'), clear:$('allSearchClear'), hint:$('allSearchHint'),
+       tx:$('allSearchHintTx'), go:$('allSearchGo'), grid:'allGrid'}
+    : {box:$('useSearchBox'), input:$('useSearch'), clear:$('useSearchClear'), hint:$('useSearchHint'),
+       tx:$('useSearchHintTx'), go:$('useSearchGo'), grid:'useGrid'};
+}
+function paintSearchUI(k){
+  const u = searchUI(k);
+  if(!u || !u.input) return;
+  const q = u.input.value.trim();
+  if(u.box) u.box.classList.toggle('has-q', !!q);
+  if(u.clear) u.clear.hidden = !q;
+  if(!q){
+    if(u.hint) u.hint.classList.remove('on');
+    if(u.tx) u.tx.textContent = '';
+    syncToolH();
+    return;
+  }
+  const grid = document.getElementById(u.grid);
+  const n = grid ? grid.children.length : 0;
+  if(u.hint) u.hint.classList.add('on');
+  if(u.tx) u.tx.innerHTML = n
+    ? '‘<b>' + esc(q) + '</b>’ 검색 결과 <b>' + n + '종</b>'
+    : '‘<b>' + esc(q) + '</b>’ 검색 결과가 없어요 · 다른 말로 찾아보세요';
+  if(u.go) u.go.hidden = !n;
+  syncToolH();
+}
+function clearSearch(k){
+  const u = searchUI(k);
+  if(!u || !u.input) return;
+  u.input.value = '';
+  if(k==='promo'){ state.promo.q = ''; paintPromoAll(); }
+  else { state.use.q = ''; paintUseGrid(); }
+  paintSearchUI(k);
+  try{ u.input.focus({preventScroll:true}); }catch(e){}
+}
+function goSearchResults(k){
+  const u = searchUI(k);
+  if(!u) return;
+  const grid = document.getElementById(u.grid);
+  if(!grid) return;
+  const anchor = k==='promo' ? grid : (document.getElementById('uAll') || grid);
+  anchor.scrollIntoView({behavior:'smooth', block:'start'});
+}
+['use','promo'].forEach(k=>{
+  const u = searchUI(k);
+  if(!u || !u.input) return;
+  u.input.addEventListener('input', ()=>{
+    if(k==='promo'){ state.promo.q = u.input.value; paintPromoAll(); }
+    else { state.use.q = u.input.value; paintUseGrid(); }
+    paintSearchUI(k);
+  });
+  u.input.addEventListener('keydown', e=>{
+    if(e.key==='Enter'){ e.preventDefault(); paintSearchUI(k); goSearchResults(k); }
+    else if(e.key==='Escape'){ e.preventDefault(); clearSearch(k); }
+  });
+  if(u.box) u.box.addEventListener('click', e=>{
+    if(e.target.closest('button')) return;
+    try{ u.input.focus(); }catch(err){}
+  });
+  if(u.clear) u.clear.addEventListener('click', e=>{ e.preventDefault(); clearSearch(k); });
+  if(u.hint) u.hint.addEventListener('click', e=>{
+    const b = e.target.closest('[data-search-go],[data-search-clear]');
+    if(!b) return;
+    e.preventDefault();
+    if(b.hasAttribute('data-search-clear')) clearSearch(k); else goSearchResults(k);
+  });
+});
+window.addEventListener('resize', ()=>{ syncHeadVars(); });
+window.addEventListener('orientationchange', ()=>{ setTimeout(syncHeadVars, 180); });
+if(window.ResizeObserver){
+  const tools = document.querySelector('.use-tools');
+  if(tools) new ResizeObserver(()=>syncToolH()).observe(tools);
+}
 function paintFavGrid(){
   if(!unlocked) return;
   const list = cardsFor('all').filter(c=>isFav(c.id)).sort(byId);
@@ -1628,7 +1777,7 @@ $('useChips').addEventListener('click', e=>{
   const b = e.target.closest('.chip'); if(!b) return;
   state.use.filter = b.dataset.f; paintUseChips(); paintUseGrid();
 });
-$('useSearch').addEventListener('input', e=>{ state.use.q = e.target.value; paintUseGrid(); });
+/* 검색어 입력은 위 검색 결과 안내에서 한 번에 처리한다 (중복 바인딩 금지) */
 $('useSituRow').addEventListener('click', e=>{
   const b = e.target.closest('[data-usitukey]'); if(!b) return;
   state.use.situ = b.dataset.usitukey || null;
@@ -1642,6 +1791,8 @@ paintPromoAll();
 paintSituGrid();
 paintVideo();
 paintStoryPhotos();
+syncHeadVars();
+paintSearchUI('promo');
 current = cardsFor('free')[0];
 renderDraw(current, false, 'promo');
 
