@@ -60,6 +60,7 @@
   .brand-text small{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  .nav-promo{display:flex;align-items:center;gap:8px}
   .link-quiet{display:none;font-size:14px;font-weight:700;color:var(--ink-2);padding:8px 10px;border-radius:var(--r-pill)}
   .link-quiet:hover{background:var(--sky-soft)}
   .btn-buyer{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:var(--r-pill);
@@ -68,6 +69,36 @@
   .btn-buyer:hover{background:var(--sky);color:#fff}
   .btn-buyer svg{width:15px;height:15px}
   @media(min-width:720px){.link-quiet{display:inline-block}}
+
+  /* ---------- 인증 후 상단 메뉴 (이용자 중심 5개) ---------- */
+  .user-nav{display:none}
+  .user-nav .unav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    min-height:44px;padding:5px 2px;border-radius:12px;border:1.5px solid var(--line);background:#fff;
+    color:var(--ink-2);font-size:11px;font-weight:800;line-height:1.25;letter-spacing:-.03em;
+    word-break:keep-all;text-align:center;transition:background .16s,border-color .16s,color .16s}
+  .user-nav .unav svg{width:16px;height:16px;color:var(--sky-deep);flex:0 0 auto}
+  .user-nav .unav:hover{border-color:#BFE3F2;background:var(--sky-soft)}
+  .user-nav .unav.active{border-color:var(--sky);background:var(--sky-soft);color:var(--sky-deep)}
+  .head-relock{display:none;align-items:center;gap:5px;padding:8px 13px;border-radius:var(--r-pill);
+    background:#fff;border:1.5px solid #A9D8EC;color:var(--sky-deep);font-size:12.5px;font-weight:800;white-space:nowrap}
+  .head-relock:hover{background:var(--sky-soft)}
+  .head-relock svg{width:14px;height:14px}
+  /* 인증 후에는 홍보 메뉴(무료 놀이 체험·구매자 입장) 대신 이 5개가 상단에 선다 */
+  body.using .head-in{flex-wrap:wrap;row-gap:6px;padding-bottom:9px}
+  body.using .nav-promo{display:none}
+  body.using #enterBtn{display:none}
+  body.using .head-actions{margin-left:auto}
+  body.using .head-relock{display:inline-flex}
+  body.using .user-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;width:100%;order:3}
+  @media(min-width:720px){
+    body.using .head-in{flex-wrap:nowrap;row-gap:0;padding-bottom:10px}
+    body.using .user-nav{display:flex;width:auto;order:2;margin-left:auto;gap:4px}
+    body.using .head-actions{order:3;margin-left:0}
+    body.using .unav{flex-direction:row;min-height:38px;padding:7px 11px;font-size:12.5px;
+      border-color:transparent;background:transparent}
+    body.using .unav:hover{background:var(--sky-soft)}
+    body.using .unav.active{border-color:transparent;background:var(--sky-soft)}
+  }
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
     min-height:54px;padding:0 22px;border-radius:var(--r-pill);
@@ -191,8 +222,8 @@
   .situ[data-tone="teal"]{border-color:#CFE4E5} .situ[data-tone="teal"] .ic{background:var(--teal-soft);color:var(--teal)}
   .situ.active{border-color:var(--sky);background:var(--sky-soft)}
   .situ-tip{margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted)}
-  @media(min-width:640px){.situ-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
-  @media(min-width:1000px){.situ-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  /* 상황 버튼 9개 — 3×3 으로 떨어지게 한다 */
+  @media(min-width:640px){.situ-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
 
   .situ-result{margin-top:26px;border-top:1px dashed var(--line);padding-top:22px}
   .situ-result[hidden]{display:none}
@@ -202,7 +233,7 @@
     border:1px solid #CFE9F5;border-radius:var(--r-pill);padding:5px 11px}
   .sr-close{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--muted);
     border:1px solid var(--line);border-radius:var(--r-pill);padding:6px 12px;background:#fff}
-  /* 상황별 목록 바로 위 안내 한 줄 (지금은 '비 오는 날 교실놀이'에만 나온다) */
+  /* 상황별 목록 바로 위 안내 한 줄 ('비 오는 날 교실놀이'·'넓은 실내에서'에 나온다) */
   .sr-guide{display:flex;align-items:flex-start;gap:9px;margin:0 0 16px;padding:12px 15px;
     background:#FFF7E6;border:1px solid #F6E3BC;border-radius:var(--r-md);
     font-size:13px;font-weight:700;line-height:1.6;color:#7A5310;word-break:keep-all}
@@ -371,7 +402,6 @@
     font-size:12.5px;color:#6C6255}
   .foot-in a{font-weight:800;color:var(--ink-2);border-bottom:1px solid #CFC4B1;padding-bottom:1px}
   .foot-links{display:flex;gap:14px;flex-wrap:wrap}
-  .mock-note{margin-top:12px;font-size:11.5px;color:#8B8172}
 
   /* ---------- 모달 ---------- */
   .modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
@@ -438,10 +468,8 @@
   .use-head p{margin-top:6px;font-size:13px;color:var(--muted);font-weight:600}
   .use-tools{position:sticky;top:calc(60px + 40px);z-index:25;background:var(--ivory);
     padding:10px 0 10px;border-bottom:1px solid var(--line-soft)}
-  .use-sections{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
-  .use-sections a{font-size:12px;font-weight:800;color:var(--ink-2);background:#fff;border:1px solid var(--line);
-    border-radius:var(--r-pill);padding:6px 12px}
-  .use-block{padding:26px 0 6px}
+  /* 상단 메뉴에서 이동했을 때 제목이 화면 맨 위에 붙도록 */
+  .use-block{padding:26px 0 6px;scroll-margin-top:12px}
   .use-block h2{font-size:clamp(18px,4.6vw,22px)}
   .use-draw{border:1px solid #E6F2F8;border-radius:var(--r-lg);background:#fff;box-shadow:var(--shadow);
     padding:18px 16px;margin-top:14px}
@@ -449,8 +477,7 @@
   @media(min-width:760px){.use-draw .dc-grid{grid-template-columns:260px 1fr}}
   .use-draw .dc-media{padding:12px}
   .draw-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
-  .situ-row{display:flex;gap:7px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
-  .situ-row::-webkit-scrollbar{display:none}
+  .situ-row{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 6px}
   .situ-pill{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:var(--r-pill);
     padding:8px 13px;font-size:12.5px;font-weight:800;color:var(--ink-2);white-space:nowrap}
   .situ-pill.active{background:var(--sky);border-color:var(--sky);color:#fff}
@@ -502,12 +529,40 @@
       </span>
     </a>
     <nav class="head-actions" aria-label="주요 메뉴">
-      <a class="link-quiet" href="#draw">무료 놀이 체험</a>
-      <a class="link-quiet" href="#all">51종 보기</a>
-      <a class="link-quiet" href="#product">실물 카드</a>
+      <span class="nav-promo">
+        <a class="link-quiet" href="#draw">무료 놀이 체험</a>
+        <a class="link-quiet" href="#all">51종 보기</a>
+        <a class="link-quiet" href="#product">실물 카드</a>
+      </span>
       <button class="btn-buyer" id="enterBtn" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.4"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg>
         구매자 입장
+      </button>
+      <button class="head-relock" id="relockBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2.4"/><path d="M8 10V7.6a4 4 0 0 1 8 0V10"/></svg>
+        잠그기
+      </button>
+    </nav>
+    <nav class="user-nav" id="userNav" aria-label="이용자 메뉴">
+      <button class="unav" type="button" data-nav="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <span>놀이 검색</span>
+      </button>
+      <button class="unav" type="button" data-nav="situ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="3.6" width="7" height="7" rx="1.7"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.7"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.7"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.7"/></svg>
+        <span>상황별 추천</span>
+      </button>
+      <button class="unav" type="button" data-nav="draw">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4"/><circle cx="8.4" cy="8.4" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.6" cy="15.6" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+        <span>놀이 뽑기</span>
+      </button>
+      <button class="unav" type="button" data-nav="fav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.9l5.4-.8z"/></svg>
+        <span>찜한 놀이</span>
+      </button>
+      <button class="unav" type="button" data-nav="recent">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.2"/><path d="M12 8v4.2l3 1.8"/></svg>
+        <span>최근 본 놀이</span>
       </button>
     </nav>
   </div>
@@ -707,7 +762,7 @@
             <figcaption>상자 앞면</figcaption>
           </figure>
           <figure>
-            <img src="img/box-back.jpg" alt="상자 뒷면 — 함께 놀며 만들어 온 시간, 기획·콘텐츠 개발 박은미(동글샘), 놀이 시연·영상 제작 엄마샘 아뜰리에 품앗이, 제작 지원 그룬" width="1110" height="1465" loading="lazy">
+            <img src="img/box-back.jpg" alt="상자 뒷면 — 함께 놀며 만들어 온 시간, 만든 사람들 안내" width="1110" height="1465" loading="lazy">
             <figcaption>상자 뒷면</figcaption>
           </figure>
         </div>
@@ -774,7 +829,6 @@
         </div>
       </div>
       <div class="maker-links">
-        <a href="https://jyem1979.github.io/donggeul-brand/" target="_blank" rel="noopener">동글샘 소개 보기</a>
         <a href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">인스타그램 @1979eunmi_edu</a>
       </div>
     </div>
@@ -791,22 +845,18 @@
       <span id="roleText">구매자 전체 열람 중</span>
       <span id="cntText">· 51종</span>
       <a class="tosee" href="#promo" id="toPromo">소개 보기</a>
-      <button class="relock" id="relockBtn" type="button">잠그기</button>
     </div>
   </div>
   <div class="wrap">
     <div class="use-head">
       <h1>놀이 찾기</h1>
-      <p>검색 · 상황별 · 뽑기 · 전체 · 찜한 놀이 · 최근 본 놀이를 바로 쓸 수 있어요.</p>
+      <p>위 메뉴에서 검색 · 상황별 추천 · 놀이 뽑기 · 찜한 놀이 · 최근 본 놀이로 바로 찾아보세요.</p>
     </div>
 
     <div class="use-tools">
       <div class="searchbox">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
         <input id="useSearch" type="search" placeholder="놀이 이름·영역·준비물·인원으로 찾기" aria-label="놀이 검색">
-      </div>
-      <div class="use-sections">
-        <a href="#uSitu">상황별</a><a href="#uDraw">오늘의 뽑기</a><a href="#uAll">전체 51종</a><a href="#uFav">찜한 놀이</a><a href="#uRecent">최근 본 놀이</a>
       </div>
     </div>
 
@@ -866,12 +916,9 @@
     <div class="foot-in">
       <span>오늘 뭐 하고 놀까? · 엄마샘 놀이카드 51</span>
       <span class="foot-links">
-        <a href="https://jyem1979.github.io/donggeul-brand/" target="_blank" rel="noopener">동글샘 소개</a>
         <a href="https://www.instagram.com/1979eunmi_edu/" target="_blank" rel="noopener">구매·기관 문의</a>
       </span>
     </div>
-    <!-- 미리보기 표시: 운영 사이트에 배포할 때 이 줄과 아래 mock-note 를 삭제합니다 -->
-    <p class="mock-note">기획·콘텐츠 개발 박은미(동글샘) · 놀이 시연·영상 제작 엄마샘 아뜰리에 품앗이 · 제작 지원 그룬</p>
   </div>
 </footer>
 
@@ -934,8 +981,8 @@
      마스터 키는 입장 코드마다 PBKDF2 로 감싸 wraps[] 에 들어 있음(기존 구조 그대로)
    · 기존 저장 키 유지: playcard_access_v2, playcard50_fav_{id} / 새 키: playcard_recent_v1
    ============================================================ */
-const PUBLIC = [{"id": "1", "title": "2인 1조 길 찾기", "domain": "신뢰 · 협동", "color": "blue", "hex": "#2E9BCE", "people": "2명", "time": "10~15분", "place": "실내·실외", "curiosity": "눈을 가린 친구의 손을 잡지 않고, 말로만 장애물을 피해 갈 수 있을까?", "situations": ["rain", "move", "coop"], "preview": "preview/1.jpg"}, {"id": "2", "title": "발 맞추어 같이 가자", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "4~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "발이 묶인 두 사람, \"하나, 둘!\" 소리에 맞춰 도착선까지 간다!", "situations": ["move", "coop"], "preview": "preview/2.jpg"}, {"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "preview": "preview/3.jpg"}, {"id": "4", "title": "거꾸로 게임 (아하 게임)", "domain": "소통", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "지목당하면 단어가 거꾸로 흐른다. '아하'가 '하아'로 들리는 순간!", "situations": ["rain", "short", "noitem", "focus"], "preview": "preview/4.jpg"}, {"id": "5", "title": "종이컵 옮기기 놀이", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "끈 네 가닥을 나눠 잡고 당기면, 종이컵이 둥둥 떠오른다!", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/5.jpg"}, {"id": "6", "title": "고양이와 쥐", "domain": "전략 · 순발력", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "고양이가 들어오려 할 때 손을 내리면, 쥐는 어디로 피할까?", "situations": ["rain", "noitem", "move"], "preview": "preview/6.jpg"}, {"id": "7", "title": "탐정놀이", "domain": "소통 · 순발력", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "안대를 풀었을 때, 표정만 보고 물건 주인을 찾아낼 수 있다니!", "situations": ["rain", "friend"], "preview": "preview/7.jpg"}, {"id": "8", "title": "그림 보고 속담 맞히기", "domain": "협동 · 표현", "color": "blue", "hex": "#2E9BCE", "people": "4~6명", "time": "10~15분", "place": "실내", "curiosity": "그림이 뒤로 넘어갈수록 속담은 엉망진창! 마지막 친구의 표정이 백미!", "situations": ["rain", "focus", "sit"], "preview": "preview/8.jpg"}, {"id": "9", "title": "친구 목소리 찾기", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "5~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "\"○○야, 사랑해!\" 눈을 감고도 그 목소리 주인을 찾을 수 있을까?", "situations": ["rain", "friend", "focus"], "preview": "preview/9.jpg"}, {"id": "10", "title": "네 글자 이어말하기", "domain": "표현 · 집중", "color": "orange", "hex": "#E86C28", "people": "5명", "time": "5~10분", "place": "실내", "curiosity": "'할아' 하면 '버지'가 튀어나와야 한다니, 입이 먼저 놀랄지도!", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/10.jpg"}, {"id": "11", "title": "대왕 문어 놀이", "domain": "민첩성 · 협동", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "바닷길이 열리면 문어의 손이 늘어납니다. 잡히면 함께 문어가 된다!", "situations": ["move", "coop"], "preview": "preview/11.jpg"}, {"id": "12", "title": "도토리, 솔방울 찾기", "domain": "기억력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~12명", "time": "10~15분", "place": "실내", "curiosity": "컵이 요리조리 섞여도 도토리와 솔방울 자리, 기억하는 팀은 누구?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/12.jpg"}, {"id": "13", "title": "돈까스", "domain": "민첩성 · 순발력", "color": "green", "hex": "#319634", "people": "4~8명", "time": "5~10분", "place": "실내·실외", "curiosity": "'돈!' '까스!' 두 글자에 발이 먼저 튀어나가는 순간이 온다!", "situations": ["rain", "short", "move"], "preview": "preview/13.jpg"}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "preview": "preview/14.jpg"}, {"id": "15", "title": "몸으로 노래해요", "domain": "표현 · 신체", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내", "curiosity": "몸의 각 부위에 게임 이름을 붙여 두고, 노래에 맞춰 터치! 다 기억할까?", "situations": ["rain", "short", "noitem"], "preview": "preview/15.jpg"}, {"id": "16", "title": "몸으로 말해요", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "4~20명", "time": "10~20분", "place": "실내", "curiosity": "말 대신 몸짓! \"이게 뭐지?\" 하는 표정이 답을 알려 줄지도.", "situations": ["rain"], "preview": "preview/16.jpg"}, {"id": "17", "title": "박수 릴레이", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~20명", "time": "5~10분", "place": "실내", "curiosity": "박수 한 번이 옆으로 옆으로! 마지막 친구까지 닿는 순간, 소름 돋는다!", "situations": ["rain", "short", "focus", "coop", "sit"], "preview": "preview/17.jpg"}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["rain", "short", "noitem", "friend", "move"], "preview": "preview/18.jpg"}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["rain", "short", "move"], "preview": "preview/19.jpg"}, {"id": "20", "title": "사랑합니다! 왜요", "domain": "관계 · 배려", "color": "pink", "hex": "#E7287C", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "\"사랑합니다!\" \"왜요?\" 다음 말에 모두가 자리를 뜬다면?", "situations": ["rain", "short", "friend"], "preview": "preview/20.jpg"}, {"id": "21", "title": "사랑해 게임", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "'사랑해'가 옆으로 흐르다 '훔!' 하는 순간, 방향이 뒤집힌다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/21.jpg"}, {"id": "22", "title": "손매듭 풀기", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "10~15분", "place": "실내·실외", "curiosity": "손을 놓지 않고 뒤엉킨 팔을 풀다 보면, 어느새 다시 원!", "situations": ["rain", "noitem", "coop"], "preview": "preview/22.jpg"}, {"id": "23", "title": "손놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "2명 이상", "time": "5~10분", "place": "실내", "curiosity": "개발바닥, 소발바닥… 손등과 손바닥을 바꿔 부르다 보면 혀가 꼬인다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/23.jpg"}, {"id": "24", "title": "손뼉치기 챌린지", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "5~30명", "time": "10~15분", "place": "실내·실외", "curiosity": "손뼉이 파도처럼 이어질 때, 우리 반 최고 기록은 몇 초?", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/24.jpg"}, {"id": "25", "title": "솨솨솨", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'솨!' 하고 지목하는 순간, 나와 양옆 친구가 동시에 튀어나온다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/25.jpg"}, {"id": "26", "title": "숫자 스피드 터치", "domain": "민첩성 · 집중력", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "1부터 10까지, 손뼉 마주치고 돌아오는 가장 빠른 길은 어디?", "situations": ["rain", "short", "move", "focus", "coop"], "preview": "preview/26.jpg"}, {"id": "27", "title": "숫자 찾기", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "주사위를 굴렸을 뿐인데 내 색 동그라미가 가장 많아지려면?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/27.jpg"}, {"id": "28", "title": "쌀보리", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2명", "time": "5~10분", "place": "실내·실외", "curiosity": "'쌀'일 때 잡히면 끝, '보리'는 괜찮아요. 손을 빼는 타이밍이 관건!", "situations": ["rain", "short", "noitem", "sit"], "preview": "preview/28.jpg"}, {"id": "29", "title": "아~~ 쇼크!", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'쇼크!'를 받은 순간 양옆 친구까지 '아!' 하고 외친다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/29.jpg"}, {"id": "30", "title": "안녕! 반가워 릴레이", "domain": "소통 · 관계", "color": "orange", "hex": "#E86C28", "people": "6~12명", "time": "5~10분", "place": "실내", "curiosity": "이름을 부르며 인형을 던지고 '고마워'로 답해 보세요. 순서, 기억하시겠어요?", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/30.jpg"}, {"id": "31", "title": "애플바나나망고", "domain": "신체 · 건강", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "'애플'은 앞, '망고'는 반 바퀴! 몸이 먼저 헷갈리는 사람은 누구?", "situations": ["rain", "short", "noitem", "move"], "preview": "preview/31.jpg"}, {"id": "32", "title": "여우야 여우야 뭐하니?", "domain": "전래 · 순발력", "color": "teal", "hex": "#015A63", "people": "4~12명", "time": "5~10분", "place": "실외", "curiosity": "'죽었다!' 하면 멈추고 '살았다!' 하면 달려야 하는데, 여우가 더 빠르다면?", "situations": ["move"], "preview": "preview/32.jpg"}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/33.jpg"}, {"id": "34", "title": "원대형놀이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "손을 잡은 채 '앞으로, 뒤로, 왼쪽!' 모두 함께 움직인다!", "situations": ["rain", "short", "noitem", "coop"], "preview": "preview/34.jpg"}, {"id": "35", "title": "제로게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "0부터 외치는 순간 모두 엄지를 올리거나 내린다. 합이 딱 맞아떨어질까?", "situations": ["rain", "short", "noitem", "focus", "sit"], "preview": "preview/35.jpg"}, {"id": "36", "title": "종이 옮기기", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "2~10명", "time": "10~15분", "place": "실내", "curiosity": "숨을 살짝 들이마셔 종이를 빨대 끝에 붙였다. 힘을 풀면 떨어진다!", "situations": ["rain", "focus", "sit"], "preview": "preview/36.jpg"}, {"id": "37", "title": "종이컵 피라미드 쌓기", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "모둠당 4~6명", "time": "10~15분", "place": "실내", "curiosity": "끈을 하나씩 잡고 힘을 맞춰 보세요. 컵이 층층이 쌓이면 소름!", "situations": ["rain", "focus", "coop"], "preview": "preview/37.jpg"}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["rain", "short", "focus"], "preview": "preview/38.jpg"}, {"id": "39", "title": "공주 시리즈", "domain": "집중 신호", "color": "pink", "hex": "#E7287C", "people": "", "time": "", "place": "", "curiosity": "'하나 둘 셋, 잠자는 공주!' 하면 교실이 조용해진다는데, 정말?", "situations": ["rain", "noitem", "focus"], "preview": "preview/39.jpg"}, {"id": "40", "title": "천재게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "손은 5, 입은 3! 앞사람 숫자를 기억하며 이어 간다?", "situations": ["rain", "short", "noitem", "focus"], "preview": "preview/40.jpg"}, {"id": "41", "title": "친구 데려오기", "domain": "협동 · 순발력", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "노래가 끝날 때 빈자리 옆에 앉아 있다면, 친구를 데려올 수 있다!", "situations": ["rain", "short", "friend", "move"], "preview": "preview/41.jpg"}, {"id": "42", "title": "이가 보이지 않게 말해요", "domain": "협동 · 집중", "color": "orange", "hex": "#E86C28", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "이가 보이지 않게 말해야 하는데, 과일 이름이 자꾸 떠오른다면?", "situations": ["rain", "short", "noitem", "focus", "sit"], "preview": "preview/42.jpg"}, {"id": "43", "title": "컵을 지켜라", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "입바람만으로 상대의 종이컵을 떨어뜨린다면, 나는 균형의 달인?", "situations": ["rain", "short", "focus"], "preview": "preview/43.jpg"}, {"id": "44", "title": "컵카피놀이", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "예시 모양을 딱 15초만 보여 준다면, 우리 팀은 그대로 만들 수 있을까?", "situations": ["rain", "focus", "coop"], "preview": "preview/44.jpg"}, {"id": "45", "title": "탁구공 늘려 튀기기", "domain": "집중 · 협동", "color": "yellow", "hex": "#E8A003", "people": "3~8명", "time": "10~15분", "place": "실내", "curiosity": "한 번, 두 번, 세 번… 늘어나는 횟수만큼 공을 튀길 수 있다?", "situations": ["rain", "focus"], "preview": "preview/45.jpg"}, {"id": "46", "title": "파라슈트 놀이 3종", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "파라슈트가 파도처럼 출렁이면, 공 하나가 우리 손끝에서 춤을 춘다!", "situations": ["move", "coop"], "preview": "preview/46.jpg"}, {"id": "47", "title": "팔 모아 공 넘기기", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "10명", "time": "5~10분", "place": "실내", "curiosity": "머리 뒤로 공을 넘겨 맨 뒤 친구까지, 떨어뜨리지 않고 전달한다!", "situations": ["rain", "short", "coop", "sit"], "preview": "preview/47.jpg"}, {"id": "48", "title": "폭탄놀이", "domain": "자신감 · 순발력", "color": "purple", "hex": "#8167AE", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "'한 번 쉬는 것뿐인데' 술래가 구역을 가리키면 마음이 조마조마?", "situations": ["rain", "short", "move"], "preview": "preview/48.jpg"}, {"id": "49", "title": "한 발 풍선 게임", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~15명", "time": "10~15분", "place": "실내", "curiosity": "'한 발!' 술래가 움직이면 다 같이 한 걸음. 풍선을 피할 수 있다?", "situations": ["rain", "short", "move"], "preview": "preview/49.jpg"}, {"id": "50", "title": "한마음 공릴레이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~10명", "time": "5~10분", "place": "실내", "curiosity": "공을 떨어뜨린 순간, 팔꿈치로 공중에 내 이름을 쓴다니!", "situations": ["rain", "short", "coop", "sit"], "preview": "preview/50.jpg"}, {"id": "51", "title": "친구야 가자", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "가위바위보에서 이기면 '친구야 가자!' 손을 잡고 달려야 한다면?", "situations": ["friend", "move", "coop"], "preview": "preview/51.jpg"}];
-const FREE = [{"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "level": "★★", "items": "그림 종이 1장, 펜 6자루, 쪽지 6장", "qr": true, "link": "https://m.site.naver.com/2mGYM", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "src": "cards/3.jpg", "preview": "preview/3.jpg", "free": true}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "level": "★★", "items": "전지, 네임펜, 말(바둑알·지우개·돌멩이 등)", "qr": true, "link": "https://youtu.be/ZTP9ArTGY5w", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "src": "cards/14.jpg", "preview": "preview/14.jpg", "free": true}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "level": "★★", "items": "없음", "qr": false, "link": null, "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["rain", "short", "noitem", "friend", "move"], "src": "cards/18.jpg", "preview": "preview/18.jpg", "free": true}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "level": "★", "items": "바닥 표시용 테이프 2줄", "qr": true, "link": "https://www.youtube.com/watch?v=QS8cZXclVwU", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["rain", "short", "move"], "src": "cards/19.jpg", "preview": "preview/19.jpg", "free": true}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "level": "★", "items": "참여 인원보다 1개 적은 의자", "qr": true, "link": "https://m.site.naver.com/2mGXv", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["rain", "short", "friend", "sit"], "src": "cards/33.jpg", "preview": "preview/33.jpg", "free": true}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "level": "★★", "items": "색깔과 숫자가 있는 주사위, 색깔·숫자판, 파리채", "qr": false, "link": null, "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["rain", "short", "focus"], "src": "cards/38.jpg", "preview": "preview/38.jpg", "free": true}];
+const PUBLIC = [{"id": "1", "title": "2인 1조 길 찾기", "domain": "신뢰 · 협동", "color": "blue", "hex": "#2E9BCE", "people": "2명", "time": "10~15분", "place": "실내·실외", "curiosity": "눈을 가린 친구의 손을 잡지 않고, 말로만 장애물을 피해 갈 수 있을까?", "situations": ["wide", "move", "coop"], "preview": "preview/1.jpg"}, {"id": "2", "title": "발 맞추어 같이 가자", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "4~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "발이 묶인 두 사람, \"하나, 둘!\" 소리에 맞춰 도착선까지 간다!", "situations": ["wide", "move", "coop"], "preview": "preview/2.jpg"}, {"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "preview": "preview/3.jpg"}, {"id": "4", "title": "거꾸로 게임 (아하 게임)", "domain": "소통", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "지목당하면 단어가 거꾸로 흐른다. '아하'가 '하아'로 들리는 순간!", "situations": ["rain", "short", "noitem", "focus"], "preview": "preview/4.jpg"}, {"id": "5", "title": "종이컵 옮기기 놀이", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "끈 네 가닥을 나눠 잡고 당기면, 종이컵이 둥둥 떠오른다!", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/5.jpg"}, {"id": "6", "title": "고양이와 쥐", "domain": "전략 · 순발력", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "고양이가 들어오려 할 때 손을 내리면, 쥐는 어디로 피할까?", "situations": ["wide", "noitem", "move"], "preview": "preview/6.jpg"}, {"id": "7", "title": "탐정놀이", "domain": "소통 · 순발력", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "안대를 풀었을 때, 표정만 보고 물건 주인을 찾아낼 수 있다니!", "situations": ["rain", "friend"], "preview": "preview/7.jpg"}, {"id": "8", "title": "그림 보고 속담 맞히기", "domain": "협동 · 표현", "color": "blue", "hex": "#2E9BCE", "people": "4~6명", "time": "10~15분", "place": "실내", "curiosity": "그림이 뒤로 넘어갈수록 속담은 엉망진창! 마지막 친구의 표정이 백미!", "situations": ["rain", "focus", "sit"], "preview": "preview/8.jpg"}, {"id": "9", "title": "친구 목소리 찾기", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "5~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "\"○○야, 사랑해!\" 눈을 감고도 그 목소리 주인을 찾을 수 있을까?", "situations": ["wide", "friend", "focus"], "preview": "preview/9.jpg"}, {"id": "10", "title": "네 글자 이어말하기", "domain": "표현 · 집중", "color": "orange", "hex": "#E86C28", "people": "5명", "time": "5~10분", "place": "실내", "curiosity": "'할아' 하면 '버지'가 튀어나와야 한다니, 입이 먼저 놀랄지도!", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/10.jpg"}, {"id": "11", "title": "대왕 문어 놀이", "domain": "민첩성 · 협동", "color": "green", "hex": "#319634", "people": "8명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "바닷길이 열리면 문어의 손이 늘어납니다. 잡히면 함께 문어가 된다!", "situations": ["wide", "move", "coop"], "preview": "preview/11.jpg"}, {"id": "12", "title": "도토리, 솔방울 찾기", "domain": "기억력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~12명", "time": "10~15분", "place": "실내", "curiosity": "컵이 요리조리 섞여도 도토리와 솔방울 자리, 기억하는 팀은 누구?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/12.jpg"}, {"id": "13", "title": "돈까스", "domain": "민첩성 · 순발력", "color": "green", "hex": "#319634", "people": "4~8명", "time": "5~10분", "place": "실내·실외", "curiosity": "'돈!' '까스!' 두 글자에 발이 먼저 튀어나가는 순간이 온다!", "situations": ["wide", "short", "move"], "preview": "preview/13.jpg"}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "preview": "preview/14.jpg"}, {"id": "15", "title": "몸으로 노래해요", "domain": "표현 · 신체", "color": "orange", "hex": "#E86C28", "people": "4~12명", "time": "5~10분", "place": "실내", "curiosity": "몸의 각 부위에 게임 이름을 붙여 두고, 노래에 맞춰 터치! 다 기억할까?", "situations": ["rain", "short", "noitem"], "preview": "preview/15.jpg"}, {"id": "16", "title": "몸으로 말해요", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "4~20명", "time": "10~20분", "place": "실내", "curiosity": "말 대신 몸짓! \"이게 뭐지?\" 하는 표정이 답을 알려 줄지도.", "situations": ["rain"], "preview": "preview/16.jpg"}, {"id": "17", "title": "박수 릴레이", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "4~20명", "time": "5~10분", "place": "실내", "curiosity": "박수 한 번이 옆으로 옆으로! 마지막 친구까지 닿는 순간, 소름 돋는다!", "situations": ["rain", "short", "focus", "coop", "sit"], "preview": "preview/17.jpg"}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["wide", "short", "noitem", "friend", "move"], "preview": "preview/18.jpg"}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["wide", "short", "move"], "preview": "preview/19.jpg"}, {"id": "20", "title": "사랑합니다! 왜요", "domain": "관계 · 배려", "color": "pink", "hex": "#E7287C", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "\"사랑합니다!\" \"왜요?\" 다음 말에 모두가 자리를 뜬다면?", "situations": ["wide", "short", "friend"], "preview": "preview/20.jpg"}, {"id": "21", "title": "사랑해 게임", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6명 이상", "time": "10~15분", "place": "실내·실외", "curiosity": "'사랑해'가 옆으로 흐르다 '훔!' 하는 순간, 방향이 뒤집힌다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/21.jpg"}, {"id": "22", "title": "손매듭 풀기", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "10~15분", "place": "실내·실외", "curiosity": "손을 놓지 않고 뒤엉킨 팔을 풀다 보면, 어느새 다시 원!", "situations": ["wide", "noitem", "coop"], "preview": "preview/22.jpg"}, {"id": "23", "title": "손놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "2명 이상", "time": "5~10분", "place": "실내", "curiosity": "개발바닥, 소발바닥… 손등과 손바닥을 바꿔 부르다 보면 혀가 꼬인다!", "situations": ["rain", "short", "noitem", "friend", "sit"], "preview": "preview/23.jpg"}, {"id": "24", "title": "손뼉치기 챌린지", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "5~30명", "time": "10~15분", "place": "실내·실외", "curiosity": "손뼉이 파도처럼 이어질 때, 우리 반 최고 기록은 몇 초?", "situations": ["rain", "short", "focus", "coop"], "preview": "preview/24.jpg"}, {"id": "25", "title": "솨솨솨", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'솨!' 하고 지목하는 순간, 나와 양옆 친구가 동시에 튀어나온다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/25.jpg"}, {"id": "26", "title": "숫자 스피드 터치", "domain": "민첩성 · 집중력", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "1부터 10까지, 손뼉 마주치고 돌아오는 가장 빠른 길은 어디?", "situations": ["wide", "short", "move", "focus", "coop"], "preview": "preview/26.jpg"}, {"id": "27", "title": "숫자 찾기", "domain": "순발력 · 집중력", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "주사위를 굴렸을 뿐인데 내 색 동그라미가 가장 많아지려면?", "situations": ["rain", "short", "focus", "sit"], "preview": "preview/27.jpg"}, {"id": "28", "title": "쌀보리", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2명", "time": "5~10분", "place": "실내·실외", "curiosity": "'쌀'일 때 잡히면 끝, '보리'는 괜찮아요. 손을 빼는 타이밍이 관건!", "situations": ["rain", "short", "noitem", "sit"], "preview": "preview/28.jpg"}, {"id": "29", "title": "아~~ 쇼크!", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "5~12명", "time": "5~10분", "place": "실내", "curiosity": "'쇼크!'를 받은 순간 양옆 친구까지 '아!' 하고 외친다!", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/29.jpg"}, {"id": "30", "title": "안녕! 반가워 릴레이", "domain": "소통 · 관계", "color": "orange", "hex": "#E86C28", "people": "6~12명", "time": "5~10분", "place": "실내", "curiosity": "이름을 부르며 인형을 던지고 '고마워'로 답해 보세요. 순서, 기억하시겠어요?", "situations": ["rain", "short", "friend", "sit"], "preview": "preview/30.jpg"}, {"id": "31", "title": "애플바나나망고", "domain": "신체 · 건강", "color": "green", "hex": "#319634", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "'애플'은 앞, '망고'는 반 바퀴! 몸이 먼저 헷갈리는 사람은 누구?", "situations": ["rain", "short", "noitem", "move"], "preview": "preview/31.jpg"}, {"id": "32", "title": "여우야 여우야 뭐하니?", "domain": "전래 · 순발력", "color": "teal", "hex": "#015A63", "people": "4~12명", "time": "5~10분", "place": "실외", "curiosity": "'죽었다!' 하면 멈추고 '살았다!' 하면 달려야 하는데, 여우가 더 빠르다면?", "situations": ["move"], "preview": "preview/32.jpg"}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["wide", "short", "friend", "sit"], "preview": "preview/33.jpg"}, {"id": "34", "title": "원대형놀이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~12명", "time": "5~10분", "place": "실내·실외", "curiosity": "손을 잡은 채 '앞으로, 뒤로, 왼쪽!' 모두 함께 움직인다!", "situations": ["wide", "short", "noitem", "coop"], "preview": "preview/34.jpg"}, {"id": "35", "title": "제로게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "0부터 외치는 순간 모두 엄지를 올리거나 내린다. 합이 딱 맞아떨어질까?", "situations": ["wide", "short", "noitem", "focus", "sit"], "preview": "preview/35.jpg"}, {"id": "36", "title": "종이 옮기기", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "2~10명", "time": "10~15분", "place": "실내", "curiosity": "숨을 살짝 들이마셔 종이를 빨대 끝에 붙였다. 힘을 풀면 떨어진다!", "situations": ["rain", "focus", "sit"], "preview": "preview/36.jpg"}, {"id": "37", "title": "종이컵 피라미드 쌓기", "domain": "협동 · 집중", "color": "blue", "hex": "#2E9BCE", "people": "모둠당 4~6명", "time": "10~15분", "place": "실내", "curiosity": "끈을 하나씩 잡고 힘을 맞춰 보세요. 컵이 층층이 쌓이면 소름!", "situations": ["rain", "focus", "coop"], "preview": "preview/37.jpg"}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["wide", "short", "focus"], "preview": "preview/38.jpg"}, {"id": "39", "title": "공주 시리즈", "domain": "집중 신호", "color": "pink", "hex": "#E7287C", "people": "", "time": "", "place": "", "curiosity": "'하나 둘 셋, 잠자는 공주!' 하면 교실이 조용해진다는데, 정말?", "situations": ["rain", "noitem", "focus"], "preview": "preview/39.jpg"}, {"id": "40", "title": "천재게임", "domain": "집중 · 인지", "color": "yellow", "hex": "#E8A003", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "손은 5, 입은 3! 앞사람 숫자를 기억하며 이어 간다?", "situations": ["wide", "short", "noitem", "focus"], "preview": "preview/40.jpg"}, {"id": "41", "title": "친구 데려오기", "domain": "협동 · 순발력", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "노래가 끝날 때 빈자리 옆에 앉아 있다면, 친구를 데려올 수 있다!", "situations": ["wide", "short", "friend", "move"], "preview": "preview/41.jpg"}, {"id": "42", "title": "이가 보이지 않게 말해요", "domain": "협동 · 집중", "color": "orange", "hex": "#E86C28", "people": "2명 또는 4명", "time": "5~10분", "place": "실내", "curiosity": "이가 보이지 않게 말해야 하는데, 과일 이름이 자꾸 떠오른다면?", "situations": ["rain", "short", "noitem", "focus", "sit"], "preview": "preview/42.jpg"}, {"id": "43", "title": "컵을 지켜라", "domain": "신체 · 집중", "color": "green", "hex": "#319634", "people": "4~10명", "time": "10~15분", "place": "실내", "curiosity": "입바람만으로 상대의 종이컵을 떨어뜨린다면, 나는 균형의 달인?", "situations": ["rain", "short", "focus"], "preview": "preview/43.jpg"}, {"id": "44", "title": "컵카피놀이", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~20명", "time": "10~15분", "place": "실내", "curiosity": "예시 모양을 딱 15초만 보여 준다면, 우리 팀은 그대로 만들 수 있을까?", "situations": ["rain", "focus", "coop"], "preview": "preview/44.jpg"}, {"id": "45", "title": "탁구공 늘려 튀기기", "domain": "집중 · 협동", "color": "yellow", "hex": "#E8A003", "people": "3~8명", "time": "10~15분", "place": "실내", "curiosity": "한 번, 두 번, 세 번… 늘어나는 횟수만큼 공을 튀길 수 있다?", "situations": ["rain", "focus"], "preview": "preview/45.jpg"}, {"id": "46", "title": "파라슈트 놀이 3종", "domain": "협동 · 신뢰", "color": "blue", "hex": "#2E9BCE", "people": "6~12명", "time": "15~20분", "place": "실내·실외", "curiosity": "파라슈트가 파도처럼 출렁이면, 공 하나가 우리 손끝에서 춤을 춘다!", "situations": ["wide", "move", "coop"], "preview": "preview/46.jpg"}, {"id": "47", "title": "팔 모아 공 넘기기", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "10명", "time": "5~10분", "place": "실내", "curiosity": "머리 뒤로 공을 넘겨 맨 뒤 친구까지, 떨어뜨리지 않고 전달한다!", "situations": ["rain", "short", "coop", "sit"], "preview": "preview/47.jpg"}, {"id": "48", "title": "폭탄놀이", "domain": "자신감 · 순발력", "color": "purple", "hex": "#8167AE", "people": "8~20명", "time": "10~15분", "place": "실내", "curiosity": "'한 번 쉬는 것뿐인데' 술래가 구역을 가리키면 마음이 조마조마?", "situations": ["wide", "short", "move"], "preview": "preview/48.jpg"}, {"id": "49", "title": "한 발 풍선 게임", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~15명", "time": "10~15분", "place": "실내", "curiosity": "'한 발!' 술래가 움직이면 다 같이 한 걸음. 풍선을 피할 수 있다?", "situations": ["wide", "short", "move"], "preview": "preview/49.jpg"}, {"id": "50", "title": "한마음 공릴레이", "domain": "협동 · 신체", "color": "blue", "hex": "#2E9BCE", "people": "4~10명", "time": "5~10분", "place": "실내", "curiosity": "공을 떨어뜨린 순간, 팔꿈치로 공중에 내 이름을 쓴다니!", "situations": ["wide", "short", "coop", "sit"], "preview": "preview/50.jpg"}, {"id": "51", "title": "친구야 가자", "domain": "소통 · 협동", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내·실외", "curiosity": "가위바위보에서 이기면 '친구야 가자!' 손을 잡고 달려야 한다면?", "situations": ["wide", "friend", "move", "coop"], "preview": "preview/51.jpg"}];
+const FREE = [{"id": "3", "title": "가짜 미술가를 찾아라", "domain": "협동 · 집중력", "color": "blue", "hex": "#2E9BCE", "people": "6명", "time": "10~15분", "place": "실내", "level": "★★", "items": "그림 종이 1장, 펜 6자루, 쪽지 6장", "qr": true, "link": "https://m.site.naver.com/2mGYM", "curiosity": "다 같이 그린 그림인데 한 명만 주제를 몰랐다면? 가짜 미술가가 숨어 있다!", "situations": ["rain", "friend", "focus", "coop", "sit"], "src": "cards/3.jpg", "preview": "preview/3.jpg", "free": true}, {"id": "14", "title": "땅따먹기", "domain": "전래 · 문화", "color": "teal", "hex": "#015A63", "people": "2~4명", "time": "15~20분", "place": "실내", "level": "★★", "items": "전지, 네임펜, 말(바둑알·지우개·돌멩이 등)", "qr": true, "link": "https://youtu.be/ZTP9ArTGY5w", "curiosity": "손가락으로 튕긴 말이 세 번 만에 우리 집으로 돌아온다?", "situations": ["rain", "sit"], "src": "cards/14.jpg", "preview": "preview/14.jpg", "free": true}, {"id": "18", "title": "삐약삐약 가위바위보", "domain": "사회성 · 자신감", "color": "pink", "hex": "#E7287C", "people": "6~20명", "time": "5~10분", "place": "실내·실외", "level": "★★", "items": "없음", "qr": false, "link": null, "curiosity": "병아리에서 시작해 사람까지, 가위바위보 한 판이면 자리가 바뀐다!", "situations": ["wide", "short", "noitem", "friend", "move"], "src": "cards/18.jpg", "preview": "preview/18.jpg", "free": true}, {"id": "19", "title": "사람 사탕 사슴", "domain": "신체 · 순발력", "color": "green", "hex": "#319634", "people": "6~15명", "time": "5~10분", "place": "실내", "level": "★", "items": "바닥 표시용 테이프 2줄", "qr": true, "link": "https://www.youtube.com/watch?v=QS8cZXclVwU", "curiosity": "'사람!' '사탕!' '사슴!' 소리치는 순간, 발이 먼저 움직인다?", "situations": ["wide", "short", "move"], "src": "cards/19.jpg", "preview": "preview/19.jpg", "free": true}, {"id": "33", "title": "오.똥.코 놀이", "domain": "소통 · 표현", "color": "orange", "hex": "#E86C28", "people": "6~20명", "time": "10~15분", "place": "실내", "level": "★", "items": "참여 인원보다 1개 적은 의자", "qr": true, "link": "https://m.site.naver.com/2mGXv", "curiosity": "제일 좋아하는 음식을 '오줌·코딱지·똥' 중에서만 말해야 한다면?", "situations": ["wide", "short", "friend", "sit"], "src": "cards/33.jpg", "preview": "preview/33.jpg", "free": true}, {"id": "38", "title": "주사위놀이", "domain": "순발력 · 집중력 · 인지", "color": "yellow", "hex": "#E8A003", "people": "2~6명", "time": "5~10분", "place": "실내", "level": "★★", "items": "색깔과 숫자가 있는 주사위, 색깔·숫자판, 파리채", "qr": false, "link": null, "curiosity": "색과 숫자가 같이 나오는 주사위, 파리채가 먼저 닿는 쪽은 누구?", "situations": ["wide", "short", "focus"], "src": "cards/38.jpg", "preview": "preview/38.jpg", "free": true}];
 const TOTAL = 51;
 const FREE_N = 6;
 const LOCKED_N = 45;
@@ -944,7 +991,6 @@ const NOVIDEO_N = 14;
 const SITE = {
   purchaseUrl: '',
   fallbackUrl: 'https://www.instagram.com/1979eunmi_edu/',
-  brandUrl: 'https://jyem1979.github.io/donggeul-brand/',
   /* 활동 사진 — [{src:'img/story-1.jpg', alt:'…', caption:'…'}]. 비어 있으면 사진 영역을 그리지 않는다. */
   storyPhotos: [],
   /* true 이거나 주소에 ?preview=1 이 붙었을 때만 빈 사진 자리(점선)를 보여 준다. 배포 기본값은 false. */
@@ -956,6 +1002,7 @@ const STORE_KEY = 'playcard_access_v2';
 const RECENT_KEY = 'playcard_recent_v1';
 const SITU = [
   ['rain','비 오는 날 교실놀이','sky'],
+  ['wide','넓은 실내에서','teal'],
   ['short','딱 10분 놀이','orange'],
   ['noitem','준비물 없이','green'],
   ['friend','친구와 가까워지기','pink'],
@@ -966,7 +1013,8 @@ const SITU = [
 ];
 /* 상황별 목록 맨 위에 띄우는 안내 한 줄 (없는 상황은 안 나온다) */
 const SITU_GUIDE = {
-  rain: '움직임이 큰 놀이는 책상과 의자를 옮겨 공간을 확보한 뒤 진행해 주세요.'
+  rain: '책상과 의자를 그대로 둔 채, 지금 앉은 자리에서 바로 시작할 수 있는 놀이예요.',
+  wide: '강당·체육관·다목적실이나 책상을 치운 교실처럼, 넓은 실내 공간을 확보한 뒤 진행해 주세요.'
 };
 const AREA = [
   ['blue','협력·신뢰'],['orange','소통·표현'],['green','신체·민첩'],['yellow','집중·순발'],
@@ -993,7 +1041,8 @@ function allPublic(){ return PUBLIC.slice().sort(byId); }
 function fullById(id){
   const p = PUBLIC.find(c=>c.id===id);
   const d = LOCKED.find(c=>c.id===id);
-  if(d) return Object.assign({}, p, d, {src:d.src||p.preview});
+  /* 상황 분류(situations)는 공개 정보(PUBLIC)를 따른다 — 잠긴 카드의 암호문에 든 옛 분류가 덮어쓰지 않게 */
+  if(d) return Object.assign({}, p, d, {src:d.src||p.preview, situations:(p && p.situations) || d.situations || []});
   const f = FREE.find(c=>c.id===id);
   if(f) return Object.assign({}, p, f, {src:'cards/'+id+'.jpg'});
   return p;
@@ -1179,6 +1228,7 @@ function paintSituGrid(){
 function situIcon(k){
   const p = {
     rain:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15.5a4.2 4.2 0 0 1 .4-8.4 5.4 5.4 0 0 1 10.2 1.4 3.6 3.6 0 0 1-.6 7"/><path d="M8.4 18.2l-.9 2.2M12.4 18.2l-.9 2.2M16.4 18.2l-.9 2.2"/></svg>',
+    wide:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5.6A1.6 1.6 0 0 1 5.6 4H9"/><path d="M15 4h3.4A1.6 1.6 0 0 1 20 5.6V9"/><path d="M20 15v3.4a1.6 1.6 0 0 1-1.6 1.6H15"/><path d="M9 20H5.6A1.6 1.6 0 0 1 4 18.4V15"/><path d="M7.6 12h8.8"/></svg>',
     short:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.6" r="8.2"/><path d="M12 8.2v4.4l3 1.8"/><path d="M9.4 2.8h5.2"/></svg>',
     noitem:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.4 12 4l8.6 4.4L12 12.8 3.4 8.4Z"/><path d="M3.4 8.4v7.2L12 20l8.6-4.4V8.4"/><path d="M12 12.8V20"/></svg>',
     friend:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.2"/><circle cx="15.6" cy="9.6" r="2.6"/><path d="M3.6 19.4a5.6 5.6 0 0 1 10.8 0"/><path d="M15.2 14.4a4.4 4.4 0 0 1 5 4.6"/></svg>',
@@ -1472,6 +1522,7 @@ function showUseView(){
 }
 function showPromo(){
   document.body.classList.remove('using');
+  markNav('');
   paintPromoAll(); paintSituGrid(); paintSituResult();
   if(location.hash === '#use'){ try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} }
   window.scrollTo({top:0, behavior:'auto'});
@@ -1489,6 +1540,31 @@ function relock(){
 }
 $('relockBtn').addEventListener('click', relock);
 $('toPromo').addEventListener('click', e=>{ e.preventDefault(); showPromo(); window.scrollTo({top:0}); });
+
+/* ---------- 인증 후 상단 메뉴(이용자 중심 5개) ---------- */
+function markNav(k){
+  document.querySelectorAll('.user-nav .unav').forEach(b=>{
+    b.classList.toggle('active', !!k && b.dataset.nav===k);
+  });
+}
+function navGo(k){
+  if(!unlocked) return;
+  markNav(k);
+  const go = el => { if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
+  if(k==='search'){
+    go(document.querySelector('.use-tools'));
+    setTimeout(()=>{ const s=$('useSearch'); if(s){ try{ s.focus({preventScroll:true}); }catch(e){ s.focus(); } } }, 280);
+    return;
+  }
+  if(k==='draw'){ drawUse(); go($('uDraw')); return; }
+  if(k==='situ'){ paintUseSituRow(); go($('uSitu')); return; }
+  if(k==='fav'){ paintFavGrid(); go($('uFav')); return; }
+  if(k==='recent'){ paintRecentGrid(); go($('uRecent')); return; }
+}
+document.querySelectorAll('.user-nav .unav').forEach(b=>{
+  b.addEventListener('click', ()=>navGo(b.dataset.nav));
+});
+
 
 function openCode(){
   $('codeModal').classList.add('open');
